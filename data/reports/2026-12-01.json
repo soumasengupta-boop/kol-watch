@@ -1,0 +1,1642 @@
+{
+ "stats": {
+  "start": "2026-11-24T04:04:24.657823+00:00",
+  "end": "2026-12-01T04:04:24.657823+00:00",
+  "label": "Nov 24 \u2013 Dec 01, 2026",
+  "week_labels": [
+   "Oct 13",
+   "Oct 20",
+   "Oct 27",
+   "Nov 03",
+   "Nov 10",
+   "Nov 17",
+   "Nov 24",
+   "Dec 01"
+  ],
+  "topics": [
+   {
+    "id": "risk_scores",
+    "label": "Risk prediction",
+    "group": "Prevention strategy",
+    "posts": 7,
+    "posts_prev": 0,
+    "kols": [
+     "Alberico Catapano",
+     "Eric Topol",
+     "JACC",
+     "Kausik Ray"
+    ],
+    "n_kols": 4,
+    "share": 25.4,
+    "share_prev": 0.0,
+    "delta": 25.4,
+    "history": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     10.5,
+     0.0,
+     25.4
+    ],
+    "top_posts": [
+     {
+      "id": "li:7533193557520748544",
+      "kol": "Eric Topol",
+      "platform": "linkedin",
+      "url": "https://www.linkedin.com/posts/eric-topol-md-b83a7317_missed-opportunities-in-cardiovascular-medicine-activity-7533193557520748544-40Y5",
+      "created_at": "2026-11-30",
+      "is_repost": false,
+      "text": "There are so many missed opportunities for patients with potential risk for heart disease. A 12-minute video (+ transcript) https://lnkd.in/gk5UkUGD",
+      "summary": "Video on missed opportunities to identify patients at risk for heart disease.",
+      "topics": [
+       "risk_scores",
+       "lifestyle"
+      ],
+      "trials": [],
+      "stance": "critical",
+      "likes": 117,
+      "reposts": 0,
+      "replies": 13,
+      "engagement": 156,
+      "region": "North America",
+      "industry": false
+     },
+     {
+      "id": "bsky:at://did:plc:6vwezbhj7wwowu4sbur5npjk/app.bsky.feed.post/3n3k2zxxp322q",
+      "kol": "Eric Topol",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/erictopol.bsky.social/post/3n3k2zxxp322q",
+      "created_at": "2026-11-30",
+      "is_repost": false,
+      "text": "There are so many missed opportunities for patients with potential risk for heart disease. A 12-minute video (+ transcript)\n erictopol.substack.com/p/missed-opp...",
+      "summary": "Substack piece on missed opportunities to identify patients at risk for heart disease, with video.",
+      "topics": [
+       "risk_scores",
+       "lifestyle"
+      ],
+      "trials": [],
+      "stance": "critical",
+      "likes": 83,
+      "reposts": 24,
+      "replies": 6,
+      "engagement": 149,
+      "region": "North America",
+      "industry": false
+     },
+     {
+      "id": "bsky:at://did:plc:jwzy5n3oeilxt72mt4ei4p7g/app.bsky.feed.post/3n3k4vsbowk2k:rp:erictopol.bsky.social",
+      "kol": "Eric Topol",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/jorgenponder.bsky.social/post/3n3k4vsbowk2k",
+      "created_at": "2026-12-01",
+      "is_repost": true,
+      "text": "\"Then the retina, the most rich medical image that we know. Looking at blood vessels and nerve in one photo tells us about subclinical atherosclerosis. You can calculate the heart calcium score. You can predict heart attack, stroke risk, and many other things. And we\u2019re not using that information.\"",
+      "summary": "Quoted remarks: retinal imaging reveals subclinical atherosclerosis and CV risk, yet this information goes unused clinically.",
+      "topics": [
+       "ai_digital",
+       "risk_scores"
+      ],
+      "trials": [],
+      "stance": "supportive",
+      "likes": 55,
+      "reposts": 14,
+      "replies": 1,
+      "engagement": 86,
+      "region": "North America",
+      "industry": false
+     }
+    ],
+    "trending": true,
+    "cooling": false
+   },
+   {
+    "id": "ldl_nonstatin",
+    "label": "LDL & non-statins",
+    "group": "Lipids",
+    "posts": 2,
+    "posts_prev": 4,
+    "kols": [
+     "Alberico Catapano",
+     "Kausik Ray"
+    ],
+    "n_kols": 2,
+    "share": 11.3,
+    "share_prev": 17.6,
+    "delta": -6.3,
+    "history": [
+     0.0,
+     0.0,
+     0.0,
+     12.4,
+     7.7,
+     4.2,
+     17.6,
+     11.3
+    ],
+    "top_posts": [
+     {
+      "id": "li:7533170090540830720",
+      "kol": "Kausik Ray",
+      "platform": "linkedin",
+      "url": "https://www.linkedin.com/posts/kausik-ray-md-fmedsci-19033118_timing-of-statin-initiation-and-lifetime-activity-7533170090540830720-KGsh",
+      "created_at": "2026-11-30",
+      "is_repost": false,
+      "text": "Our latest paper Fantastic work led by Jessica Schubert The concept of timing of LLT and cumulative LDL exposure using observed measurements and interventions out in Lancet Regional Health Europe https://lnkd.in/eWqg3FC5",
+      "summary": "New paper on timing of lipid-lowering therapy and cumulative LDL exposure in Lancet Regional Health Europe.",
+      "topics": [
+       "ldl_nonstatin",
+       "risk_scores"
+      ],
+      "trials": [],
+      "stance": "supportive",
+      "likes": 67,
+      "reposts": 0,
+      "replies": 3,
+      "engagement": 76,
+      "region": "Europe",
+      "industry": false
+     },
+     {
+      "id": "li:7531639398736601089",
+      "kol": "Alberico Catapano",
+      "platform": "linkedin",
+      "url": "https://www.linkedin.com/posts/alberico-catapano-50440110b_familial-hypercholesterolaemia-in-children-activity-7531639398736601089-tnhY",
+      "created_at": "2026-11-26",
+      "is_repost": false,
+      "text": "Familial Hypercholesterolaemia in Children and Adolescents: Early Action Matters! Early diagnosis and timely treatment of familial hypercholesterolaemia (FH) are essential to reduce lifelong LDL-C exposure and prevent premature cardiovascular disease. Our updated consensus document provides an overview of the latest evidence and recommendations, addressing early diagnosis, lifestyle interventions ",
+      "summary": "Updated consensus on pediatric familial hypercholesterolaemia: early diagnosis, lifestyle and lipid-lowering therapy.",
+      "topics": [
+       "ldl_nonstatin",
+       "risk_scores"
+      ],
+      "trials": [],
+      "stance": "supportive",
+      "likes": 19,
+      "reposts": 0,
+      "replies": 0,
+      "engagement": 19,
+      "region": "Europe",
+      "industry": false
+     }
+    ],
+    "trending": false,
+    "cooling": true
+   },
+   {
+    "id": "other",
+    "label": "Other",
+    "group": "Other cardiology",
+    "posts": 4,
+    "posts_prev": 9,
+    "kols": [
+     "Clara Chow",
+     "Deepak Bhatt",
+     "JACC"
+    ],
+    "n_kols": 3,
+    "share": 11.2,
+    "share_prev": 25.8,
+    "delta": -14.6,
+    "history": [
+     46.5,
+     0.0,
+     0.0,
+     68.5,
+     26.7,
+     30.4,
+     25.8,
+     11.2
+    ],
+    "top_posts": [
+     {
+      "id": "li:7531431119766835200",
+      "kol": "Deepak Bhatt",
+      "platform": "linkedin",
+      "url": "https://www.linkedin.com/posts/dlbhattmd_cardiology-cardiovascular-trials-activity-7531431119766835200-oTtv",
+      "created_at": "2026-11-25",
+      "is_repost": false,
+      "text": "#cardiology #cardiovascular #trials #prevention",
+      "summary": "Hashtag-only post tagged cardiology, cardiovascular, trials and prevention.",
+      "topics": [
+       "other"
+      ],
+      "trials": [],
+      "stance": "not_applicable",
+      "likes": 14,
+      "reposts": 0,
+      "replies": 1,
+      "engagement": 17,
+      "region": "North America",
+      "industry": false
+     },
+     {
+      "id": "li:7532832270928281600",
+      "kol": "Deepak Bhatt",
+      "platform": "linkedin",
+      "url": "https://www.linkedin.com/posts/dlbhattmd_esc-congress-2026-antithrombotic-highlights-activity-7532832270928281600-ZFR0",
+      "created_at": "2026-11-29",
+      "is_repost": false,
+      "text": "#cardiology #cardiovascular",
+      "summary": "Hashtag-only post tagged cardiology and cardiovascular.",
+      "topics": [
+       "other"
+      ],
+      "trials": [],
+      "stance": "not_applicable",
+      "likes": 7,
+      "reposts": 0,
+      "replies": 1,
+      "engagement": 10,
+      "region": "North America",
+      "industry": false
+     },
+     {
+      "id": "bsky:at://did:plc:4ishw7rkrolkkkvqvkdcdgvl/app.bsky.feed.post/3n35rboznyz2t",
+      "kol": "JACC",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/jaccjournals.bsky.social/post/3n35rboznyz2t",
+      "created_at": "2026-11-25",
+      "is_repost": false,
+      "text": "Ready to put your science on the #ACC27-#WCCardio stage? \ud83d\udc40\n\nSubmit your LBCT by Dec. 1 at 1 p.m. ET for the chance to present in Houston and be considered for #JACC Rapid Review: https://bit.ly/4jheZ6s\n\n#CardioSky #JACCJournals",
+      "summary": "Calls for late-breaking abstract submissions for ACC27-WCCardio in Houston, with JACC Rapid Review.",
+      "topics": [
+       "other"
+      ],
+      "trials": [],
+      "stance": "not_applicable",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 0,
+      "engagement": 0,
+      "region": "Global",
+      "industry": false
+     }
+    ],
+    "trending": false,
+    "cooling": true
+   },
+   {
+    "id": "lpa",
+    "label": "Lp(a)",
+    "group": "Lipids",
+    "posts": 2,
+    "posts_prev": 2,
+    "kols": [
+     "Alberico Catapano",
+     "Raul Santos"
+    ],
+    "n_kols": 2,
+    "share": 9.8,
+    "share_prev": 8.1,
+    "delta": 1.6,
+    "history": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     9.6,
+     4.3,
+     8.1,
+     9.8
+    ],
+    "top_posts": [
+     {
+      "id": "li:7531778531467419649",
+      "kol": "Raul Santos",
+      "platform": "linkedin",
+      "url": "https://www.linkedin.com/posts/raul-santos-0501733_risco-de-infarto-%C3%A9-cedo-para-jogar-fora-activity-7531778531467419649-DiRh",
+      "created_at": "2026-11-26",
+      "is_repost": false,
+      "text": "Discussing Lp(a) and the HORIZON trial results for the Brazilian population with the journalist Lucia Helena. We still have a lot to learn about Lp(a) over the next few years. At the moment: measure Lp(a), stratify cardiovascular risk, control other risk factors, especially LDL-C! We have lost the horizon, although we are still navigating in the OCEAN(a). #Cardiovascular #Prevention #Cholesterol S",
+      "summary": "Discusses HORIZON Lp(a) trial results with a Brazilian journalist; advises measuring Lp(a) and controlling LDL-C.",
+      "topics": [
+       "lpa",
+       "trial_methods"
+      ],
+      "trials": [
+       "HORIZON",
+       "OCEAN(A)"
+      ],
+      "stance": "neutral",
+      "likes": 24,
+      "reposts": 0,
+      "replies": 0,
+      "engagement": 24,
+      "region": "Latin America",
+      "industry": false
+     },
+     {
+      "id": "li:7533149854634512384",
+      "kol": "Alberico Catapano",
+      "platform": "linkedin",
+      "url": "https://www.linkedin.com/posts/alberico-catapano-50440110b_frontiers-identifying-barriers-to-lipoprotein-activity-7533149854634512384-ocwc",
+      "created_at": "2026-11-30",
+      "is_repost": false,
+      "text": "Bringing Lp(a) testing into clinical practice in Italy Despite being a major genetically determined cardiovascular risk factor, Lipoprotein(a) [Lp(a)] remains under-tested in Italy, even with available guidelines and reimbursed testing. Our project used an implementation science approach (BCW and COM-B models) to identify key barriers and develop practical strategies to promote Lp(a) testing in se",
+      "summary": "Implementation study to increase Lp(a) testing in secondary prevention in Italy, targeting barriers and strategies.",
+      "topics": [
+       "lpa",
+       "risk_scores"
+      ],
+      "trials": [],
+      "stance": "supportive",
+      "likes": 17,
+      "reposts": 0,
+      "replies": 0,
+      "engagement": 17,
+      "region": "Europe",
+      "industry": false
+     }
+    ],
+    "trending": false,
+    "cooling": false
+   },
+   {
+    "id": "incretins_obesity",
+    "label": "GLP-1 / obesity",
+    "group": "Cardiometabolic",
+    "posts": 2,
+    "posts_prev": 1,
+    "kols": [
+     "C. Michael Gibson"
+    ],
+    "n_kols": 1,
+    "share": 8.8,
+    "share_prev": 3.3,
+    "delta": 5.4,
+    "history": [
+     39.8,
+     0.0,
+     33.3,
+     0.0,
+     1.6,
+     1.3,
+     3.3,
+     8.8
+    ],
+    "top_posts": [
+     {
+      "id": "li:7532065895364493312",
+      "kol": "C. Michael Gibson",
+      "platform": "linkedin",
+      "url": "https://www.linkedin.com/posts/cmichaelgibson_baiminstitute-activity-7532065895364493312-xSzG",
+      "created_at": "2026-11-27",
+      "is_repost": false,
+      "text": "Reminder! Join us for Baim Grand Rounds on Monday, November 30, 2026, at 9:30 am EST with Yu Mi (Yumi) K. , presenting \"The Many Faces of Obesity: Diverse Phenotypes, Expanding Therapeutic Horizons.\" Zoom link: https://lnkd.in/ezPRieBR #BaimInstitute",
+      "summary": "Announces Baim Grand Rounds talk on diverse obesity phenotypes and expanding therapeutic options.",
+      "topics": [
+       "incretins_obesity"
+      ],
+      "trials": [],
+      "stance": "not_applicable",
+      "likes": 35,
+      "reposts": 0,
+      "replies": 1,
+      "engagement": 38,
+      "region": "North America",
+      "industry": false
+     },
+     {
+      "id": "li:7533168227917692928",
+      "kol": "C. Michael Gibson",
+      "platform": "linkedin",
+      "url": "https://www.linkedin.com/posts/cmichaelgibson_baiminstitute-activity-7533168227917692928-xECD",
+      "created_at": "2026-11-30",
+      "is_repost": false,
+      "text": "Reminder! Join us in 30 minutes at 9:30 am EST for Baim Grand Rounds with Yu Mi (Yumi) K. , presenting \"The Many Faces of Obesity: Diverse Phenotypes, Expanding Therapeutic Horizons.\" Zoom link: https://lnkd.in/ezPRieBR #BaimInstitute",
+      "summary": "Reminder for Baim Grand Rounds on diverse obesity phenotypes and therapeutic options.",
+      "topics": [
+       "incretins_obesity"
+      ],
+      "trials": [],
+      "stance": "not_applicable",
+      "likes": 4,
+      "reposts": 0,
+      "replies": 0,
+      "engagement": 4,
+      "region": "North America",
+      "industry": false
+     }
+    ],
+    "trending": false,
+    "cooling": false
+   },
+   {
+    "id": "lifestyle",
+    "label": "Lifestyle & nutrition",
+    "group": "Prevention strategy",
+    "posts": 2,
+    "posts_prev": 3,
+    "kols": [
+     "Eric Topol"
+    ],
+    "n_kols": 1,
+    "share": 7.3,
+    "share_prev": 8.0,
+    "delta": -0.7,
+    "history": [
+     0.0,
+     0.0,
+     66.7,
+     0.0,
+     5.2,
+     0.0,
+     8.0,
+     7.3
+    ],
+    "top_posts": [
+     {
+      "id": "li:7533193557520748544",
+      "kol": "Eric Topol",
+      "platform": "linkedin",
+      "url": "https://www.linkedin.com/posts/eric-topol-md-b83a7317_missed-opportunities-in-cardiovascular-medicine-activity-7533193557520748544-40Y5",
+      "created_at": "2026-11-30",
+      "is_repost": false,
+      "text": "There are so many missed opportunities for patients with potential risk for heart disease. A 12-minute video (+ transcript) https://lnkd.in/gk5UkUGD",
+      "summary": "Video on missed opportunities to identify patients at risk for heart disease.",
+      "topics": [
+       "risk_scores",
+       "lifestyle"
+      ],
+      "trials": [],
+      "stance": "critical",
+      "likes": 117,
+      "reposts": 0,
+      "replies": 13,
+      "engagement": 156,
+      "region": "North America",
+      "industry": false
+     },
+     {
+      "id": "bsky:at://did:plc:6vwezbhj7wwowu4sbur5npjk/app.bsky.feed.post/3n3k2zxxp322q",
+      "kol": "Eric Topol",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/erictopol.bsky.social/post/3n3k2zxxp322q",
+      "created_at": "2026-11-30",
+      "is_repost": false,
+      "text": "There are so many missed opportunities for patients with potential risk for heart disease. A 12-minute video (+ transcript)\n erictopol.substack.com/p/missed-opp...",
+      "summary": "Substack piece on missed opportunities to identify patients at risk for heart disease, with video.",
+      "topics": [
+       "risk_scores",
+       "lifestyle"
+      ],
+      "trials": [],
+      "stance": "critical",
+      "likes": 83,
+      "reposts": 24,
+      "replies": 6,
+      "engagement": 149,
+      "region": "North America",
+      "industry": false
+     }
+    ],
+    "trending": false,
+    "cooling": false
+   },
+   {
+    "id": "global_health",
+    "label": "Global CV health",
+    "group": "Populations",
+    "posts": 1,
+    "posts_prev": 1,
+    "kols": [
+     "Kausik Ray"
+    ],
+    "n_kols": 1,
+    "share": 6.0,
+    "share_prev": 2.3,
+    "delta": 3.7,
+    "history": [
+     0.0,
+     0.0,
+     0.0,
+     3.7,
+     1.7,
+     5.7,
+     2.3,
+     6.0
+    ],
+    "top_posts": [
+     {
+      "id": "li:7531091006457405440",
+      "kol": "Kausik Ray",
+      "platform": "linkedin",
+      "url": "https://www.linkedin.com/posts/kausik-ray-md-fmedsci-19033118_came-back-from-two-days-both-hopeful-and-activity-7531091006457405440-S-OP",
+      "created_at": "2026-11-24",
+      "is_repost": false,
+      "text": "Came back from two days both hopeful and inspired. This is the room the 52 countries that founded the UN sat in post WW2 in 1946. Then as now there is hope to solve big challenges if we work together. Genuinely hopeful. So many people from governments , finance, life science, NGOs, advocacy . Health needs to be in all areas of public policy. That was a key take away. Can\u2019t wait to see what happens",
+      "summary": "Reflects hopefully on a UN-style multisector meeting; health should be built into all public policy.",
+      "topics": [
+       "global_health"
+      ],
+      "trials": [],
+      "stance": "supportive",
+      "likes": 52,
+      "reposts": 0,
+      "replies": 0,
+      "engagement": 52,
+      "region": "Europe",
+      "industry": false
+     }
+    ],
+    "trending": false,
+    "cooling": false
+   },
+   {
+    "id": "cac_ccta",
+    "label": "CAC, CCTA & plaque",
+    "group": "Imaging",
+    "posts": 1,
+    "posts_prev": 3,
+    "kols": [
+     "Deepak Bhatt"
+    ],
+    "n_kols": 1,
+    "share": 4.9,
+    "share_prev": 5.4,
+    "delta": -0.5,
+    "history": [
+     0.0,
+     0.0,
+     0.0,
+     1.2,
+     3.2,
+     4.2,
+     5.4,
+     4.9
+    ],
+    "top_posts": [
+     {
+      "id": "li:7531181524159922176",
+      "kol": "Deepak Bhatt",
+      "platform": "linkedin",
+      "url": "https://www.linkedin.com/posts/dlbhattmd_cardiology-cardiovascular-prevention-activity-7531181524159922176-LtUG",
+      "created_at": "2026-11-25",
+      "is_repost": false,
+      "text": "#cardiology #cardiovascular #prevention #imaging",
+      "summary": "Hashtag-only post tagged cardiology, cardiovascular, prevention and imaging.",
+      "topics": [
+       "cac_ccta"
+      ],
+      "trials": [],
+      "stance": "not_applicable",
+      "likes": 17,
+      "reposts": 0,
+      "replies": 1,
+      "engagement": 20,
+      "region": "North America",
+      "industry": false
+     }
+    ],
+    "trending": false,
+    "cooling": false
+   },
+   {
+    "id": "heart_failure",
+    "label": "Heart failure",
+    "group": "Other cardiology",
+    "posts": 1,
+    "posts_prev": 0,
+    "kols": [
+     "C. Michael Gibson"
+    ],
+    "n_kols": 1,
+    "share": 4.2,
+    "share_prev": 0.0,
+    "delta": 4.2,
+    "history": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.8,
+     4.4,
+     0.0,
+     4.2
+    ],
+    "top_posts": [
+     {
+      "id": "li:7533283807257358338",
+      "kol": "C. Michael Gibson",
+      "platform": "linkedin",
+      "url": "https://www.linkedin.com/posts/cmichaelgibson_dr-javed-butler-and-i-discuss-the-biggest-activity-7533283807257358338-hWRT",
+      "created_at": "2026-11-30",
+      "is_repost": false,
+      "text": "Dr. Javed Butler and I discuss the biggest cardiorenal developments to emerge from International Symposium on Amyloidosis 2026. We explore the latest acoramidis data in ATTR-CM, including insights into kidney function, real-world clinical outcomes, first-line treatment patterns, and what these findings may mean for clinical practice. Watch video here: https://clinicaltrialresults.org/wp-content/up",
+      "summary": "Video discussion of acoramidis cardiorenal data and real-world outcomes in ATTR-CM; sponsored by BridgeBio.",
+      "topics": [
+       "heart_failure"
+      ],
+      "trials": [],
+      "stance": "neutral",
+      "likes": 11,
+      "reposts": 0,
+      "replies": 0,
+      "engagement": 11,
+      "region": "North America",
+      "industry": false
+     }
+    ],
+    "trending": false,
+    "cooling": false
+   },
+   {
+    "id": "ai_digital",
+    "label": "AI & digital health",
+    "group": "Methods",
+    "posts": 1,
+    "posts_prev": 1,
+    "kols": [
+     "Eric Topol"
+    ],
+    "n_kols": 1,
+    "share": 3.3,
+    "share_prev": 0.4,
+    "delta": 2.9,
+    "history": [
+     5.5,
+     0.0,
+     0.0,
+     0.0,
+     10.1,
+     12.8,
+     0.4,
+     3.3
+    ],
+    "top_posts": [
+     {
+      "id": "bsky:at://did:plc:jwzy5n3oeilxt72mt4ei4p7g/app.bsky.feed.post/3n3k4vsbowk2k:rp:erictopol.bsky.social",
+      "kol": "Eric Topol",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/jorgenponder.bsky.social/post/3n3k4vsbowk2k",
+      "created_at": "2026-12-01",
+      "is_repost": true,
+      "text": "\"Then the retina, the most rich medical image that we know. Looking at blood vessels and nerve in one photo tells us about subclinical atherosclerosis. You can calculate the heart calcium score. You can predict heart attack, stroke risk, and many other things. And we\u2019re not using that information.\"",
+      "summary": "Quoted remarks: retinal imaging reveals subclinical atherosclerosis and CV risk, yet this information goes unused clinically.",
+      "topics": [
+       "ai_digital",
+       "risk_scores"
+      ],
+      "trials": [],
+      "stance": "supportive",
+      "likes": 55,
+      "reposts": 14,
+      "replies": 1,
+      "engagement": 86,
+      "region": "North America",
+      "industry": false
+     }
+    ],
+    "trending": false,
+    "cooling": false
+   },
+   {
+    "id": "trial_methods",
+    "label": "Evidence & trial critique",
+    "group": "Methods",
+    "posts": 2,
+    "posts_prev": 2,
+    "kols": [
+     "JACC",
+     "Raul Santos"
+    ],
+    "n_kols": 2,
+    "share": 3.1,
+    "share_prev": 2.5,
+    "delta": 0.7,
+    "history": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     8.1,
+     1.2,
+     2.5,
+     3.1
+    ],
+    "top_posts": [
+     {
+      "id": "li:7531778531467419649",
+      "kol": "Raul Santos",
+      "platform": "linkedin",
+      "url": "https://www.linkedin.com/posts/raul-santos-0501733_risco-de-infarto-%C3%A9-cedo-para-jogar-fora-activity-7531778531467419649-DiRh",
+      "created_at": "2026-11-26",
+      "is_repost": false,
+      "text": "Discussing Lp(a) and the HORIZON trial results for the Brazilian population with the journalist Lucia Helena. We still have a lot to learn about Lp(a) over the next few years. At the moment: measure Lp(a), stratify cardiovascular risk, control other risk factors, especially LDL-C! We have lost the horizon, although we are still navigating in the OCEAN(a). #Cardiovascular #Prevention #Cholesterol S",
+      "summary": "Discusses HORIZON Lp(a) trial results with a Brazilian journalist; advises measuring Lp(a) and controlling LDL-C.",
+      "topics": [
+       "lpa",
+       "trial_methods"
+      ],
+      "trials": [
+       "HORIZON",
+       "OCEAN(A)"
+      ],
+      "stance": "neutral",
+      "likes": 24,
+      "reposts": 0,
+      "replies": 0,
+      "engagement": 24,
+      "region": "Latin America",
+      "industry": false
+     },
+     {
+      "id": "bsky:at://did:plc:4ishw7rkrolkkkvqvkdcdgvl/app.bsky.feed.post/3n3kwcrh6qk24",
+      "kol": "JACC",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/jaccjournals.bsky.social/post/3n3kwcrh6qk24",
+      "created_at": "2026-11-30",
+      "is_repost": false,
+      "text": "Residual CV risk does not always mean our treatments are falling short. Sometimes, patients are not receiving the full benefit of therapies we already have. Are we overlooking opportunities to improve prevention? https://bit.ly/4fWuy2j \n\n#CardioSky #JACC #cvPrev @hmkyale.bsky.social \n",
+      "summary": "JACC post asks whether residual CV risk reflects underuse of existing prevention therapies rather than treatment gaps.",
+      "topics": [
+       "risk_scores",
+       "trial_methods"
+      ],
+      "trials": [],
+      "stance": "neutral",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 0,
+      "engagement": 0,
+      "region": "Global",
+      "industry": false
+     }
+    ],
+    "trending": false,
+    "cooling": false
+   },
+   {
+    "id": "ckm_diabetes",
+    "label": "CKM, diabetes & kidney",
+    "group": "Cardiometabolic",
+    "posts": 1,
+    "posts_prev": 3,
+    "kols": [
+     "JACC"
+    ],
+    "n_kols": 1,
+    "share": 2.9,
+    "share_prev": 7.8,
+    "delta": -5.0,
+    "history": [
+     2.7,
+     0.0,
+     0.0,
+     0.0,
+     1.6,
+     1.7,
+     7.8,
+     2.9
+    ],
+    "top_posts": [
+     {
+      "id": "bsky:at://did:plc:4ishw7rkrolkkkvqvkdcdgvl/app.bsky.feed.post/3n3kc74nuui2b",
+      "kol": "JACC",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/jaccjournals.bsky.social/post/3n3kc74nuui2b",
+      "created_at": "2026-11-30",
+      "is_repost": false,
+      "text": "Can we be confident starting 2 drugs at once in chronic kidney disease and type 2 diabetes? In CONFIDENCE, finerenone + empagliflozin together appeared hemodynamically well tolerated, with infrequent hypotension. \n\nRead more in #JACC: https://bit.ly/4tsEkPe",
+      "summary": "CONFIDENCE: starting finerenone plus empagliflozin together in CKD and T2D was well tolerated.",
+      "topics": [
+       "ckm_diabetes",
+       "hypertension"
+      ],
+      "trials": [
+       "CONFIDENCE"
+      ],
+      "stance": "supportive",
+      "likes": 1,
+      "reposts": 1,
+      "replies": 0,
+      "engagement": 3,
+      "region": "Global",
+      "industry": false
+     }
+    ],
+    "trending": false,
+    "cooling": true
+   },
+   {
+    "id": "hypertension",
+    "label": "Hypertension",
+    "group": "Risk factors",
+    "posts": 1,
+    "posts_prev": 0,
+    "kols": [
+     "JACC"
+    ],
+    "n_kols": 1,
+    "share": 1.4,
+    "share_prev": 0.0,
+    "delta": 1.4,
+    "history": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     5.1,
+     2.6,
+     0.0,
+     1.4
+    ],
+    "top_posts": [
+     {
+      "id": "bsky:at://did:plc:4ishw7rkrolkkkvqvkdcdgvl/app.bsky.feed.post/3n3kc74nuui2b",
+      "kol": "JACC",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/jaccjournals.bsky.social/post/3n3kc74nuui2b",
+      "created_at": "2026-11-30",
+      "is_repost": false,
+      "text": "Can we be confident starting 2 drugs at once in chronic kidney disease and type 2 diabetes? In CONFIDENCE, finerenone + empagliflozin together appeared hemodynamically well tolerated, with infrequent hypotension. \n\nRead more in #JACC: https://bit.ly/4tsEkPe",
+      "summary": "CONFIDENCE: starting finerenone plus empagliflozin together in CKD and T2D was well tolerated.",
+      "topics": [
+       "ckm_diabetes",
+       "hypertension"
+      ],
+      "trials": [
+       "CONFIDENCE"
+      ],
+      "stance": "supportive",
+      "likes": 1,
+      "reposts": 1,
+      "replies": 0,
+      "engagement": 3,
+      "region": "Global",
+      "industry": false
+     }
+    ],
+    "trending": false,
+    "cooling": false
+   },
+   {
+    "id": "antithrombotic",
+    "label": "Antithrombotics",
+    "group": "Secondary prevention",
+    "posts": 1,
+    "posts_prev": 1,
+    "kols": [
+     "Deepak Bhatt"
+    ],
+    "n_kols": 1,
+    "share": 0.6,
+    "share_prev": 1.8,
+    "delta": -1.2,
+    "history": [
+     0.0,
+     0.0,
+     0.0,
+     2.5,
+     0.9,
+     5.4,
+     1.8,
+     0.6
+    ],
+    "top_posts": [
+     {
+      "id": "li:7532539944054030336",
+      "kol": "Deepak Bhatt",
+      "platform": "linkedin",
+      "url": "https://www.linkedin.com/posts/dlbhattmd_cardiology-cardiovascular-activity-7532539944054030336-uXJt",
+      "created_at": "2026-11-28",
+      "is_repost": true,
+      "text": "See our ESC 2026 highlights regarding antithrombotic therapy | LinkedIn",
+      "summary": "Repost promoting ESC 2026 highlights on antithrombotic therapy.",
+      "topics": [
+       "antithrombotic"
+      ],
+      "trials": [],
+      "stance": "not_applicable",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 0,
+      "engagement": 0,
+      "region": "North America",
+      "industry": false
+     }
+    ],
+    "trending": false,
+    "cooling": false
+   },
+   {
+    "id": "interventional",
+    "label": "Interventional & physiology",
+    "group": "Imaging",
+    "posts": 0,
+    "posts_prev": 6,
+    "kols": [],
+    "n_kols": 0,
+    "share": 0.0,
+    "share_prev": 11.0,
+    "delta": -11.0,
+    "history": [
+     5.5,
+     0.0,
+     0.0,
+     11.7,
+     7.7,
+     4.7,
+     11.0,
+     0.0
+    ],
+    "top_posts": [],
+    "trending": false,
+    "cooling": true
+   },
+   {
+    "id": "womens_equity",
+    "label": "Women's heart & equity",
+    "group": "Populations",
+    "posts": 0,
+    "posts_prev": 2,
+    "kols": [],
+    "n_kols": 0,
+    "share": 0.0,
+    "share_prev": 6.0,
+    "delta": -6.0,
+    "history": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     4.0,
+     6.6,
+     6.0,
+     0.0
+    ],
+    "top_posts": [],
+    "trending": false,
+    "cooling": false
+   }
+  ],
+  "region_topic_labels": [
+   "Risk prediction",
+   "LDL & non-statins",
+   "Other",
+   "Lp(a)",
+   "GLP-1 / obesity",
+   "Lifestyle & nutrition"
+  ],
+  "regions": [
+   {
+    "region": "North America",
+    "posts": 10,
+    "top": [
+     {
+      "label": "Other",
+      "n": 2
+     },
+     {
+      "label": "GLP-1 / obesity",
+      "n": 2
+     },
+     {
+      "label": "Risk prediction",
+      "n": 2
+     }
+    ],
+    "cells": [
+     2,
+     0,
+     2,
+     0,
+     2,
+     0
+    ]
+   },
+   {
+    "region": "Europe",
+    "posts": 4,
+    "top": [
+     {
+      "label": "LDL & non-statins",
+      "n": 2
+     },
+     {
+      "label": "Global CV health",
+      "n": 1
+     },
+     {
+      "label": "Lp(a)",
+      "n": 1
+     }
+    ],
+    "cells": [
+     0,
+     2,
+     0,
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "region": "Global",
+    "posts": 3,
+    "top": [
+     {
+      "label": "Other",
+      "n": 1
+     },
+     {
+      "label": "CKM, diabetes & kidney",
+      "n": 1
+     },
+     {
+      "label": "Risk prediction",
+      "n": 1
+     }
+    ],
+    "cells": [
+     1,
+     0,
+     1,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "region": "Latin America",
+    "posts": 1,
+    "top": [
+     {
+      "label": "Lp(a)",
+      "n": 1
+     }
+    ],
+    "cells": [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "region": "Asia-Pacific",
+    "posts": 1,
+    "top": [
+     {
+      "label": "Other",
+      "n": 1
+     }
+    ],
+    "cells": [
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "trials": [
+   {
+    "name": "HORIZON",
+    "posts": 1,
+    "prev": 2,
+    "kols": [
+     "Raul Santos"
+    ],
+    "n_kols": 1,
+    "new": false
+   },
+   {
+    "name": "OCEAN(A)",
+    "posts": 1,
+    "prev": 0,
+    "kols": [
+     "Raul Santos"
+    ],
+    "n_kols": 1,
+    "new": true
+   },
+   {
+    "name": "CONFIDENCE",
+    "posts": 1,
+    "prev": 0,
+    "kols": [
+     "JACC"
+    ],
+    "n_kols": 1,
+    "new": true
+   }
+  ],
+  "papers": [],
+  "debates": [
+   {
+    "id": "li:7533193557520748544",
+    "kol": "Eric Topol",
+    "platform": "linkedin",
+    "url": "https://www.linkedin.com/posts/eric-topol-md-b83a7317_missed-opportunities-in-cardiovascular-medicine-activity-7533193557520748544-40Y5",
+    "created_at": "2026-11-30",
+    "is_repost": false,
+    "text": "There are so many missed opportunities for patients with potential risk for heart disease. A 12-minute video (+ transcript) https://lnkd.in/gk5UkUGD",
+    "summary": "Video on missed opportunities to identify patients at risk for heart disease.",
+    "topics": [
+     "risk_scores",
+     "lifestyle"
+    ],
+    "trials": [],
+    "stance": "critical",
+    "likes": 117,
+    "reposts": 0,
+    "replies": 13,
+    "engagement": 156,
+    "region": "North America",
+    "industry": false
+   },
+   {
+    "id": "bsky:at://did:plc:6vwezbhj7wwowu4sbur5npjk/app.bsky.feed.post/3n3k2zxxp322q",
+    "kol": "Eric Topol",
+    "platform": "bluesky",
+    "url": "https://bsky.app/profile/erictopol.bsky.social/post/3n3k2zxxp322q",
+    "created_at": "2026-11-30",
+    "is_repost": false,
+    "text": "There are so many missed opportunities for patients with potential risk for heart disease. A 12-minute video (+ transcript)\n erictopol.substack.com/p/missed-opp...",
+    "summary": "Substack piece on missed opportunities to identify patients at risk for heart disease, with video.",
+    "topics": [
+     "risk_scores",
+     "lifestyle"
+    ],
+    "trials": [],
+    "stance": "critical",
+    "likes": 83,
+    "reposts": 24,
+    "replies": 6,
+    "engagement": 149,
+    "region": "North America",
+    "industry": false
+   }
+  ],
+  "top_posts": [
+   {
+    "id": "li:7533193557520748544",
+    "kol": "Eric Topol",
+    "platform": "linkedin",
+    "url": "https://www.linkedin.com/posts/eric-topol-md-b83a7317_missed-opportunities-in-cardiovascular-medicine-activity-7533193557520748544-40Y5",
+    "created_at": "2026-11-30",
+    "is_repost": false,
+    "text": "There are so many missed opportunities for patients with potential risk for heart disease. A 12-minute video (+ transcript) https://lnkd.in/gk5UkUGD",
+    "summary": "Video on missed opportunities to identify patients at risk for heart disease.",
+    "topics": [
+     "risk_scores",
+     "lifestyle"
+    ],
+    "trials": [],
+    "stance": "critical",
+    "likes": 117,
+    "reposts": 0,
+    "replies": 13,
+    "engagement": 156,
+    "region": "North America",
+    "industry": false
+   },
+   {
+    "id": "bsky:at://did:plc:6vwezbhj7wwowu4sbur5npjk/app.bsky.feed.post/3n3k2zxxp322q",
+    "kol": "Eric Topol",
+    "platform": "bluesky",
+    "url": "https://bsky.app/profile/erictopol.bsky.social/post/3n3k2zxxp322q",
+    "created_at": "2026-11-30",
+    "is_repost": false,
+    "text": "There are so many missed opportunities for patients with potential risk for heart disease. A 12-minute video (+ transcript)\n erictopol.substack.com/p/missed-opp...",
+    "summary": "Substack piece on missed opportunities to identify patients at risk for heart disease, with video.",
+    "topics": [
+     "risk_scores",
+     "lifestyle"
+    ],
+    "trials": [],
+    "stance": "critical",
+    "likes": 83,
+    "reposts": 24,
+    "replies": 6,
+    "engagement": 149,
+    "region": "North America",
+    "industry": false
+   },
+   {
+    "id": "li:7533170090540830720",
+    "kol": "Kausik Ray",
+    "platform": "linkedin",
+    "url": "https://www.linkedin.com/posts/kausik-ray-md-fmedsci-19033118_timing-of-statin-initiation-and-lifetime-activity-7533170090540830720-KGsh",
+    "created_at": "2026-11-30",
+    "is_repost": false,
+    "text": "Our latest paper Fantastic work led by Jessica Schubert The concept of timing of LLT and cumulative LDL exposure using observed measurements and interventions out in Lancet Regional Health Europe https://lnkd.in/eWqg3FC5",
+    "summary": "New paper on timing of lipid-lowering therapy and cumulative LDL exposure in Lancet Regional Health Europe.",
+    "topics": [
+     "ldl_nonstatin",
+     "risk_scores"
+    ],
+    "trials": [],
+    "stance": "supportive",
+    "likes": 67,
+    "reposts": 0,
+    "replies": 3,
+    "engagement": 76,
+    "region": "Europe",
+    "industry": false
+   },
+   {
+    "id": "li:7531091006457405440",
+    "kol": "Kausik Ray",
+    "platform": "linkedin",
+    "url": "https://www.linkedin.com/posts/kausik-ray-md-fmedsci-19033118_came-back-from-two-days-both-hopeful-and-activity-7531091006457405440-S-OP",
+    "created_at": "2026-11-24",
+    "is_repost": false,
+    "text": "Came back from two days both hopeful and inspired. This is the room the 52 countries that founded the UN sat in post WW2 in 1946. Then as now there is hope to solve big challenges if we work together. Genuinely hopeful. So many people from governments , finance, life science, NGOs, advocacy . Health needs to be in all areas of public policy. That was a key take away. Can\u2019t wait to see what happens",
+    "summary": "Reflects hopefully on a UN-style multisector meeting; health should be built into all public policy.",
+    "topics": [
+     "global_health"
+    ],
+    "trials": [],
+    "stance": "supportive",
+    "likes": 52,
+    "reposts": 0,
+    "replies": 0,
+    "engagement": 52,
+    "region": "Europe",
+    "industry": false
+   },
+   {
+    "id": "li:7532065895364493312",
+    "kol": "C. Michael Gibson",
+    "platform": "linkedin",
+    "url": "https://www.linkedin.com/posts/cmichaelgibson_baiminstitute-activity-7532065895364493312-xSzG",
+    "created_at": "2026-11-27",
+    "is_repost": false,
+    "text": "Reminder! Join us for Baim Grand Rounds on Monday, November 30, 2026, at 9:30 am EST with Yu Mi (Yumi) K. , presenting \"The Many Faces of Obesity: Diverse Phenotypes, Expanding Therapeutic Horizons.\" Zoom link: https://lnkd.in/ezPRieBR #BaimInstitute",
+    "summary": "Announces Baim Grand Rounds talk on diverse obesity phenotypes and expanding therapeutic options.",
+    "topics": [
+     "incretins_obesity"
+    ],
+    "trials": [],
+    "stance": "not_applicable",
+    "likes": 35,
+    "reposts": 0,
+    "replies": 1,
+    "engagement": 38,
+    "region": "North America",
+    "industry": false
+   },
+   {
+    "id": "li:7531778531467419649",
+    "kol": "Raul Santos",
+    "platform": "linkedin",
+    "url": "https://www.linkedin.com/posts/raul-santos-0501733_risco-de-infarto-%C3%A9-cedo-para-jogar-fora-activity-7531778531467419649-DiRh",
+    "created_at": "2026-11-26",
+    "is_repost": false,
+    "text": "Discussing Lp(a) and the HORIZON trial results for the Brazilian population with the journalist Lucia Helena. We still have a lot to learn about Lp(a) over the next few years. At the moment: measure Lp(a), stratify cardiovascular risk, control other risk factors, especially LDL-C! We have lost the horizon, although we are still navigating in the OCEAN(a). #Cardiovascular #Prevention #Cholesterol S",
+    "summary": "Discusses HORIZON Lp(a) trial results with a Brazilian journalist; advises measuring Lp(a) and controlling LDL-C.",
+    "topics": [
+     "lpa",
+     "trial_methods"
+    ],
+    "trials": [
+     "HORIZON",
+     "OCEAN(A)"
+    ],
+    "stance": "neutral",
+    "likes": 24,
+    "reposts": 0,
+    "replies": 0,
+    "engagement": 24,
+    "region": "Latin America",
+    "industry": false
+   },
+   {
+    "id": "li:7531181524159922176",
+    "kol": "Deepak Bhatt",
+    "platform": "linkedin",
+    "url": "https://www.linkedin.com/posts/dlbhattmd_cardiology-cardiovascular-prevention-activity-7531181524159922176-LtUG",
+    "created_at": "2026-11-25",
+    "is_repost": false,
+    "text": "#cardiology #cardiovascular #prevention #imaging",
+    "summary": "Hashtag-only post tagged cardiology, cardiovascular, prevention and imaging.",
+    "topics": [
+     "cac_ccta"
+    ],
+    "trials": [],
+    "stance": "not_applicable",
+    "likes": 17,
+    "reposts": 0,
+    "replies": 1,
+    "engagement": 20,
+    "region": "North America",
+    "industry": false
+   },
+   {
+    "id": "li:7531639398736601089",
+    "kol": "Alberico Catapano",
+    "platform": "linkedin",
+    "url": "https://www.linkedin.com/posts/alberico-catapano-50440110b_familial-hypercholesterolaemia-in-children-activity-7531639398736601089-tnhY",
+    "created_at": "2026-11-26",
+    "is_repost": false,
+    "text": "Familial Hypercholesterolaemia in Children and Adolescents: Early Action Matters! Early diagnosis and timely treatment of familial hypercholesterolaemia (FH) are essential to reduce lifelong LDL-C exposure and prevent premature cardiovascular disease. Our updated consensus document provides an overview of the latest evidence and recommendations, addressing early diagnosis, lifestyle interventions ",
+    "summary": "Updated consensus on pediatric familial hypercholesterolaemia: early diagnosis, lifestyle and lipid-lowering therapy.",
+    "topics": [
+     "ldl_nonstatin",
+     "risk_scores"
+    ],
+    "trials": [],
+    "stance": "supportive",
+    "likes": 19,
+    "reposts": 0,
+    "replies": 0,
+    "engagement": 19,
+    "region": "Europe",
+    "industry": false
+   },
+   {
+    "id": "li:7531431119766835200",
+    "kol": "Deepak Bhatt",
+    "platform": "linkedin",
+    "url": "https://www.linkedin.com/posts/dlbhattmd_cardiology-cardiovascular-trials-activity-7531431119766835200-oTtv",
+    "created_at": "2026-11-25",
+    "is_repost": false,
+    "text": "#cardiology #cardiovascular #trials #prevention",
+    "summary": "Hashtag-only post tagged cardiology, cardiovascular, trials and prevention.",
+    "topics": [
+     "other"
+    ],
+    "trials": [],
+    "stance": "not_applicable",
+    "likes": 14,
+    "reposts": 0,
+    "replies": 1,
+    "engagement": 17,
+    "region": "North America",
+    "industry": false
+   },
+   {
+    "id": "li:7533149854634512384",
+    "kol": "Alberico Catapano",
+    "platform": "linkedin",
+    "url": "https://www.linkedin.com/posts/alberico-catapano-50440110b_frontiers-identifying-barriers-to-lipoprotein-activity-7533149854634512384-ocwc",
+    "created_at": "2026-11-30",
+    "is_repost": false,
+    "text": "Bringing Lp(a) testing into clinical practice in Italy Despite being a major genetically determined cardiovascular risk factor, Lipoprotein(a) [Lp(a)] remains under-tested in Italy, even with available guidelines and reimbursed testing. Our project used an implementation science approach (BCW and COM-B models) to identify key barriers and develop practical strategies to promote Lp(a) testing in se",
+    "summary": "Implementation study to increase Lp(a) testing in secondary prevention in Italy, targeting barriers and strategies.",
+    "topics": [
+     "lpa",
+     "risk_scores"
+    ],
+    "trials": [],
+    "stance": "supportive",
+    "likes": 17,
+    "reposts": 0,
+    "replies": 0,
+    "engagement": 17,
+    "region": "Europe",
+    "industry": false
+   },
+   {
+    "id": "li:7533283807257358338",
+    "kol": "C. Michael Gibson",
+    "platform": "linkedin",
+    "url": "https://www.linkedin.com/posts/cmichaelgibson_dr-javed-butler-and-i-discuss-the-biggest-activity-7533283807257358338-hWRT",
+    "created_at": "2026-11-30",
+    "is_repost": false,
+    "text": "Dr. Javed Butler and I discuss the biggest cardiorenal developments to emerge from International Symposium on Amyloidosis 2026. We explore the latest acoramidis data in ATTR-CM, including insights into kidney function, real-world clinical outcomes, first-line treatment patterns, and what these findings may mean for clinical practice. Watch video here: https://clinicaltrialresults.org/wp-content/up",
+    "summary": "Video discussion of acoramidis cardiorenal data and real-world outcomes in ATTR-CM; sponsored by BridgeBio.",
+    "topics": [
+     "heart_failure"
+    ],
+    "trials": [],
+    "stance": "neutral",
+    "likes": 11,
+    "reposts": 0,
+    "replies": 0,
+    "engagement": 11,
+    "region": "North America",
+    "industry": false
+   },
+   {
+    "id": "li:7532832270928281600",
+    "kol": "Deepak Bhatt",
+    "platform": "linkedin",
+    "url": "https://www.linkedin.com/posts/dlbhattmd_esc-congress-2026-antithrombotic-highlights-activity-7532832270928281600-ZFR0",
+    "created_at": "2026-11-29",
+    "is_repost": false,
+    "text": "#cardiology #cardiovascular",
+    "summary": "Hashtag-only post tagged cardiology and cardiovascular.",
+    "topics": [
+     "other"
+    ],
+    "trials": [],
+    "stance": "not_applicable",
+    "likes": 7,
+    "reposts": 0,
+    "replies": 1,
+    "engagement": 10,
+    "region": "North America",
+    "industry": false
+   }
+  ],
+  "active_kols": [
+   {
+    "name": "Deepak Bhatt",
+    "posts": 4,
+    "engagement": 47,
+    "region": "North America",
+    "industry": false
+   },
+   {
+    "name": "JACC",
+    "posts": 3,
+    "engagement": 3,
+    "region": "Global",
+    "industry": false
+   },
+   {
+    "name": "C. Michael Gibson",
+    "posts": 3,
+    "engagement": 53,
+    "region": "North America",
+    "industry": false
+   },
+   {
+    "name": "Eric Topol",
+    "posts": 3,
+    "engagement": 391,
+    "region": "North America",
+    "industry": false
+   },
+   {
+    "name": "Kausik Ray",
+    "posts": 2,
+    "engagement": 128,
+    "region": "Europe",
+    "industry": false
+   },
+   {
+    "name": "Alberico Catapano",
+    "posts": 2,
+    "engagement": 36,
+    "region": "Europe",
+    "industry": false
+   },
+   {
+    "name": "Raul Santos",
+    "posts": 1,
+    "engagement": 24,
+    "region": "Latin America",
+    "industry": false
+   },
+   {
+    "name": "Clara Chow",
+    "posts": 1,
+    "engagement": 0,
+    "region": "Asia-Pacific",
+    "industry": false
+   }
+  ],
+  "coverage": {
+   "kols_total": 91,
+   "kols_bluesky": 20,
+   "kols_linkedin": 58,
+   "kols_active": 8,
+   "posts_total": 27,
+   "posts_relevant": 19,
+   "posts_prev": 22,
+   "by_platform": {
+    "linkedin": 22,
+    "bluesky": 5
+   }
+  },
+  "post_links": {
+   "li:7533193557520748544": {
+    "kol": "Eric Topol",
+    "url": "https://www.linkedin.com/posts/eric-topol-md-b83a7317_missed-opportunities-in-cardiovascular-medicine-activity-7533193557520748544-40Y5"
+   },
+   "bsky:at://did:plc:6vwezbhj7wwowu4sbur5npjk/app.bsky.feed.post/3n3k2zxxp322q": {
+    "kol": "Eric Topol",
+    "url": "https://bsky.app/profile/erictopol.bsky.social/post/3n3k2zxxp322q"
+   },
+   "bsky:at://did:plc:jwzy5n3oeilxt72mt4ei4p7g/app.bsky.feed.post/3n3k4vsbowk2k:rp:erictopol.bsky.social": {
+    "kol": "Eric Topol",
+    "url": "https://bsky.app/profile/jorgenponder.bsky.social/post/3n3k4vsbowk2k"
+   },
+   "li:7533170090540830720": {
+    "kol": "Kausik Ray",
+    "url": "https://www.linkedin.com/posts/kausik-ray-md-fmedsci-19033118_timing-of-statin-initiation-and-lifetime-activity-7533170090540830720-KGsh"
+   },
+   "li:7532065895364493312": {
+    "kol": "C. Michael Gibson",
+    "url": "https://www.linkedin.com/posts/cmichaelgibson_baiminstitute-activity-7532065895364493312-xSzG"
+   },
+   "li:7531778531467419649": {
+    "kol": "Raul Santos",
+    "url": "https://www.linkedin.com/posts/raul-santos-0501733_risco-de-infarto-%C3%A9-cedo-para-jogar-fora-activity-7531778531467419649-DiRh"
+   },
+   "li:7531639398736601089": {
+    "kol": "Alberico Catapano",
+    "url": "https://www.linkedin.com/posts/alberico-catapano-50440110b_familial-hypercholesterolaemia-in-children-activity-7531639398736601089-tnhY"
+   },
+   "li:7533149854634512384": {
+    "kol": "Alberico Catapano",
+    "url": "https://www.linkedin.com/posts/alberico-catapano-50440110b_frontiers-identifying-barriers-to-lipoprotein-activity-7533149854634512384-ocwc"
+   },
+   "li:7533283807257358338": {
+    "kol": "C. Michael Gibson",
+    "url": "https://www.linkedin.com/posts/cmichaelgibson_dr-javed-butler-and-i-discuss-the-biggest-activity-7533283807257358338-hWRT"
+   },
+   "li:7533168227917692928": {
+    "kol": "C. Michael Gibson",
+    "url": "https://www.linkedin.com/posts/cmichaelgibson_baiminstitute-activity-7533168227917692928-xECD"
+   },
+   "bsky:at://did:plc:4ishw7rkrolkkkvqvkdcdgvl/app.bsky.feed.post/3n3kc74nuui2b": {
+    "kol": "JACC",
+    "url": "https://bsky.app/profile/jaccjournals.bsky.social/post/3n3kc74nuui2b"
+   },
+   "bsky:at://did:plc:4ishw7rkrolkkkvqvkdcdgvl/app.bsky.feed.post/3n3kwcrh6qk24": {
+    "kol": "JACC",
+    "url": "https://bsky.app/profile/jaccjournals.bsky.social/post/3n3kwcrh6qk24"
+   }
+  }
+ },
+ "digest": {
+  "headline": "Risk prediction and missed prevention opportunities dominated a low-volume week (7 of 19 relevant posts), led by Eric Topol's video on under-used risk information, including retinal imaging.",
+  "key_points": [
+   {
+    "title": "Topol: missed opportunities in risk detection",
+    "body": "Eric Topol posted a 12-minute video with transcript on LinkedIn and Bluesky about missed opportunities for patients at potential risk of heart disease (critical stance). A Bluesky repost quoted him on the retina as a rich image that could give a calcium score and predict heart attack and stroke, with this information \"not being used\".",
+    "post_ids": [
+     "li:7533193557520748544",
+     "bsky:at://did:plc:6vwezbhj7wwowu4sbur5npjk/app.bsky.feed.post/3n3k2zxxp322q",
+     "bsky:at://did:plc:jwzy5n3oeilxt72mt4ei4p7g/app.bsky.feed.post/3n3k4vsbowk2k:rp:erictopol.bsky.social"
+    ]
+   },
+   {
+    "title": "Kausik Ray: timing of LLT and cumulative LDL",
+    "body": "Kausik Ray shared a new Lancet Regional Health Europe paper, led by Jessica Schubert, on the timing of lipid-lowering therapy and cumulative LDL exposure. It uses observed measurements and interventions. Alberico Catapano's updated consensus on familial hypercholesterolaemia in children and adolescents also stressed early diagnosis and treatment to reduce lifelong LDL-C exposure.",
+    "post_ids": [
+     "li:7533170090540830720",
+     "li:7531639398736601089"
+    ]
+   },
+   {
+    "title": "Lp(a): HORIZON reaction and Italian testing gap",
+    "body": "Raul Santos discussed the HORIZON results for Brazil. His advice was to measure Lp(a), stratify risk and control other risk factors, especially LDL-C. He added that \"we have lost the horizon\" while still navigating \"the OCEAN(a)\". Catapano described an implementation-science project (BCW and COM-B) to address under-testing of Lp(a) in Italy despite guidelines and reimbursement.",
+    "post_ids": [
+     "li:7531778531467419649",
+     "li:7533149854634512384"
+    ]
+   },
+   {
+    "title": "JACC: residual risk as under-delivered therapy",
+    "body": "A JACC Bluesky post argued that residual CV risk does not always mean treatments are failing. Patients may not be getting the full benefit of existing therapies, so prevention opportunities may be overlooked.",
+    "post_ids": [
+     "bsky:at://did:plc:4ishw7rkrolkkkvqvkdcdgvl/app.bsky.feed.post/3n3kwcrh6qk24"
+    ]
+   },
+   {
+    "title": "CONFIDENCE: finerenone plus empagliflozin tolerability",
+    "body": "JACC highlighted CONFIDENCE in CKD with type 2 diabetes. Starting finerenone and empagliflozin together appeared hemodynamically well tolerated, with infrequent hypotension.",
+    "post_ids": [
+     "bsky:at://did:plc:4ishw7rkrolkkkvqvkdcdgvl/app.bsky.feed.post/3n3kc74nuui2b"
+    ]
+   },
+   {
+    "title": "Obesity phenotypes and ATTR-CM at Gibson's channels",
+    "body": "C. Michael Gibson promoted Baim Grand Rounds on obesity phenotypes (Nov 30). He also posted a discussion with Javed Butler on acoramidis data in ATTR-CM from the International Symposium on Amyloidosis 2026. It covered kidney function, real-world outcomes and first-line treatment patterns.",
+    "post_ids": [
+     "li:7532065895364493312",
+     "li:7533168227917692928",
+     "li:7533283807257358338"
+    ]
+   }
+  ],
+  "debates": [
+   "No direct disagreement this week. Topol's critical framing (information not used) and JACC's framing (existing therapies not fully delivered) both point to implementation gaps, rather than treatment failure, as the issue."
+  ],
+  "regional": [
+   {
+    "region": "North America",
+    "note": "Most active region (10 posts): Topol on risk prediction, Gibson on obesity and ATTR-CM, Bhatt posting hashtag-only or link-only items."
+   },
+   {
+    "region": "Europe",
+    "note": "Ray and Catapano focused on LDL exposure, FH in children and Lp(a) testing. Ray also posted from a UN-hosted event on health in all public policy."
+   },
+   {
+    "region": "Latin America",
+    "note": "Santos covered Lp(a) and HORIZON for a Brazilian audience."
+   },
+   {
+    "region": "Asia-Pacific",
+    "note": "Clara Chow shared a comprehensive SCAD review, with the comment \"still lots to do\"."
+   }
+  ],
+  "watch_next": [
+   "ACC.27/WCCardio in Houston: JACC says the late-breaking clinical trial submission deadline is Dec. 1, 1 p.m. ET.",
+   "Santos says Lp(a) still has much to learn over the next few years, with OCEAN(a) ongoing."
+  ],
+  "generated_by": "claude-sonnet-5-5"
+ }
+}
