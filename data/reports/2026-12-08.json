@@ -1,0 +1,2058 @@
+{
+ "stats": {
+  "start": "2026-12-01T03:08:13.471025+00:00",
+  "end": "2026-12-08T03:08:13.471025+00:00",
+  "label": "Dec 01 \u2013 Dec 08, 2026",
+  "week_labels": [
+   "Oct 20",
+   "Oct 27",
+   "Nov 03",
+   "Nov 10",
+   "Nov 17",
+   "Nov 24",
+   "Dec 01",
+   "Dec 08"
+  ],
+  "topics": [
+   {
+    "id": "ai_digital",
+    "label": "AI & digital health",
+    "group": "Methods",
+    "posts": 6,
+    "posts_prev": 1,
+    "kols": [
+     "Eric Topol",
+     "Erin Michos",
+     "Rohan Khera"
+    ],
+    "n_kols": 3,
+    "share": 16.6,
+    "share_prev": 3.3,
+    "delta": 13.2,
+    "history": [
+     0.0,
+     0.0,
+     0.0,
+     10.1,
+     12.8,
+     0.4,
+     3.3,
+     16.6
+    ],
+    "top_posts": [
+     {
+      "id": "li:7534651569867309056",
+      "kol": "Eric Topol",
+      "platform": "linkedin",
+      "url": "https://www.linkedin.com/posts/eric-topol-md-b83a7317_ai-correctly-detected-every-case-of-kidney-activity-7534651569867309056-DA1q",
+      "created_at": "2026-12-04",
+      "is_repost": false,
+      "text": "AI correctly detected every case of kidney cancer from low-dose CT without contrast dye during real world screening of 4,000 participants, outperforming radiologists https://lnkd.in/gJJpcg4s",
+      "summary": "Eric Topol shares AI detecting kidney cancer on low-dose CT screening, outperforming radiologists.",
+      "topics": [
+       "ai_digital",
+       "cac_ccta"
+      ],
+      "trials": [],
+      "stance": "supportive",
+      "likes": 364,
+      "reposts": 0,
+      "replies": 19,
+      "engagement": 421,
+      "region": "North America",
+      "industry": false
+     },
+     {
+      "id": "li:7533594526687539200",
+      "kol": "Eric Topol",
+      "platform": "linkedin",
+      "url": "https://www.linkedin.com/posts/eric-topol-md-b83a7317_long-term-alcohol-consumption-and-mortality-activity-7533594526687539200-fNS3",
+      "created_at": "2026-12-01",
+      "is_repost": false,
+      "text": "On alcohol intake: A new study from prospective cohorts in Sweden showed that moderate drinking (2-7 drinks per week) was associated with less all-cause and cardiovascular mortality https://lnkd.in/g9H8ZyK8 On avoiding alcohol intake: A new way to enhance mocktails using machine learning! https://lnkd.in/gsKhj62W",
+      "summary": "Shares a Swedish cohort showing moderate drinking linked to lower mortality, plus an ML mocktail item.",
+      "topics": [
+       "lifestyle",
+       "ai_digital"
+      ],
+      "trials": [],
+      "stance": "neutral",
+      "likes": 208,
+      "reposts": 0,
+      "replies": 60,
+      "engagement": 388,
+      "region": "North America",
+      "industry": false
+     },
+     {
+      "id": "bsky:at://did:plc:6vwezbhj7wwowu4sbur5npjk/app.bsky.feed.post/3n3u6sjqjos2h",
+      "kol": "Eric Topol",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/erictopol.bsky.social/post/3n3u6sjqjos2h",
+      "created_at": "2026-12-04",
+      "is_repost": false,
+      "text": "AI correctly detected every case of kidney cancer from low-dose CT without contrast dye during real world screening of 4,000 participants, outperforming radiologists\nnature.com/articles/s44...",
+      "summary": "AI detected all kidney cancers on low-dose CT screening of 4,000 participants, outperforming radiologists.",
+      "topics": [
+       "ai_digital",
+       "cac_ccta"
+      ],
+      "trials": [],
+      "stance": "supportive",
+      "likes": 137,
+      "reposts": 46,
+      "replies": 3,
+      "engagement": 238,
+      "region": "North America",
+      "industry": false
+     }
+    ],
+    "trending": true,
+    "cooling": false
+   },
+   {
+    "id": "other",
+    "label": "Other",
+    "group": "Other cardiology",
+    "posts": 9,
+    "posts_prev": 4,
+    "kols": [
+     "Erin Michos",
+     "Fausto Pinto",
+     "JACC",
+     "Kausik Ray",
+     "Ron Blankstein"
+    ],
+    "n_kols": 5,
+    "share": 12.2,
+    "share_prev": 11.9,
+    "delta": 0.2,
+    "history": [
+     0.0,
+     0.0,
+     68.5,
+     26.7,
+     30.4,
+     25.8,
+     11.9,
+     12.2
+    ],
+    "top_posts": [
+     {
+      "id": "li:7533542207564271618",
+      "kol": "Ron Blankstein",
+      "platform": "linkedin",
+      "url": "https://www.linkedin.com/posts/ron-blankstein-46953124b_i-am-excited-to-share-that-on-march-1-after-activity-7533542207564271618-CVI2",
+      "created_at": "2026-12-01",
+      "is_repost": false,
+      "text": "I am excited to share that on March 1, after more than 20 years at Brigham and Women's Hospital & Mass General Brigham , I will join Heartflow 's executive leadership team as Chief Scientific Officer. For years, I have been impressed by Heartflow, which is at the forefront of applying AI to improve the detection and management of coronary artery disease. I have been particularly drawn to its commi",
+      "summary": "Ron Blankstein announces joining HeartFlow as Chief Scientific Officer, continuing preventive cardiology practice at BWH.",
+      "topics": [
+       "cac_ccta",
+       "other"
+      ],
+      "trials": [],
+      "stance": "not_applicable",
+      "likes": 83,
+      "reposts": 0,
+      "replies": 19,
+      "engagement": 140,
+      "region": "North America",
+      "industry": false
+     },
+     {
+      "id": "li:7534995376735485953",
+      "kol": "Fausto Pinto",
+      "platform": "linkedin",
+      "url": "https://www.linkedin.com/posts/fausto-pinto-a7897913_it-is-an-absolute-delight-to-witness-the-activity-7534995376735485953-ASRg",
+      "created_at": "2026-12-05",
+      "is_repost": false,
+      "text": "It is an absolute delight to witness the growth and fantastic development of something you helped to create. I spent the last couple of days in Milano, attending European Association of Cardiovascular Imaging - EACVI Congress. Twenty three years after we created the EAE, then became EACVI, of which I had the privilege of being the first President, it is indeed fantastic to see the enthusiasm, the ",
+      "summary": "Reflects on EACVI Congress in Milan, its growth, new leadership, and plans for Lisbon next year.",
+      "topics": [
+       "other"
+      ],
+      "trials": [],
+      "stance": "supportive",
+      "likes": 40,
+      "reposts": 0,
+      "replies": 4,
+      "engagement": 52,
+      "region": "Europe",
+      "industry": false
+     },
+     {
+      "id": "li:7535156371936202752",
+      "kol": "Kausik Ray",
+      "platform": "linkedin",
+      "url": "https://www.linkedin.com/posts/kausik-ray-md-fmedsci-19033118_great-few-days-at-csi-in-bengaluru-representing-activity-7535156371936202752-Z-ab",
+      "created_at": "2026-12-06",
+      "is_repost": false,
+      "text": "Great few days at CSI in Bengaluru representing EAS Great to see Prof Ng and Prof Nordestgaard receive fellowships of the CSI",
+      "summary": "Reports representing EAS at CSI Bengaluru and congratulates Ng and Nordestgaard on CSI fellowships.",
+      "topics": [
+       "other"
+      ],
+      "trials": [],
+      "stance": "supportive",
+      "likes": 28,
+      "reposts": 0,
+      "replies": 0,
+      "engagement": 28,
+      "region": "Europe",
+      "industry": false
+     }
+    ],
+    "trending": false,
+    "cooling": false
+   },
+   {
+    "id": "ldl_nonstatin",
+    "label": "LDL & non-statins",
+    "group": "Lipids",
+    "posts": 7,
+    "posts_prev": 2,
+    "kols": [
+     "Gabriel Steg",
+     "JACC",
+     "Kausik Ray",
+     "Raul Santos"
+    ],
+    "n_kols": 4,
+    "share": 11.2,
+    "share_prev": 10.7,
+    "delta": 0.5,
+    "history": [
+     0.0,
+     0.0,
+     12.4,
+     7.7,
+     4.2,
+     17.6,
+     10.7,
+     11.2
+    ],
+    "top_posts": [
+     {
+      "id": "li:7535392785424838657",
+      "kol": "Raul Santos",
+      "platform": "linkedin",
+      "url": "https://www.linkedin.com/posts/raul-santos-0501733_prevention-cardiovascular-cholesterol-activity-7535392785424838657-OQyD",
+      "created_at": "2026-12-06",
+      "is_repost": false,
+      "text": "Last week, I participated in 2 international meetings: the PerMed FH symposium in Sintra, Portugal, and the LACE LATAM summit in Mexico City (virtually). At PerMed FH I discussed the state of the art of Familial Hypercholesterolemia and my vision for the future of disease diagnosis and management. In LACE, I discussed the lack of adequate LDL-C control in LATAM countries and how to close this impo",
+      "summary": "Recaps PerMed FH and LACE LATAM talks on FH, LDL-C control gaps in Latin America, and PCSK9 access.",
+      "topics": [
+       "ldl_nonstatin",
+       "global_health",
+       "lpa"
+      ],
+      "trials": [],
+      "stance": "supportive",
+      "likes": 27,
+      "reposts": 0,
+      "replies": 1,
+      "engagement": 30,
+      "region": "Latin America",
+      "industry": false
+     },
+     {
+      "id": "li:7534240168262946816",
+      "kol": "Kausik Ray",
+      "platform": "linkedin",
+      "url": "https://www.linkedin.com/posts/kausik-ray-md-fmedsci-19033118_dose-and-dosing-interval-for-sustained-lipoprotein-activity-7534240168262946816-WAju",
+      "created_at": "2026-12-03",
+      "is_repost": false,
+      "text": "When I first got involved with siRNA development. I conceptualised the concept of time averaged reductions. Here we extend all of this and more to inform the wider community about how siRNA based treatments should be viewed both in terms of individual control of a biological parameter over time, how population level control should be assessed and much more. Turns out our empirical approach proves ",
+      "summary": "Kausik Ray presents time-averaged reduction framework for siRNA therapies, published in AJPC, with empirical analysis.",
+      "topics": [
+       "trial_methods",
+       "ldl_nonstatin"
+      ],
+      "trials": [],
+      "stance": "supportive",
+      "likes": 29,
+      "reposts": 0,
+      "replies": 0,
+      "engagement": 29,
+      "region": "Europe",
+      "industry": false
+     },
+     {
+      "id": "li:7534371046674636801",
+      "kol": "Gabriel Steg",
+      "platform": "linkedin",
+      "url": "https://fr.linkedin.com/posts/philippe-gabriel-steg-b51320a_effet-dabaisser-fort-le-ldl-en-prevention-activity-7534371046674636801-W-Za",
+      "created_at": "2026-12-03",
+      "is_repost": false,
+      "text": "effet d\u2019abaisser fort le LDL en prevention primaire chez des patients deja bien traites\u2026",
+      "summary": "Gabriel Steg briefly notes the effect of strongly lowering LDL in primary prevention in already well-treated patients.",
+      "topics": [
+       "ldl_nonstatin"
+      ],
+      "trials": [],
+      "stance": "neutral",
+      "likes": 19,
+      "reposts": 0,
+      "replies": 0,
+      "engagement": 19,
+      "region": "Europe",
+      "industry": false
+     }
+    ],
+    "trending": false,
+    "cooling": false
+   },
+   {
+    "id": "lifestyle",
+    "label": "Lifestyle & nutrition",
+    "group": "Prevention strategy",
+    "posts": 7,
+    "posts_prev": 2,
+    "kols": [
+     "C. Michael Gibson",
+     "Eric Topol",
+     "Erin Michos",
+     "JACC",
+     "World Heart Federation"
+    ],
+    "n_kols": 5,
+    "share": 11.1,
+    "share_prev": 7.1,
+    "delta": 4.0,
+    "history": [
+     0.0,
+     66.7,
+     0.0,
+     5.2,
+     0.0,
+     8.0,
+     7.1,
+     11.1
+    ],
+    "top_posts": [
+     {
+      "id": "li:7534287737684770816",
+      "kol": "Eric Topol",
+      "platform": "linkedin",
+      "url": "https://www.linkedin.com/posts/eric-topol-md-b83a7317_exercise-trains-the-vagal-nerve-and-autonomic-activity-7534287737684770816-WPEd",
+      "created_at": "2026-12-03",
+      "is_repost": false,
+      "text": "Exercise trains the vagal nerve and autonomic nervous system by promoting neuroplasticity https://lnkd.in/grkE8upC",
+      "summary": "Eric Topol shares a link claiming exercise trains the vagus nerve and autonomic system via neuroplasticity.",
+      "topics": [
+       "lifestyle"
+      ],
+      "trials": [],
+      "stance": "neutral",
+      "likes": 310,
+      "reposts": 0,
+      "replies": 28,
+      "engagement": 394,
+      "region": "North America",
+      "industry": false
+     },
+     {
+      "id": "li:7533594526687539200",
+      "kol": "Eric Topol",
+      "platform": "linkedin",
+      "url": "https://www.linkedin.com/posts/eric-topol-md-b83a7317_long-term-alcohol-consumption-and-mortality-activity-7533594526687539200-fNS3",
+      "created_at": "2026-12-01",
+      "is_repost": false,
+      "text": "On alcohol intake: A new study from prospective cohorts in Sweden showed that moderate drinking (2-7 drinks per week) was associated with less all-cause and cardiovascular mortality https://lnkd.in/g9H8ZyK8 On avoiding alcohol intake: A new way to enhance mocktails using machine learning! https://lnkd.in/gsKhj62W",
+      "summary": "Shares a Swedish cohort showing moderate drinking linked to lower mortality, plus an ML mocktail item.",
+      "topics": [
+       "lifestyle",
+       "ai_digital"
+      ],
+      "trials": [],
+      "stance": "neutral",
+      "likes": 208,
+      "reposts": 0,
+      "replies": 60,
+      "engagement": 388,
+      "region": "North America",
+      "industry": false
+     },
+     {
+      "id": "li:7534778547664490496",
+      "kol": "Erin Michos",
+      "platform": "linkedin",
+      "url": "https://www.linkedin.com/posts/erinmichos_wcirdc2026-activity-7534778547664490496-enpk",
+      "created_at": "2026-12-05",
+      "is_repost": false,
+      "text": "Here at #WCIRDC2026 meeting, we heard an exciting talk on the use of Digital Health & AI in CKM management by my Hopkins Ciccarone Center colleague Professor Seth Shay Martin . With a shout out to our AHA funded Corrie Health mTech Cardiac Rehab trial. We also learned about the ADVOCATE program which is building an agentic AI for cardiovascular care, particularly heart failure.",
+      "summary": "Reports WCIRDC talk on digital health and AI in CKM care, cardiac rehab trial, and ADVOCATE agentic AI for heart failure.",
+      "topics": [
+       "ai_digital",
+       "ckm_diabetes",
+       "lifestyle"
+      ],
+      "trials": [],
+      "stance": "supportive",
+      "likes": 22,
+      "reposts": 0,
+      "replies": 1,
+      "engagement": 25,
+      "region": "North America",
+      "industry": false
+     }
+    ],
+    "trending": true,
+    "cooling": false
+   },
+   {
+    "id": "cac_ccta",
+    "label": "CAC, CCTA & plaque",
+    "group": "Imaging",
+    "posts": 4,
+    "posts_prev": 1,
+    "kols": [
+     "C. Michael Gibson",
+     "Eric Topol",
+     "Ron Blankstein"
+    ],
+    "n_kols": 3,
+    "share": 9.9,
+    "share_prev": 4.5,
+    "delta": 5.4,
+    "history": [
+     0.0,
+     0.0,
+     1.2,
+     3.2,
+     4.2,
+     5.4,
+     4.5,
+     9.9
+    ],
+    "top_posts": [
+     {
+      "id": "li:7534651569867309056",
+      "kol": "Eric Topol",
+      "platform": "linkedin",
+      "url": "https://www.linkedin.com/posts/eric-topol-md-b83a7317_ai-correctly-detected-every-case-of-kidney-activity-7534651569867309056-DA1q",
+      "created_at": "2026-12-04",
+      "is_repost": false,
+      "text": "AI correctly detected every case of kidney cancer from low-dose CT without contrast dye during real world screening of 4,000 participants, outperforming radiologists https://lnkd.in/gJJpcg4s",
+      "summary": "Eric Topol shares AI detecting kidney cancer on low-dose CT screening, outperforming radiologists.",
+      "topics": [
+       "ai_digital",
+       "cac_ccta"
+      ],
+      "trials": [],
+      "stance": "supportive",
+      "likes": 364,
+      "reposts": 0,
+      "replies": 19,
+      "engagement": 421,
+      "region": "North America",
+      "industry": false
+     },
+     {
+      "id": "bsky:at://did:plc:6vwezbhj7wwowu4sbur5npjk/app.bsky.feed.post/3n3u6sjqjos2h",
+      "kol": "Eric Topol",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/erictopol.bsky.social/post/3n3u6sjqjos2h",
+      "created_at": "2026-12-04",
+      "is_repost": false,
+      "text": "AI correctly detected every case of kidney cancer from low-dose CT without contrast dye during real world screening of 4,000 participants, outperforming radiologists\nnature.com/articles/s44...",
+      "summary": "AI detected all kidney cancers on low-dose CT screening of 4,000 participants, outperforming radiologists.",
+      "topics": [
+       "ai_digital",
+       "cac_ccta"
+      ],
+      "trials": [],
+      "stance": "supportive",
+      "likes": 137,
+      "reposts": 46,
+      "replies": 3,
+      "engagement": 238,
+      "region": "North America",
+      "industry": false
+     },
+     {
+      "id": "li:7533542207564271618",
+      "kol": "Ron Blankstein",
+      "platform": "linkedin",
+      "url": "https://www.linkedin.com/posts/ron-blankstein-46953124b_i-am-excited-to-share-that-on-march-1-after-activity-7533542207564271618-CVI2",
+      "created_at": "2026-12-01",
+      "is_repost": false,
+      "text": "I am excited to share that on March 1, after more than 20 years at Brigham and Women's Hospital & Mass General Brigham , I will join Heartflow 's executive leadership team as Chief Scientific Officer. For years, I have been impressed by Heartflow, which is at the forefront of applying AI to improve the detection and management of coronary artery disease. I have been particularly drawn to its commi",
+      "summary": "Ron Blankstein announces joining HeartFlow as Chief Scientific Officer, continuing preventive cardiology practice at BWH.",
+      "topics": [
+       "cac_ccta",
+       "other"
+      ],
+      "trials": [],
+      "stance": "not_applicable",
+      "likes": 83,
+      "reposts": 0,
+      "replies": 19,
+      "engagement": 140,
+      "region": "North America",
+      "industry": false
+     }
+    ],
+    "trending": true,
+    "cooling": false
+   },
+   {
+    "id": "trial_methods",
+    "label": "Evidence & trial critique",
+    "group": "Methods",
+    "posts": 8,
+    "posts_prev": 2,
+    "kols": [
+     "JACC",
+     "Kausik Ray",
+     "Martha Gulati",
+     "Rohan Khera",
+     "Salim Virani"
+    ],
+    "n_kols": 5,
+    "share": 9.9,
+    "share_prev": 3.3,
+    "delta": 6.6,
+    "history": [
+     0.0,
+     0.0,
+     0.0,
+     8.1,
+     1.2,
+     2.5,
+     3.3,
+     9.9
+    ],
+    "top_posts": [
+     {
+      "id": "li:7533847743887450113",
+      "kol": "Salim Virani",
+      "platform": "linkedin",
+      "url": "https://www.linkedin.com/posts/salim-s-virani_great-research-partnerships-begin-with-trust-activity-7533847743887450113-a9gj",
+      "created_at": "2026-12-02",
+      "is_repost": false,
+      "text": "Great research partnerships begin with trust, and grow through shared purpose, humility and a willingness to learn from one another. In the second episode of Let\u2019s Talk: Research Leadership!, I had a wonderful conversation with Dr Akbar K. Waljee of the Center for Global Health Equity , University of Michigan about what it takes to build equitable, sustainable research partnerships that deliver me",
+      "summary": "Salim Virani discusses equitable global research partnerships with Akbar Waljee in a research leadership video.",
+      "topics": [
+       "global_health",
+       "trial_methods"
+      ],
+      "trials": [],
+      "stance": "supportive",
+      "likes": 54,
+      "reposts": 0,
+      "replies": 3,
+      "engagement": 63,
+      "region": "Asia-Pacific",
+      "industry": false
+     },
+     {
+      "id": "li:7535718437260627970",
+      "kol": "Rohan Khera",
+      "platform": "linkedin",
+      "url": "https://www.linkedin.com/posts/r-khera_cvct2026-cardiovascularai-clinicaltrials-activity-7535718437260627970-nDuW",
+      "created_at": "2026-12-07",
+      "is_repost": false,
+      "text": "A great start to #CVCT2026 in Washington, DC, with our first AI Masterclass on Artificial Intelligence in Cardiovascular Devices and Hardware, chaired by Kirsten Bibbins-Domingo and Harriette G.C. Van Spall MD MPH FRCPC An excellent discussion bringing together academic investigators, regulators, industry leaders, and investors to define the evidence standards for AI-enabled cardiovascular technol",
+      "summary": "Reports CVCT2026 AI masterclass on evidence standards for AI-enabled cardiovascular devices and AI-ECG validation.",
+      "topics": [
+       "ai_digital",
+       "trial_methods"
+      ],
+      "trials": [],
+      "stance": "supportive",
+      "likes": 39,
+      "reposts": 0,
+      "replies": 1,
+      "engagement": 42,
+      "region": "North America",
+      "industry": false
+     },
+     {
+      "id": "li:7534240168262946816",
+      "kol": "Kausik Ray",
+      "platform": "linkedin",
+      "url": "https://www.linkedin.com/posts/kausik-ray-md-fmedsci-19033118_dose-and-dosing-interval-for-sustained-lipoprotein-activity-7534240168262946816-WAju",
+      "created_at": "2026-12-03",
+      "is_repost": false,
+      "text": "When I first got involved with siRNA development. I conceptualised the concept of time averaged reductions. Here we extend all of this and more to inform the wider community about how siRNA based treatments should be viewed both in terms of individual control of a biological parameter over time, how population level control should be assessed and much more. Turns out our empirical approach proves ",
+      "summary": "Kausik Ray presents time-averaged reduction framework for siRNA therapies, published in AJPC, with empirical analysis.",
+      "topics": [
+       "trial_methods",
+       "ldl_nonstatin"
+      ],
+      "trials": [],
+      "stance": "supportive",
+      "likes": 29,
+      "reposts": 0,
+      "replies": 0,
+      "engagement": 29,
+      "region": "Europe",
+      "industry": false
+     }
+    ],
+    "trending": true,
+    "cooling": false
+   },
+   {
+    "id": "global_health",
+    "label": "Global CV health",
+    "group": "Populations",
+    "posts": 6,
+    "posts_prev": 1,
+    "kols": [
+     "JACC",
+     "Raul Santos",
+     "Salim Virani",
+     "World Heart Federation"
+    ],
+    "n_kols": 4,
+    "share": 8.1,
+    "share_prev": 5.6,
+    "delta": 2.5,
+    "history": [
+     0.0,
+     0.0,
+     3.7,
+     1.7,
+     5.7,
+     2.3,
+     5.6,
+     8.1
+    ],
+    "top_posts": [
+     {
+      "id": "li:7533847743887450113",
+      "kol": "Salim Virani",
+      "platform": "linkedin",
+      "url": "https://www.linkedin.com/posts/salim-s-virani_great-research-partnerships-begin-with-trust-activity-7533847743887450113-a9gj",
+      "created_at": "2026-12-02",
+      "is_repost": false,
+      "text": "Great research partnerships begin with trust, and grow through shared purpose, humility and a willingness to learn from one another. In the second episode of Let\u2019s Talk: Research Leadership!, I had a wonderful conversation with Dr Akbar K. Waljee of the Center for Global Health Equity , University of Michigan about what it takes to build equitable, sustainable research partnerships that deliver me",
+      "summary": "Salim Virani discusses equitable global research partnerships with Akbar Waljee in a research leadership video.",
+      "topics": [
+       "global_health",
+       "trial_methods"
+      ],
+      "trials": [],
+      "stance": "supportive",
+      "likes": 54,
+      "reposts": 0,
+      "replies": 3,
+      "engagement": 63,
+      "region": "Asia-Pacific",
+      "industry": false
+     },
+     {
+      "id": "li:7535392785424838657",
+      "kol": "Raul Santos",
+      "platform": "linkedin",
+      "url": "https://www.linkedin.com/posts/raul-santos-0501733_prevention-cardiovascular-cholesterol-activity-7535392785424838657-OQyD",
+      "created_at": "2026-12-06",
+      "is_repost": false,
+      "text": "Last week, I participated in 2 international meetings: the PerMed FH symposium in Sintra, Portugal, and the LACE LATAM summit in Mexico City (virtually). At PerMed FH I discussed the state of the art of Familial Hypercholesterolemia and my vision for the future of disease diagnosis and management. In LACE, I discussed the lack of adequate LDL-C control in LATAM countries and how to close this impo",
+      "summary": "Recaps PerMed FH and LACE LATAM talks on FH, LDL-C control gaps in Latin America, and PCSK9 access.",
+      "topics": [
+       "ldl_nonstatin",
+       "global_health",
+       "lpa"
+      ],
+      "trials": [],
+      "stance": "supportive",
+      "likes": 27,
+      "reposts": 0,
+      "replies": 1,
+      "engagement": 30,
+      "region": "Latin America",
+      "industry": false
+     },
+     {
+      "id": "li:7534511927666929664",
+      "kol": "Salim Virani",
+      "platform": "linkedin",
+      "url": "https://www.linkedin.com/posts/salim-s-virani_one-of-the-things-i-am-most-proud-of-is-the-activity-7534511927666929664-LiVx",
+      "created_at": "2026-12-04",
+      "is_repost": false,
+      "text": "One of the things I am most proud of is the breadth of research taking place across AKU\u2019s campuses and countries. From Pakistan to Uganda, Kenya, Tanzania and the United Kingdom, our researchers are asking important questions and generating evidence that responds to the needs of the communities we serve. Whether it is improving healthcare, strengthening climate resilience, advancing inclusive educ",
+      "summary": "Salim Virani highlights Aga Khan University research across Pakistan, East Africa and the UK.",
+      "topics": [
+       "global_health",
+       "trial_methods"
+      ],
+      "trials": [],
+      "stance": "supportive",
+      "likes": 13,
+      "reposts": 0,
+      "replies": 0,
+      "engagement": 13,
+      "region": "Asia-Pacific",
+      "industry": false
+     }
+    ],
+    "trending": false,
+    "cooling": false
+   },
+   {
+    "id": "lpa",
+    "label": "Lp(a)",
+    "group": "Lipids",
+    "posts": 3,
+    "posts_prev": 2,
+    "kols": [
+     "Erin Michos",
+     "Kausik Ray",
+     "Raul Santos"
+    ],
+    "n_kols": 3,
+    "share": 5.5,
+    "share_prev": 9.2,
+    "delta": -3.7,
+    "history": [
+     0.0,
+     0.0,
+     0.0,
+     9.6,
+     4.3,
+     8.1,
+     9.2,
+     5.5
+    ],
+    "top_posts": [
+     {
+      "id": "li:7535392785424838657",
+      "kol": "Raul Santos",
+      "platform": "linkedin",
+      "url": "https://www.linkedin.com/posts/raul-santos-0501733_prevention-cardiovascular-cholesterol-activity-7535392785424838657-OQyD",
+      "created_at": "2026-12-06",
+      "is_repost": false,
+      "text": "Last week, I participated in 2 international meetings: the PerMed FH symposium in Sintra, Portugal, and the LACE LATAM summit in Mexico City (virtually). At PerMed FH I discussed the state of the art of Familial Hypercholesterolemia and my vision for the future of disease diagnosis and management. In LACE, I discussed the lack of adequate LDL-C control in LATAM countries and how to close this impo",
+      "summary": "Recaps PerMed FH and LACE LATAM talks on FH, LDL-C control gaps in Latin America, and PCSK9 access.",
+      "topics": [
+       "ldl_nonstatin",
+       "global_health",
+       "lpa"
+      ],
+      "trials": [],
+      "stance": "supportive",
+      "likes": 27,
+      "reposts": 0,
+      "replies": 1,
+      "engagement": 30,
+      "region": "Latin America",
+      "industry": false
+     },
+     {
+      "id": "li:7534559975076057088",
+      "kol": "Kausik Ray",
+      "platform": "linkedin",
+      "url": "https://www.linkedin.com/posts/kausik-ray-md-fmedsci-19033118_a-couple-of-screen-shots-of-our-recent-paper-activity-7534559975076057088-nWr3",
+      "created_at": "2026-12-04",
+      "is_repost": false,
+      "text": "A couple of screen shots of our recent paper. So two doses of zerlasiran were tested 300 and 450mg at 16 and 24 weekly dosing intervals . These provided < 90% lpa lowering . So with monthly bloods we assessed two dosing windows 12 and 16 weeks using time averaged percent and absolute change. After the RISC complex is loaded with 2 doses of 300 you get exactly the same time averaged reduction > 90%",
+      "summary": "Kausik Ray discusses zerlasiran dosing, time-averaged Lp(a) lowering and month-to-month variability findings.",
+      "topics": [
+       "lpa",
+       "trial_methods"
+      ],
+      "trials": [],
+      "stance": "supportive",
+      "likes": 24,
+      "reposts": 0,
+      "replies": 0,
+      "engagement": 24,
+      "region": "Europe",
+      "industry": false
+     },
+     {
+      "id": "li:7534235658240851968",
+      "kol": "Erin Michos",
+      "platform": "linkedin",
+      "url": "https://www.linkedin.com/posts/erinmichos_understanding-lpa-what-do-i-do-with-this-activity-7534235658240851968-xQfl",
+      "created_at": "2026-12-03",
+      "is_repost": false,
+      "text": "Now live on Healio: \u201cUnderstanding Lp(a): What Do I Do With This Number?.\u201d This activity is supported by an educational grant from Novartis Pharmaceuticals Corporation and provided by @VindicoMedEd. Click here to earn #CME: https://lnkd.in/eUEqMrbD",
+      "summary": "Erin Michos shares a Healio CME piece on interpreting Lp(a) results, supported by Novartis grant.",
+      "topics": [
+       "lpa",
+       "other"
+      ],
+      "trials": [],
+      "stance": "neutral",
+      "likes": 14,
+      "reposts": 0,
+      "replies": 0,
+      "engagement": 14,
+      "region": "North America",
+      "industry": false
+     }
+    ],
+    "trending": false,
+    "cooling": false
+   },
+   {
+    "id": "womens_equity",
+    "label": "Women's heart & equity",
+    "group": "Populations",
+    "posts": 3,
+    "posts_prev": 0,
+    "kols": [
+     "Erin Michos",
+     "Martha Gulati",
+     "Raul Santos"
+    ],
+    "n_kols": 3,
+    "share": 4.6,
+    "share_prev": 0.0,
+    "delta": 4.6,
+    "history": [
+     0.0,
+     0.0,
+     0.0,
+     4.0,
+     6.6,
+     6.0,
+     0.0,
+     4.6
+    ],
+    "top_posts": [
+     {
+      "id": "li:7534691504351670272",
+      "kol": "Raul Santos",
+      "platform": "linkedin",
+      "url": "https://www.linkedin.com/posts/raul-santos-0501733_prevention-cardiovascular-genetics-activity-7534691504351670272-Eejn",
+      "created_at": "2026-12-04",
+      "is_repost": false,
+      "text": "I had the privilege of being in Sintra, Portugal, to participate in the PerMed FH symposium. There has been tremendous progress in epidemiology, genetics, and therapeutics of Familial Hypercholesterolemia (FH) over the last 2 decades. There are no more theoretical reasons for someone with heterozygous FH to have a heart attack or die young with the current knowledge and available therapeutic resou",
+      "summary": "Reports on PerMed FH symposium; calls for earlier FH diagnosis and treatment in Brazil and beyond.",
+      "topics": [
+       "ldl_nonstatin",
+       "womens_equity",
+       "global_health"
+      ],
+      "trials": [],
+      "stance": "supportive",
+      "likes": 12,
+      "reposts": 0,
+      "replies": 0,
+      "engagement": 12,
+      "region": "Latin America",
+      "industry": false
+     },
+     {
+      "id": "li:7535052729719668736",
+      "kol": "Erin Michos",
+      "platform": "linkedin",
+      "url": "https://www.linkedin.com/posts/erinmichos_cme-menopause-activity-7535052729719668736-u6-z",
+      "created_at": "2026-12-05",
+      "is_repost": false,
+      "text": "Looking for #CME in area of #Menopause Health? Check out our \" Empowered Transitions: Menopause and Midlife Health\" Thursday, February 25, 2027, 7:30 AM - Friday, February 26, 2027, 5:00 PM, The Hotel at Arundel Preserve, Baltimore, MD We have some great internal and external multidisciplinary speakers presenting. Johns Hopkins Medicine https://lnkd.in/eRTcFf5k",
+      "summary": "Promotes a Johns Hopkins CME course on menopause and midlife health in February 2027.",
+      "topics": [
+       "womens_equity",
+       "other"
+      ],
+      "trials": [],
+      "stance": "neutral",
+      "likes": 10,
+      "reposts": 0,
+      "replies": 0,
+      "engagement": 10,
+      "region": "North America",
+      "industry": false
+     },
+     {
+      "id": "li:7535721842288967680",
+      "kol": "Martha Gulati",
+      "platform": "linkedin",
+      "url": "https://www.linkedin.com/posts/martha-gulati-9b410496_cvct2026-activity-7535721842288967680-SctA",
+      "created_at": "2026-12-07",
+      "is_repost": false,
+      "text": "Join us today at #CVCT2026 for this amazing session at 2 pm EST. How do we change research to improve the \ud83e\udec0health of women?",
+      "summary": "Promotes CVCT2026 session on changing research to improve women's heart health.",
+      "topics": [
+       "womens_equity",
+       "trial_methods"
+      ],
+      "trials": [],
+      "stance": "supportive",
+      "likes": 9,
+      "reposts": 0,
+      "replies": 0,
+      "engagement": 9,
+      "region": "North America",
+      "industry": false
+     }
+    ],
+    "trending": true,
+    "cooling": false
+   },
+   {
+    "id": "ckm_diabetes",
+    "label": "CKM, diabetes & kidney",
+    "group": "Cardiometabolic",
+    "posts": 2,
+    "posts_prev": 1,
+    "kols": [
+     "Erin Michos"
+    ],
+    "n_kols": 1,
+    "share": 3.2,
+    "share_prev": 2.7,
+    "delta": 0.5,
+    "history": [
+     0.0,
+     0.0,
+     0.0,
+     1.6,
+     1.7,
+     7.8,
+     2.7,
+     3.2
+    ],
+    "top_posts": [
+     {
+      "id": "li:7534778547664490496",
+      "kol": "Erin Michos",
+      "platform": "linkedin",
+      "url": "https://www.linkedin.com/posts/erinmichos_wcirdc2026-activity-7534778547664490496-enpk",
+      "created_at": "2026-12-05",
+      "is_repost": false,
+      "text": "Here at #WCIRDC2026 meeting, we heard an exciting talk on the use of Digital Health & AI in CKM management by my Hopkins Ciccarone Center colleague Professor Seth Shay Martin . With a shout out to our AHA funded Corrie Health mTech Cardiac Rehab trial. We also learned about the ADVOCATE program which is building an agentic AI for cardiovascular care, particularly heart failure.",
+      "summary": "Reports WCIRDC talk on digital health and AI in CKM care, cardiac rehab trial, and ADVOCATE agentic AI for heart failure.",
+      "topics": [
+       "ai_digital",
+       "ckm_diabetes",
+       "lifestyle"
+      ],
+      "trials": [],
+      "stance": "supportive",
+      "likes": 22,
+      "reposts": 0,
+      "replies": 1,
+      "engagement": 25,
+      "region": "North America",
+      "industry": false
+     },
+     {
+      "id": "li:7534329284279078912",
+      "kol": "Erin Michos",
+      "platform": "linkedin",
+      "url": "https://www.linkedin.com/posts/erinmichos_ckm-activity-7534329284279078912-irVD",
+      "created_at": "2026-12-03",
+      "is_repost": false,
+      "text": "Was pleased to take part in this discussion about breaking down silos in #CKM care.",
+      "summary": "Erin Michos took part in a discussion on breaking down silos in cardiovascular-kidney-metabolic care.",
+      "topics": [
+       "ckm_diabetes",
+       "other"
+      ],
+      "trials": [],
+      "stance": "supportive",
+      "likes": 11,
+      "reposts": 0,
+      "replies": 1,
+      "engagement": 14,
+      "region": "North America",
+      "industry": false
+     }
+    ],
+    "trending": false,
+    "cooling": false
+   },
+   {
+    "id": "heart_failure",
+    "label": "Heart failure",
+    "group": "Other cardiology",
+    "posts": 2,
+    "posts_prev": 1,
+    "kols": [
+     "C. Michael Gibson",
+     "JACC"
+    ],
+    "n_kols": 2,
+    "share": 2.8,
+    "share_prev": 5.0,
+    "delta": -2.2,
+    "history": [
+     0.0,
+     0.0,
+     0.0,
+     1.8,
+     4.4,
+     0.0,
+     5.0,
+     2.8
+    ],
+    "top_posts": [
+     {
+      "id": "li:7534369522405920768",
+      "kol": "C. Michael Gibson",
+      "platform": "linkedin",
+      "url": "https://www.linkedin.com/posts/cmichaelgibson_hfpef-activity-7534369522405920768-yb2_",
+      "created_at": "2026-12-03",
+      "is_repost": false,
+      "text": "HFpEF accounts for the majority of heart failure cases in the U.S., with significant implications for readmissions, cardiovascular risk, and healthcare costs. Dr. Marat Fudim and I discuss the burden of #HFpEF and why initiating therapy during hospitalization or early on presents a critical opportunity to improve adherence, reduce future hospitalizations, and change the clinical trajectory. Watch ",
+      "summary": "Gibson and Fudim discuss HFpEF burden and benefits of starting therapy during hospitalization or early.",
+      "topics": [
+       "heart_failure",
+       "lifestyle"
+      ],
+      "trials": [],
+      "stance": "supportive",
+      "likes": 20,
+      "reposts": 0,
+      "replies": 1,
+      "engagement": 23,
+      "region": "North America",
+      "industry": false
+     },
+     {
+      "id": "bsky:at://did:plc:4ishw7rkrolkkkvqvkdcdgvl/app.bsky.feed.post/3n3uxvkp6752k",
+      "kol": "JACC",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/jaccjournals.bsky.social/post/3n3uxvkp6752k",
+      "created_at": "2026-12-04",
+      "is_repost": false,
+      "text": "Anthracycline-induced cardiotoxicity can emerge years after treatment. New findings from #EACVI26 & #JACCCardioOnc shed light on the role of persistent myocardial fibroblast activation in delayed anthracycline-induced LV systolic impairment. Read more: https://bit.ly/4ArGpOo #cvImaging #CardioSky",
+      "summary": "Highlights EACVI and JACC CardioOncology findings on persistent fibroblast activation in delayed anthracycline cardiotoxicity.",
+      "topics": [
+       "heart_failure",
+       "other"
+      ],
+      "trials": [],
+      "stance": "neutral",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 0,
+      "engagement": 0,
+      "region": "Global",
+      "industry": false
+     }
+    ],
+    "trending": false,
+    "cooling": false
+   },
+   {
+    "id": "risk_scores",
+    "label": "Risk prediction",
+    "group": "Prevention strategy",
+    "posts": 3,
+    "posts_prev": 7,
+    "kols": [
+     "JACC"
+    ],
+    "n_kols": 1,
+    "share": 2.5,
+    "share_prev": 25.4,
+    "delta": -22.9,
+    "history": [
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     10.5,
+     0.0,
+     25.4,
+     2.5
+    ],
+    "top_posts": [
+     {
+      "id": "bsky:at://did:plc:4ishw7rkrolkkkvqvkdcdgvl/app.bsky.feed.post/3n3x6edrp4k2f",
+      "kol": "JACC",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/jaccjournals.bsky.social/post/3n3x6edrp4k2f",
+      "created_at": "2026-12-05",
+      "is_repost": false,
+      "text": "Could >20M U.S. adults be #statin candidates? Applying 2026 vs. 2018 dyslipidemia guidelines to NHANES identifies more potential statin candidates... Mainly driven by 30-year PREVENT-ASCVD risk \u226510%. Read the Original Research in #JACC: https://bit.ly/4AnN6AL\n\n#CardioSky #ClinicalGuidelines",
+      "summary": "JACC study: 2026 vs 2018 dyslipidemia guidelines add US statin candidates, mainly via 30-year PREVENT-ASCVD risk.",
+      "topics": [
+       "risk_scores",
+       "ldl_nonstatin"
+      ],
+      "trials": [],
+      "stance": "neutral",
+      "likes": 1,
+      "reposts": 2,
+      "replies": 0,
+      "engagement": 5,
+      "region": "Global",
+      "industry": false
+     },
+     {
+      "id": "bsky:at://did:plc:4ishw7rkrolkkkvqvkdcdgvl/app.bsky.feed.post/3n3nb6w6uph2c",
+      "kol": "JACC",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/jaccjournals.bsky.social/post/3n3nb6w6uph2c",
+      "created_at": "2026-12-01",
+      "is_repost": false,
+      "text": "High-risk patients, no prior myocardial infarction or stroke: evolocumab was projected to prevent 55 major adverse cardiovascular events (4-point MACE) per 1,000 over 5 years, 31 first and 24 recurrent events. VESALIUS-CV in #JACC: https://bit.ly/4AiFYpf\n\n#CardioSky #PCSK9",
+      "summary": "JACC highlights VESALIUS-CV projections: evolocumab prevents 55 MACE per 1,000 over 5 years in high-risk patients.",
+      "topics": [
+       "ldl_nonstatin",
+       "risk_scores"
+      ],
+      "trials": [
+       "VESALIUS-CV"
+      ],
+      "stance": "neutral",
+      "likes": 2,
+      "reposts": 1,
+      "replies": 0,
+      "engagement": 4,
+      "region": "Global",
+      "industry": false
+     },
+     {
+      "id": "bsky:at://did:plc:4ishw7rkrolkkkvqvkdcdgvl/app.bsky.feed.post/3n3px6symjm2o",
+      "kol": "JACC",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/jaccjournals.bsky.social/post/3n3px6symjm2o",
+      "created_at": "2026-12-02",
+      "is_repost": false,
+      "text": "Is hsCRP stable enough for routine CV risk assessment? \ud83d\udcca Over a 4-year period, hsCRP showed stability comparable to LDL-C, challenging concerns that hsCRP may be too variable for routine assessment. Now in #JACC: https://bit.ly/4AnK8MO\n\n#CardioSky",
+      "summary": "Over four years, hsCRP stability was comparable to LDL-C, countering concerns it is too variable for routine use.",
+      "topics": [
+       "inflammation",
+       "risk_scores"
+      ],
+      "trials": [],
+      "stance": "neutral",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 0,
+      "engagement": 0,
+      "region": "Global",
+      "industry": false
+     }
+    ],
+    "trending": false,
+    "cooling": true
+   },
+   {
+    "id": "interventional",
+    "label": "Interventional & physiology",
+    "group": "Imaging",
+    "posts": 1,
+    "posts_prev": 0,
+    "kols": [
+     "C. Michael Gibson"
+    ],
+    "n_kols": 1,
+    "share": 1.5,
+    "share_prev": 0.0,
+    "delta": 1.5,
+    "history": [
+     0.0,
+     0.0,
+     11.7,
+     7.7,
+     4.7,
+     11.0,
+     0.0,
+     1.5
+    ],
+    "top_posts": [
+     {
+      "id": "li:7534007164278013952",
+      "kol": "C. Michael Gibson",
+      "platform": "linkedin",
+      "url": "https://www.linkedin.com/posts/cmichaelgibson_dr-carlos-collet-dr-ziad-ali-and-i-discuss-activity-7534007164278013952-kQEn",
+      "created_at": "2026-12-02",
+      "is_repost": false,
+      "text": "Dr. Carlos Collet, Dr. Ziad Ali and I discuss insights from NAVIGATE PCI and P4 and explore how Heartflow PCI Navigator can leverage CCTA-derived anatomy and physiology to inform procedural strategy, guide decision-making, and support more personalized PCI planning. Watch video here: https://clinicaltrialresults.org/wp-content/uploads/2026/12/Heartflow-Ali_Collet.mp4 S/b Heartflow",
+      "summary": "Gibson, Collet and Ali discuss NAVIGATE PCI and P4 and CCTA-guided PCI planning with HeartFlow PCI Navigator.",
+      "topics": [
+       "cac_ccta",
+       "interventional"
+      ],
+      "trials": [
+       "NAVIGATE PCI",
+       "P4"
+      ],
+      "stance": "supportive",
+      "likes": 81,
+      "reposts": 0,
+      "replies": 1,
+      "engagement": 84,
+      "region": "North America",
+      "industry": false
+     }
+    ],
+    "trending": false,
+    "cooling": false
+   },
+   {
+    "id": "inflammation",
+    "label": "Inflammation",
+    "group": "Residual risk",
+    "posts": 1,
+    "posts_prev": 0,
+    "kols": [
+     "JACC"
+    ],
+    "n_kols": 1,
+    "share": 0.5,
+    "share_prev": 0.0,
+    "delta": 0.5,
+    "history": [
+     0.0,
+     0.0,
+     0.0,
+     1.5,
+     0.0,
+     0.0,
+     0.0,
+     0.5
+    ],
+    "top_posts": [
+     {
+      "id": "bsky:at://did:plc:4ishw7rkrolkkkvqvkdcdgvl/app.bsky.feed.post/3n3px6symjm2o",
+      "kol": "JACC",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/jaccjournals.bsky.social/post/3n3px6symjm2o",
+      "created_at": "2026-12-02",
+      "is_repost": false,
+      "text": "Is hsCRP stable enough for routine CV risk assessment? \ud83d\udcca Over a 4-year period, hsCRP showed stability comparable to LDL-C, challenging concerns that hsCRP may be too variable for routine assessment. Now in #JACC: https://bit.ly/4AnK8MO\n\n#CardioSky",
+      "summary": "Over four years, hsCRP stability was comparable to LDL-C, countering concerns it is too variable for routine use.",
+      "topics": [
+       "inflammation",
+       "risk_scores"
+      ],
+      "trials": [],
+      "stance": "neutral",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 0,
+      "engagement": 0,
+      "region": "Global",
+      "industry": false
+     }
+    ],
+    "trending": false,
+    "cooling": false
+   },
+   {
+    "id": "hypertension",
+    "label": "Hypertension",
+    "group": "Risk factors",
+    "posts": 1,
+    "posts_prev": 1,
+    "kols": [
+     "JACC"
+    ],
+    "n_kols": 1,
+    "share": 0.5,
+    "share_prev": 1.3,
+    "delta": -0.9,
+    "history": [
+     0.0,
+     0.0,
+     0.0,
+     5.1,
+     2.6,
+     0.0,
+     1.3,
+     0.5
+    ],
+    "top_posts": [
+     {
+      "id": "bsky:at://did:plc:4ishw7rkrolkkkvqvkdcdgvl/app.bsky.feed.post/3n3pefyyvgb23",
+      "kol": "JACC",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/jaccjournals.bsky.social/post/3n3pefyyvgb23",
+      "created_at": "2026-12-02",
+      "is_repost": false,
+      "text": "What can serial proteomics tell us about blood pressure? In MESA + Jackson Heart Study, it found several-fold more protein-BP associations than a baseline sample, suggesting longitudinal sampling can aid discovery. https://bit.ly/4lixMRh #CardioSky #JACC",
+      "summary": "MESA and Jackson Heart Study: serial proteomics finds more protein-blood pressure associations than baseline sampling.",
+      "topics": [
+       "other",
+       "hypertension"
+      ],
+      "trials": [],
+      "stance": "neutral",
+      "likes": 1,
+      "reposts": 0,
+      "replies": 0,
+      "engagement": 1,
+      "region": "Global",
+      "industry": false
+     }
+    ],
+    "trending": false,
+    "cooling": false
+   },
+   {
+    "id": "incretins_obesity",
+    "label": "GLP-1 / obesity",
+    "group": "Cardiometabolic",
+    "posts": 0,
+    "posts_prev": 2,
+    "kols": [],
+    "n_kols": 0,
+    "share": 0.0,
+    "share_prev": 9.2,
+    "delta": -9.2,
+    "history": [
+     0.0,
+     33.3,
+     0.0,
+     1.6,
+     1.3,
+     3.3,
+     9.2,
+     0.0
+    ],
+    "top_posts": [],
+    "trending": false,
+    "cooling": false
+   },
+   {
+    "id": "antithrombotic",
+    "label": "Antithrombotics",
+    "group": "Secondary prevention",
+    "posts": 0,
+    "posts_prev": 1,
+    "kols": [],
+    "n_kols": 0,
+    "share": 0.0,
+    "share_prev": 0.6,
+    "delta": -0.6,
+    "history": [
+     0.0,
+     0.0,
+     2.5,
+     0.9,
+     5.4,
+     1.8,
+     0.6,
+     0.0
+    ],
+    "top_posts": [],
+    "trending": false,
+    "cooling": false
+   }
+  ],
+  "region_topic_labels": [
+   "AI & digital health",
+   "Other",
+   "LDL & non-statins",
+   "Lifestyle & nutrition",
+   "CAC, CCTA & plaque",
+   "Evidence & trial critique"
+  ],
+  "regions": [
+   {
+    "region": "North America",
+    "posts": 14,
+    "top": [
+     {
+      "label": "AI & digital health",
+      "n": 5
+     },
+     {
+      "label": "CAC, CCTA & plaque",
+      "n": 2
+     },
+     {
+      "label": "Lifestyle & nutrition",
+      "n": 2
+     }
+    ],
+    "cells": [
+     5,
+     0,
+     0,
+     2,
+     2,
+     0
+    ]
+   },
+   {
+    "region": "Global",
+    "posts": 10,
+    "top": [
+     {
+      "label": "Global CV health",
+      "n": 2
+     },
+     {
+      "label": "LDL & non-statins",
+      "n": 2
+     },
+     {
+      "label": "Other",
+      "n": 2
+     }
+    ],
+    "cells": [
+     0,
+     2,
+     2,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "region": "Europe",
+    "posts": 5,
+    "top": [
+     {
+      "label": "Other",
+      "n": 2
+     },
+     {
+      "label": "Evidence & trial critique",
+      "n": 1
+     },
+     {
+      "label": "LDL & non-statins",
+      "n": 1
+     }
+    ],
+    "cells": [
+     0,
+     2,
+     1,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "region": "Asia-Pacific",
+    "posts": 2,
+    "top": [
+     {
+      "label": "Global CV health",
+      "n": 2
+     }
+    ],
+    "cells": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "region": "Latin America",
+    "posts": 2,
+    "top": [
+     {
+      "label": "LDL & non-statins",
+      "n": 2
+     }
+    ],
+    "cells": [
+     0,
+     0,
+     2,
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "trials": [
+   {
+    "name": "VESALIUS-CV",
+    "posts": 1,
+    "prev": 0,
+    "kols": [
+     "JACC"
+    ],
+    "n_kols": 1,
+    "new": true
+   },
+   {
+    "name": "BRIDGE",
+    "posts": 1,
+    "prev": 0,
+    "kols": [
+     "JACC"
+    ],
+    "n_kols": 1,
+    "new": true
+   },
+   {
+    "name": "NAVIGATE PCI",
+    "posts": 1,
+    "prev": 0,
+    "kols": [
+     "C. Michael Gibson"
+    ],
+    "n_kols": 1,
+    "new": true
+   },
+   {
+    "name": "P4",
+    "posts": 1,
+    "prev": 0,
+    "kols": [
+     "C. Michael Gibson"
+    ],
+    "n_kols": 1,
+    "new": true
+   }
+  ],
+  "papers": [
+   {
+    "url": "https://nature.com/articles/s44360-026-00223-w",
+    "domain": "nature.com",
+    "n_kols": 1,
+    "kols": [
+     "Eric Topol"
+    ],
+    "engagement": 238,
+    "context": "AI detected all kidney cancers on low-dose CT screening of 4,000 participants, outperforming radiologists."
+   }
+  ],
+  "debates": [],
+  "top_posts": [
+   {
+    "id": "li:7534651569867309056",
+    "kol": "Eric Topol",
+    "platform": "linkedin",
+    "url": "https://www.linkedin.com/posts/eric-topol-md-b83a7317_ai-correctly-detected-every-case-of-kidney-activity-7534651569867309056-DA1q",
+    "created_at": "2026-12-04",
+    "is_repost": false,
+    "text": "AI correctly detected every case of kidney cancer from low-dose CT without contrast dye during real world screening of 4,000 participants, outperforming radiologists https://lnkd.in/gJJpcg4s",
+    "summary": "Eric Topol shares AI detecting kidney cancer on low-dose CT screening, outperforming radiologists.",
+    "topics": [
+     "ai_digital",
+     "cac_ccta"
+    ],
+    "trials": [],
+    "stance": "supportive",
+    "likes": 364,
+    "reposts": 0,
+    "replies": 19,
+    "engagement": 421,
+    "region": "North America",
+    "industry": false
+   },
+   {
+    "id": "li:7534287737684770816",
+    "kol": "Eric Topol",
+    "platform": "linkedin",
+    "url": "https://www.linkedin.com/posts/eric-topol-md-b83a7317_exercise-trains-the-vagal-nerve-and-autonomic-activity-7534287737684770816-WPEd",
+    "created_at": "2026-12-03",
+    "is_repost": false,
+    "text": "Exercise trains the vagal nerve and autonomic nervous system by promoting neuroplasticity https://lnkd.in/grkE8upC",
+    "summary": "Eric Topol shares a link claiming exercise trains the vagus nerve and autonomic system via neuroplasticity.",
+    "topics": [
+     "lifestyle"
+    ],
+    "trials": [],
+    "stance": "neutral",
+    "likes": 310,
+    "reposts": 0,
+    "replies": 28,
+    "engagement": 394,
+    "region": "North America",
+    "industry": false
+   },
+   {
+    "id": "li:7533594526687539200",
+    "kol": "Eric Topol",
+    "platform": "linkedin",
+    "url": "https://www.linkedin.com/posts/eric-topol-md-b83a7317_long-term-alcohol-consumption-and-mortality-activity-7533594526687539200-fNS3",
+    "created_at": "2026-12-01",
+    "is_repost": false,
+    "text": "On alcohol intake: A new study from prospective cohorts in Sweden showed that moderate drinking (2-7 drinks per week) was associated with less all-cause and cardiovascular mortality https://lnkd.in/g9H8ZyK8 On avoiding alcohol intake: A new way to enhance mocktails using machine learning! https://lnkd.in/gsKhj62W",
+    "summary": "Shares a Swedish cohort showing moderate drinking linked to lower mortality, plus an ML mocktail item.",
+    "topics": [
+     "lifestyle",
+     "ai_digital"
+    ],
+    "trials": [],
+    "stance": "neutral",
+    "likes": 208,
+    "reposts": 0,
+    "replies": 60,
+    "engagement": 388,
+    "region": "North America",
+    "industry": false
+   },
+   {
+    "id": "bsky:at://did:plc:6vwezbhj7wwowu4sbur5npjk/app.bsky.feed.post/3n3u6sjqjos2h",
+    "kol": "Eric Topol",
+    "platform": "bluesky",
+    "url": "https://bsky.app/profile/erictopol.bsky.social/post/3n3u6sjqjos2h",
+    "created_at": "2026-12-04",
+    "is_repost": false,
+    "text": "AI correctly detected every case of kidney cancer from low-dose CT without contrast dye during real world screening of 4,000 participants, outperforming radiologists\nnature.com/articles/s44...",
+    "summary": "AI detected all kidney cancers on low-dose CT screening of 4,000 participants, outperforming radiologists.",
+    "topics": [
+     "ai_digital",
+     "cac_ccta"
+    ],
+    "trials": [],
+    "stance": "supportive",
+    "likes": 137,
+    "reposts": 46,
+    "replies": 3,
+    "engagement": 238,
+    "region": "North America",
+    "industry": false
+   },
+   {
+    "id": "li:7533542207564271618",
+    "kol": "Ron Blankstein",
+    "platform": "linkedin",
+    "url": "https://www.linkedin.com/posts/ron-blankstein-46953124b_i-am-excited-to-share-that-on-march-1-after-activity-7533542207564271618-CVI2",
+    "created_at": "2026-12-01",
+    "is_repost": false,
+    "text": "I am excited to share that on March 1, after more than 20 years at Brigham and Women's Hospital & Mass General Brigham , I will join Heartflow 's executive leadership team as Chief Scientific Officer. For years, I have been impressed by Heartflow, which is at the forefront of applying AI to improve the detection and management of coronary artery disease. I have been particularly drawn to its commi",
+    "summary": "Ron Blankstein announces joining HeartFlow as Chief Scientific Officer, continuing preventive cardiology practice at BWH.",
+    "topics": [
+     "cac_ccta",
+     "other"
+    ],
+    "trials": [],
+    "stance": "not_applicable",
+    "likes": 83,
+    "reposts": 0,
+    "replies": 19,
+    "engagement": 140,
+    "region": "North America",
+    "industry": false
+   },
+   {
+    "id": "li:7534007164278013952",
+    "kol": "C. Michael Gibson",
+    "platform": "linkedin",
+    "url": "https://www.linkedin.com/posts/cmichaelgibson_dr-carlos-collet-dr-ziad-ali-and-i-discuss-activity-7534007164278013952-kQEn",
+    "created_at": "2026-12-02",
+    "is_repost": false,
+    "text": "Dr. Carlos Collet, Dr. Ziad Ali and I discuss insights from NAVIGATE PCI and P4 and explore how Heartflow PCI Navigator can leverage CCTA-derived anatomy and physiology to inform procedural strategy, guide decision-making, and support more personalized PCI planning. Watch video here: https://clinicaltrialresults.org/wp-content/uploads/2026/12/Heartflow-Ali_Collet.mp4 S/b Heartflow",
+    "summary": "Gibson, Collet and Ali discuss NAVIGATE PCI and P4 and CCTA-guided PCI planning with HeartFlow PCI Navigator.",
+    "topics": [
+     "cac_ccta",
+     "interventional"
+    ],
+    "trials": [
+     "NAVIGATE PCI",
+     "P4"
+    ],
+    "stance": "supportive",
+    "likes": 81,
+    "reposts": 0,
+    "replies": 1,
+    "engagement": 84,
+    "region": "North America",
+    "industry": false
+   },
+   {
+    "id": "li:7533847743887450113",
+    "kol": "Salim Virani",
+    "platform": "linkedin",
+    "url": "https://www.linkedin.com/posts/salim-s-virani_great-research-partnerships-begin-with-trust-activity-7533847743887450113-a9gj",
+    "created_at": "2026-12-02",
+    "is_repost": false,
+    "text": "Great research partnerships begin with trust, and grow through shared purpose, humility and a willingness to learn from one another. In the second episode of Let\u2019s Talk: Research Leadership!, I had a wonderful conversation with Dr Akbar K. Waljee of the Center for Global Health Equity , University of Michigan about what it takes to build equitable, sustainable research partnerships that deliver me",
+    "summary": "Salim Virani discusses equitable global research partnerships with Akbar Waljee in a research leadership video.",
+    "topics": [
+     "global_health",
+     "trial_methods"
+    ],
+    "trials": [],
+    "stance": "supportive",
+    "likes": 54,
+    "reposts": 0,
+    "replies": 3,
+    "engagement": 63,
+    "region": "Asia-Pacific",
+    "industry": false
+   },
+   {
+    "id": "li:7534995376735485953",
+    "kol": "Fausto Pinto",
+    "platform": "linkedin",
+    "url": "https://www.linkedin.com/posts/fausto-pinto-a7897913_it-is-an-absolute-delight-to-witness-the-activity-7534995376735485953-ASRg",
+    "created_at": "2026-12-05",
+    "is_repost": false,
+    "text": "It is an absolute delight to witness the growth and fantastic development of something you helped to create. I spent the last couple of days in Milano, attending European Association of Cardiovascular Imaging - EACVI Congress. Twenty three years after we created the EAE, then became EACVI, of which I had the privilege of being the first President, it is indeed fantastic to see the enthusiasm, the ",
+    "summary": "Reflects on EACVI Congress in Milan, its growth, new leadership, and plans for Lisbon next year.",
+    "topics": [
+     "other"
+    ],
+    "trials": [],
+    "stance": "supportive",
+    "likes": 40,
+    "reposts": 0,
+    "replies": 4,
+    "engagement": 52,
+    "region": "Europe",
+    "industry": false
+   },
+   {
+    "id": "li:7535718437260627970",
+    "kol": "Rohan Khera",
+    "platform": "linkedin",
+    "url": "https://www.linkedin.com/posts/r-khera_cvct2026-cardiovascularai-clinicaltrials-activity-7535718437260627970-nDuW",
+    "created_at": "2026-12-07",
+    "is_repost": false,
+    "text": "A great start to #CVCT2026 in Washington, DC, with our first AI Masterclass on Artificial Intelligence in Cardiovascular Devices and Hardware, chaired by Kirsten Bibbins-Domingo and Harriette G.C. Van Spall MD MPH FRCPC An excellent discussion bringing together academic investigators, regulators, industry leaders, and investors to define the evidence standards for AI-enabled cardiovascular technol",
+    "summary": "Reports CVCT2026 AI masterclass on evidence standards for AI-enabled cardiovascular devices and AI-ECG validation.",
+    "topics": [
+     "ai_digital",
+     "trial_methods"
+    ],
+    "trials": [],
+    "stance": "supportive",
+    "likes": 39,
+    "reposts": 0,
+    "replies": 1,
+    "engagement": 42,
+    "region": "North America",
+    "industry": false
+   },
+   {
+    "id": "li:7535392785424838657",
+    "kol": "Raul Santos",
+    "platform": "linkedin",
+    "url": "https://www.linkedin.com/posts/raul-santos-0501733_prevention-cardiovascular-cholesterol-activity-7535392785424838657-OQyD",
+    "created_at": "2026-12-06",
+    "is_repost": false,
+    "text": "Last week, I participated in 2 international meetings: the PerMed FH symposium in Sintra, Portugal, and the LACE LATAM summit in Mexico City (virtually). At PerMed FH I discussed the state of the art of Familial Hypercholesterolemia and my vision for the future of disease diagnosis and management. In LACE, I discussed the lack of adequate LDL-C control in LATAM countries and how to close this impo",
+    "summary": "Recaps PerMed FH and LACE LATAM talks on FH, LDL-C control gaps in Latin America, and PCSK9 access.",
+    "topics": [
+     "ldl_nonstatin",
+     "global_health",
+     "lpa"
+    ],
+    "trials": [],
+    "stance": "supportive",
+    "likes": 27,
+    "reposts": 0,
+    "replies": 1,
+    "engagement": 30,
+    "region": "Latin America",
+    "industry": false
+   },
+   {
+    "id": "li:7534240168262946816",
+    "kol": "Kausik Ray",
+    "platform": "linkedin",
+    "url": "https://www.linkedin.com/posts/kausik-ray-md-fmedsci-19033118_dose-and-dosing-interval-for-sustained-lipoprotein-activity-7534240168262946816-WAju",
+    "created_at": "2026-12-03",
+    "is_repost": false,
+    "text": "When I first got involved with siRNA development. I conceptualised the concept of time averaged reductions. Here we extend all of this and more to inform the wider community about how siRNA based treatments should be viewed both in terms of individual control of a biological parameter over time, how population level control should be assessed and much more. Turns out our empirical approach proves ",
+    "summary": "Kausik Ray presents time-averaged reduction framework for siRNA therapies, published in AJPC, with empirical analysis.",
+    "topics": [
+     "trial_methods",
+     "ldl_nonstatin"
+    ],
+    "trials": [],
+    "stance": "supportive",
+    "likes": 29,
+    "reposts": 0,
+    "replies": 0,
+    "engagement": 29,
+    "region": "Europe",
+    "industry": false
+   },
+   {
+    "id": "li:7535156371936202752",
+    "kol": "Kausik Ray",
+    "platform": "linkedin",
+    "url": "https://www.linkedin.com/posts/kausik-ray-md-fmedsci-19033118_great-few-days-at-csi-in-bengaluru-representing-activity-7535156371936202752-Z-ab",
+    "created_at": "2026-12-06",
+    "is_repost": false,
+    "text": "Great few days at CSI in Bengaluru representing EAS Great to see Prof Ng and Prof Nordestgaard receive fellowships of the CSI",
+    "summary": "Reports representing EAS at CSI Bengaluru and congratulates Ng and Nordestgaard on CSI fellowships.",
+    "topics": [
+     "other"
+    ],
+    "trials": [],
+    "stance": "supportive",
+    "likes": 28,
+    "reposts": 0,
+    "replies": 0,
+    "engagement": 28,
+    "region": "Europe",
+    "industry": false
+   }
+  ],
+  "active_kols": [
+   {
+    "name": "JACC",
+    "posts": 9,
+    "engagement": 16,
+    "region": "Global",
+    "industry": false
+   },
+   {
+    "name": "Eric Topol",
+    "posts": 4,
+    "engagement": 1441,
+    "region": "North America",
+    "industry": false
+   },
+   {
+    "name": "Erin Michos",
+    "posts": 4,
+    "engagement": 63,
+    "region": "North America",
+    "industry": false
+   },
+   {
+    "name": "Kausik Ray",
+    "posts": 3,
+    "engagement": 81,
+    "region": "Europe",
+    "industry": false
+   },
+   {
+    "name": "Salim Virani",
+    "posts": 2,
+    "engagement": 76,
+    "region": "Asia-Pacific",
+    "industry": false
+   },
+   {
+    "name": "C. Michael Gibson",
+    "posts": 2,
+    "engagement": 107,
+    "region": "North America",
+    "industry": false
+   },
+   {
+    "name": "Raul Santos",
+    "posts": 2,
+    "engagement": 42,
+    "region": "Latin America",
+    "industry": false
+   },
+   {
+    "name": "Rohan Khera",
+    "posts": 2,
+    "engagement": 70,
+    "region": "North America",
+    "industry": false
+   },
+   {
+    "name": "Ron Blankstein",
+    "posts": 1,
+    "engagement": 140,
+    "region": "North America",
+    "industry": false
+   },
+   {
+    "name": "World Heart Federation",
+    "posts": 1,
+    "engagement": 0,
+    "region": "Global",
+    "industry": false
+   },
+   {
+    "name": "Gabriel Steg",
+    "posts": 1,
+    "engagement": 19,
+    "region": "Europe",
+    "industry": false
+   },
+   {
+    "name": "Fausto Pinto",
+    "posts": 1,
+    "engagement": 52,
+    "region": "Europe",
+    "industry": false
+   }
+  ],
+  "coverage": {
+   "kols_total": 91,
+   "kols_bluesky": 20,
+   "kols_linkedin": 58,
+   "kols_active": 13,
+   "posts_total": 47,
+   "posts_relevant": 33,
+   "posts_prev": 19,
+   "by_platform": {
+    "linkedin": 31,
+    "bluesky": 16
+   }
+  },
+  "post_links": {
+   "li:7534651569867309056": {
+    "kol": "Eric Topol",
+    "url": "https://www.linkedin.com/posts/eric-topol-md-b83a7317_ai-correctly-detected-every-case-of-kidney-activity-7534651569867309056-DA1q"
+   },
+   "li:7534287737684770816": {
+    "kol": "Eric Topol",
+    "url": "https://www.linkedin.com/posts/eric-topol-md-b83a7317_exercise-trains-the-vagal-nerve-and-autonomic-activity-7534287737684770816-WPEd"
+   },
+   "li:7533594526687539200": {
+    "kol": "Eric Topol",
+    "url": "https://www.linkedin.com/posts/eric-topol-md-b83a7317_long-term-alcohol-consumption-and-mortality-activity-7533594526687539200-fNS3"
+   },
+   "bsky:at://did:plc:6vwezbhj7wwowu4sbur5npjk/app.bsky.feed.post/3n3u6sjqjos2h": {
+    "kol": "Eric Topol",
+    "url": "https://bsky.app/profile/erictopol.bsky.social/post/3n3u6sjqjos2h"
+   },
+   "li:7533542207564271618": {
+    "kol": "Ron Blankstein",
+    "url": "https://www.linkedin.com/posts/ron-blankstein-46953124b_i-am-excited-to-share-that-on-march-1-after-activity-7533542207564271618-CVI2"
+   },
+   "li:7534007164278013952": {
+    "kol": "C. Michael Gibson",
+    "url": "https://www.linkedin.com/posts/cmichaelgibson_dr-carlos-collet-dr-ziad-ali-and-i-discuss-activity-7534007164278013952-kQEn"
+   },
+   "li:7535718437260627970": {
+    "kol": "Rohan Khera",
+    "url": "https://www.linkedin.com/posts/r-khera_cvct2026-cardiovascularai-clinicaltrials-activity-7535718437260627970-nDuW"
+   },
+   "li:7535392785424838657": {
+    "kol": "Raul Santos",
+    "url": "https://www.linkedin.com/posts/raul-santos-0501733_prevention-cardiovascular-cholesterol-activity-7535392785424838657-OQyD"
+   },
+   "li:7534240168262946816": {
+    "kol": "Kausik Ray",
+    "url": "https://www.linkedin.com/posts/kausik-ray-md-fmedsci-19033118_dose-and-dosing-interval-for-sustained-lipoprotein-activity-7534240168262946816-WAju"
+   },
+   "li:7535764476617314304": {
+    "kol": "Rohan Khera",
+    "url": "https://www.linkedin.com/posts/r-khera_cvct2026-cardiovascularai-clinicaltrials-activity-7535764476617314304-bynX"
+   },
+   "li:7534778547664490496": {
+    "kol": "Erin Michos",
+    "url": "https://www.linkedin.com/posts/erinmichos_wcirdc2026-activity-7534778547664490496-enpk"
+   },
+   "li:7534559975076057088": {
+    "kol": "Kausik Ray",
+    "url": "https://www.linkedin.com/posts/kausik-ray-md-fmedsci-19033118_a-couple-of-screen-shots-of-our-recent-paper-activity-7534559975076057088-nWr3"
+   },
+   "li:7534371046674636801": {
+    "kol": "Gabriel Steg",
+    "url": "https://fr.linkedin.com/posts/philippe-gabriel-steg-b51320a_effet-dabaisser-fort-le-ldl-en-prevention-activity-7534371046674636801-W-Za"
+   },
+   "li:7534235658240851968": {
+    "kol": "Erin Michos",
+    "url": "https://www.linkedin.com/posts/erinmichos_understanding-lpa-what-do-i-do-with-this-activity-7534235658240851968-xQfl"
+   },
+   "li:7534691504351670272": {
+    "kol": "Raul Santos",
+    "url": "https://www.linkedin.com/posts/raul-santos-0501733_prevention-cardiovascular-genetics-activity-7534691504351670272-Eejn"
+   },
+   "li:7535721842288967680": {
+    "kol": "Martha Gulati",
+    "url": "https://www.linkedin.com/posts/martha-gulati-9b410496_cvct2026-activity-7535721842288967680-SctA"
+   },
+   "bsky:at://did:plc:4ishw7rkrolkkkvqvkdcdgvl/app.bsky.feed.post/3n3x6edrp4k2f": {
+    "kol": "JACC",
+    "url": "https://bsky.app/profile/jaccjournals.bsky.social/post/3n3x6edrp4k2f"
+   },
+   "bsky:at://did:plc:4ishw7rkrolkkkvqvkdcdgvl/app.bsky.feed.post/3n3nb6w6uph2c": {
+    "kol": "JACC",
+    "url": "https://bsky.app/profile/jaccjournals.bsky.social/post/3n3nb6w6uph2c"
+   },
+   "bsky:at://did:plc:4ishw7rkrolkkkvqvkdcdgvl/app.bsky.feed.post/3n3nhxam5ee2j": {
+    "kol": "JACC",
+    "url": "https://bsky.app/profile/jaccjournals.bsky.social/post/3n3nhxam5ee2j"
+   },
+   "bsky:at://did:plc:4ishw7rkrolkkkvqvkdcdgvl/app.bsky.feed.post/3n3px6symjm2o": {
+    "kol": "JACC",
+    "url": "https://bsky.app/profile/jaccjournals.bsky.social/post/3n3px6symjm2o"
+   },
+   "bsky:at://did:plc:4ishw7rkrolkkkvqvkdcdgvl/app.bsky.feed.post/3n3rufhdltu2o": {
+    "kol": "JACC",
+    "url": "https://bsky.app/profile/jaccjournals.bsky.social/post/3n3rufhdltu2o"
+   }
+  }
+ },
+ "digest": {
+  "headline": "AI and digital health led a week of 33 relevant posts (up from 19), driven by Topol's AI kidney-cancer CT post and the CVCT2026 AI masterclasses, while Heartflow ties surfaced in KOL posts.",
+  "key_points": [
+   {
+    "title": "AI moves from accuracy to evidence standards",
+    "body": "AI & digital health had 6 posts from 3 KOLs (1 the prior week). Eric Topol shared a Nature-linked study in which AI detected every kidney cancer on non-contrast low-dose CT across 4,000 screened participants and outperformed radiologists. Rohan Khera reported on CVCT2026 AI Masterclasses on defining evidence standards, regulatory readiness and trust for AI-enabled devices. Erin Michos highlighted Seth Martin's digital health/AI in CKM talk and the ADVOCATE agentic-AI program for heart failure at WCIRDC2026.",
+    "post_ids": [
+     "li:7534651569867309056",
+     "bsky:at://did:plc:6vwezbhj7wwowu4sbur5npjk/app.bsky.feed.post/3n3u6sjqjos2h",
+     "li:7535718437260627970",
+     "li:7535764476617314304",
+     "li:7534778547664490496"
+    ]
+   },
+   {
+    "title": "Heartflow appears in two KOL posts",
+    "body": "Ron Blankstein announced he will join Heartflow's executive team as Chief Scientific Officer on March 1, after 20+ years at Brigham and Women's/Mass General Brigham. C. Michael Gibson posted a video with Carlos Collet and Ziad Ali on NAVIGATE PCI and P4 and Heartflow PCI Navigator for CCTA-derived procedural planning, marked as sponsored by Heartflow (industry-linked content). CAC/CCTA/plaque posts rose to 4 (from 1).",
+    "post_ids": [
+     "li:7533542207564271618",
+     "li:7534007164278013952"
+    ]
+   },
+   {
+    "title": "JACC pushes LDL-lowering data in ACS and primary prevention",
+    "body": "JACC posted a VESALIUS-CV projection: evolocumab was projected to prevent 55 4-point MACE per 1,000 over 5 years (31 first, 24 recurrent) in high-risk patients without prior MI or stroke. In BRIDGE, protocol-based care vs usual care after ACS reached LDL-C <70 mg/dL in 86.4% vs 73.7% and <55 mg/dL in 60.8% vs 34.5% at 6 months. JACC also reported that applying the 2026 vs 2018 dyslipidemia guidelines to NHANES identifies >20M more potential U.S. statin candidates, mainly via 30-year PREVENT-ASCVD risk \u226510%.",
+    "post_ids": [
+     "bsky:at://did:plc:4ishw7rkrolkkkvqvkdcdgvl/app.bsky.feed.post/3n3nb6w6uph2c",
+     "bsky:at://did:plc:4ishw7rkrolkkkvqvkdcdgvl/app.bsky.feed.post/3n3nhxam5ee2j",
+     "bsky:at://did:plc:4ishw7rkrolkkkvqvkdcdgvl/app.bsky.feed.post/3n3x6edrp4k2f",
+     "li:7534371046674636801"
+    ]
+   },
+   {
+    "title": "Ray on time-averaged siRNA effect; Lp(a) and FH",
+    "body": "Kausik Ray described his time-averaged reduction framework for siRNA therapies, with a zerlasiran analysis (300 and 450 mg at 16- and 24-week intervals) in which two 300 mg doses gave the same time-averaged Lp(a) reduction of >90%. Raul Santos reported on the PerMed FH symposium (Sintra) and LACE LATAM, citing inadequate LDL-C control in LATAM. Erin Michos promoted a Healio Lp(a) CME activity supported by a Novartis educational grant. Lp(a) volume was 3 posts (2 prior week).",
+    "post_ids": [
+     "li:7534240168262946816",
+     "li:7534559975076057088",
+     "li:7534691504351670272",
+     "li:7535392785424838657",
+     "li:7534235658240851968"
+    ]
+   },
+   {
+    "title": "Evidence critique and methods rigor rise",
+    "body": "Evidence & trial critique had 8 posts (2 prior week). JACC Editor-in-Chief Harlan Krumholz outlined 5 questions Methods sections should answer, noting that \"prespecified\" and \"we adjusted for relevant variables\" don't tell the whole story. JACC also reported that hsCRP was as stable as LDL-C over 4 years, challenging concerns about its variability. Martha Gulati promoted a CVCT2026 session on changing research to improve women's heart health.",
+    "post_ids": [
+     "bsky:at://did:plc:4ishw7rkrolkkkvqvkdcdgvl/app.bsky.feed.post/3n3rufhdltu2o",
+     "bsky:at://did:plc:4ishw7rkrolkkkvqvkdcdgvl/app.bsky.feed.post/3n3px6symjm2o",
+     "li:7535721842288967680"
+    ]
+   },
+   {
+    "title": "Lifestyle: alcohol and exercise-autonomic posts from Topol",
+    "body": "Topol shared a Swedish prospective cohort study associating moderate drinking (2\u20137 drinks/week) with lower all-cause and CV mortality, and separately a post on exercise training the vagal/autonomic nervous system via neuroplasticity. Lifestyle & nutrition had 7 posts (2 prior week). Risk prediction cooled to 3 posts from 7, and GLP-1/obesity had none (2 prior week).",
+    "post_ids": [
+     "li:7533594526687539200",
+     "li:7534287737684770816"
+    ]
+   }
+  ],
+  "regional": [
+   {
+    "region": "North America",
+    "note": "14 posts, led by AI & digital health (5), with CAC/CCTA and lifestyle (2 each); includes Blankstein's Heartflow move and CVCT2026 in Washington, DC."
+   },
+   {
+    "region": "Global",
+    "note": "10 posts, mostly JACC on Bluesky: global CV health, LDL & non-statins, plus a China study of 1.4M workers (14% in utilities vs 2% in tech had \u22653 of 5 risk factors) and a World Heart Federation contribution to the NCD Alliance nicotine policy position."
+   },
+   {
+    "region": "Europe",
+    "note": "5 posts: Fausto Pinto on EACVI Congress in Milan (23 years after founding the EAE), Kausik Ray on siRNA time-averaging and representing EAS at CSI in Bengaluru, and Gabriel Steg on strong LDL lowering in well-treated primary-prevention patients (post truncated)."
+   },
+   {
+    "region": "Asia-Pacific",
+    "note": "2 posts, both from Salim Virani on global health: equitable research partnerships and AKU research across Pakistan, Uganda, Kenya, Tanzania and the UK."
+   },
+   {
+    "region": "Latin America",
+    "note": "2 posts from Raul Santos on FH and inadequate LDL-C control in LATAM."
+   }
+  ],
+  "watch_next": [
+   "Blankstein starts as Heartflow CSO on March 1.",
+   "CVCT2026 (Washington, DC) continues, with AI masterclasses and a women's-health research session.",
+   "Johns Hopkins 'Empowered Transitions: Menopause and Midlife Health' CME, Feb 25\u201326, 2027 (Erin Michos)."
+  ],
+  "generated_by": "claude-sonnet-5-5"
+ }
+}

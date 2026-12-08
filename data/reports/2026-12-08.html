@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Cardiology KOL Watch · Dec 01 – Dec 08, 2026</title>
+<style>
+:root{
+  --bg:#f7f6f3; --card:#fff; --ink:#1b1b1f; --muted:#6b6b73; --line:#e6e4df;
+  --accent:#b4232a; --up:#0f7b4f; --down:#9a5a00; --chip:#f0eee9; --link:#1c4f9c;
+  --radius:14px;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#111214; --card:#1a1b1f; --ink:#ececf0; --muted:#9a9aa5; --line:#2a2b31;
+         --accent:#ff6b6b; --up:#4fd19a; --down:#f0b25a; --chip:#24252b; --link:#8fb6ff; }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font:15px/1.5 -apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  padding:env(safe-area-inset-top) 0 40px}
+a{color:var(--link);text-decoration:none}
+.wrap{max-width:760px;margin:0 auto;padding:0 14px}
+header{padding:22px 2px 10px}
+.kicker{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);font-weight:700}
+h1{font-size:24px;line-height:1.2;margin:4px 0 6px;letter-spacing:-.01em}
+.meta{color:var(--muted);font-size:13px}
+nav.toc{display:flex;gap:6px;overflow-x:auto;padding:10px 0 4px;margin:0 -14px;padding-left:14px;
+  scrollbar-width:none;position:sticky;top:0;background:var(--bg);z-index:2}
+nav.toc::-webkit-scrollbar{display:none}
+nav.toc a{flex:none;font-size:13px;padding:6px 11px;border-radius:999px;background:var(--chip);color:var(--ink)}
+section{margin-top:18px}
+h2{font-size:13px;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);margin:0 2px 8px;font-weight:700}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:14px 15px}
+.card + .card{margin-top:10px}
+.headline{font-size:18px;line-height:1.35;font-weight:650;margin:0 0 4px}
+.kp{padding:10px 0;border-top:1px solid var(--line)}
+.kp:first-of-type{border-top:0;padding-top:4px}
+.kp b{display:block;font-size:15px;margin-bottom:2px}
+.kp p{margin:0;color:var(--ink)}
+.refs{margin-top:4px;font-size:12px}
+.refs a{margin-right:8px}
+ul.plain{margin:0;padding-left:18px}
+ul.plain li{margin:4px 0}
+.topic{display:grid;grid-template-columns:1fr auto;gap:2px 10px;align-items:center;padding:11px 0;border-top:1px solid var(--line)}
+.topic:first-child{border-top:0;padding-top:2px}
+.tname{font-weight:600}
+.tsub{grid-column:1/2;color:var(--muted);font-size:12.5px}
+.tright{grid-row:1/3;grid-column:2;text-align:right;color:var(--muted)}
+.share{font-variant-numeric:tabular-nums;font-weight:700;color:var(--ink);font-size:15px}
+.delta{font-size:12px;font-variant-numeric:tabular-nums}
+.up{color:var(--up)} .down{color:var(--down)}
+.spark{display:block;margin-left:auto;color:var(--muted)}
+.topic.hot .spark{color:var(--accent)}
+.badge{display:inline-block;font-size:10.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;
+  padding:1px 6px;border-radius:5px;margin-left:6px;vertical-align:2px}
+.b-hot{background:var(--accent);color:#fff}
+.b-cool{background:var(--chip);color:var(--down)}
+.b-new{background:var(--chip);color:var(--up)}
+.b-ind{background:var(--chip);color:var(--down)}
+details{margin-top:6px}
+details summary{cursor:pointer;color:var(--link);font-size:13px;list-style:none}
+details summary::-webkit-details-marker{display:none}
+.post{padding:10px 0;border-top:1px solid var(--line)}
+.post:first-child{border-top:0}
+.who{font-weight:600;font-size:14px}
+.when{color:var(--muted);font-size:12px;margin-left:6px}
+.ptext{margin:3px 0 4px;font-size:14px;white-space:pre-wrap;word-wrap:break-word}
+.pfoot{font-size:12px;color:var(--muted);display:flex;gap:10px;flex-wrap:wrap}
+.chips{display:flex;gap:5px;flex-wrap:wrap;margin-top:4px}
+.chip{font-size:11.5px;background:var(--chip);border-radius:6px;padding:1px 7px;color:var(--muted)}
+.row{display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-top:1px solid var(--line)}
+.row:first-child{border-top:0}
+.row .l{min-width:0}
+.row .r{flex:none;color:var(--muted);font-variant-numeric:tabular-nums;font-size:13px;text-align:right}
+.small{font-size:12.5px;color:var(--muted)}
+.trunc{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;display:block}
+table.grid{width:100%;border-collapse:collapse;font-size:12.5px;font-variant-numeric:tabular-nums}
+table.grid th{font-weight:600;color:var(--muted);text-align:center;padding:4px 2px;vertical-align:bottom}
+table.grid th:first-child,table.grid td:first-child{text-align:left}
+table.grid td{padding:6px 2px;text-align:center;border-top:1px solid var(--line)}
+.heat{display:inline-block;min-width:22px;border-radius:5px;padding:1px 4px}
+.scroll-x{overflow-x:auto}
+footer{margin-top:28px;color:var(--muted);font-size:12px;text-align:center}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:10px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:9px 10px}
+.stat .n{font-size:19px;font-weight:700;font-variant-numeric:tabular-nums}
+.stat .k{font-size:11.5px;color:var(--muted)}
+@media (max-width:420px){.stats{grid-template-columns:repeat(2,1fr)}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="kicker">Cardiology KOL Watch</div>
+  <h1>Dec 01 – Dec 08, 2026</h1>
+  <div class="meta">Generated Tue Dec 08, 03:09 · digest: claude-sonnet-5-5 · <a href="#archive">Archive</a></div>
+  <div class="stats">
+    <div class="stat"><div class="n">33</div><div class="k">relevant posts</div></div>
+    <div class="stat"><div class="n">13</div><div class="k">active of 91 tracked</div></div>
+    <div class="stat"><div class="n">4</div><div class="k">trials discussed</div></div>
+    <div class="stat"><div class="n">+74%</div><div class="k">volume vs prior wk</div></div>
+  </div>
+</header>
+
+<nav class="toc">
+  <a href="#digest">Digest</a><a href="#topics">Topics</a><a href="#trials">Trials</a>
+  <a href="#papers">Papers</a><a href="#debates">Debates</a><a href="#top">Top posts</a>
+  <a href="#regions">Regions</a><a href="#kols">KOLs</a>
+</nav>
+
+
+
+<section id="digest">
+  <h2>This week</h2>
+  <div class="card">
+    <p class="headline">AI and digital health led a week of 33 relevant posts (up from 19), driven by Topol&#39;s AI kidney-cancer CT post and the CVCT2026 AI masterclasses, while Heartflow ties surfaced in KOL posts.</p>
+    
+    <div class="kp"><b>AI moves from accuracy to evidence standards</b><p>AI &amp; digital health had 6 posts from 3 KOLs (1 the prior week). Eric Topol shared a Nature-linked study in which AI detected every kidney cancer on non-contrast low-dose CT across 4,000 screened participants and outperformed radiologists. Rohan Khera reported on CVCT2026 AI Masterclasses on defining evidence standards, regulatory readiness and trust for AI-enabled devices. Erin Michos highlighted Seth Martin&#39;s digital health/AI in CKM talk and the ADVOCATE agentic-AI program for heart failure at WCIRDC2026.</p>
+      <div class="refs"><a href="https://www.linkedin.com/posts/eric-topol-md-b83a7317_ai-correctly-detected-every-case-of-kidney-activity-7534651569867309056-DA1q">Topol ↗</a><a href="https://bsky.app/profile/erictopol.bsky.social/post/3n3u6sjqjos2h">Topol ↗</a><a href="https://www.linkedin.com/posts/r-khera_cvct2026-cardiovascularai-clinicaltrials-activity-7535718437260627970-nDuW">Khera ↗</a><a href="https://www.linkedin.com/posts/r-khera_cvct2026-cardiovascularai-clinicaltrials-activity-7535764476617314304-bynX">Khera ↗</a></div>
+    </div>
+    
+    <div class="kp"><b>Heartflow appears in two KOL posts</b><p>Ron Blankstein announced he will join Heartflow&#39;s executive team as Chief Scientific Officer on March 1, after 20+ years at Brigham and Women&#39;s/Mass General Brigham. C. Michael Gibson posted a video with Carlos Collet and Ziad Ali on NAVIGATE PCI and P4 and Heartflow PCI Navigator for CCTA-derived procedural planning, marked as sponsored by Heartflow (industry-linked content). CAC/CCTA/plaque posts rose to 4 (from 1).</p>
+      <div class="refs"><a href="https://www.linkedin.com/posts/ron-blankstein-46953124b_i-am-excited-to-share-that-on-march-1-after-activity-7533542207564271618-CVI2">Blankstein ↗</a><a href="https://www.linkedin.com/posts/cmichaelgibson_dr-carlos-collet-dr-ziad-ali-and-i-discuss-activity-7534007164278013952-kQEn">Gibson ↗</a></div>
+    </div>
+    
+    <div class="kp"><b>JACC pushes LDL-lowering data in ACS and primary prevention</b><p>JACC posted a VESALIUS-CV projection: evolocumab was projected to prevent 55 4-point MACE per 1,000 over 5 years (31 first, 24 recurrent) in high-risk patients without prior MI or stroke. In BRIDGE, protocol-based care vs usual care after ACS reached LDL-C &lt;70 mg/dL in 86.4% vs 73.7% and &lt;55 mg/dL in 60.8% vs 34.5% at 6 months. JACC also reported that applying the 2026 vs 2018 dyslipidemia guidelines to NHANES identifies &gt;20M more potential U.S. statin candidates, mainly via 30-year PREVENT-ASCVD risk ≥10%.</p>
+      <div class="refs"><a href="https://bsky.app/profile/jaccjournals.bsky.social/post/3n3nb6w6uph2c">JACC ↗</a><a href="https://bsky.app/profile/jaccjournals.bsky.social/post/3n3nhxam5ee2j">JACC ↗</a><a href="https://bsky.app/profile/jaccjournals.bsky.social/post/3n3x6edrp4k2f">JACC ↗</a><a href="https://fr.linkedin.com/posts/philippe-gabriel-steg-b51320a_effet-dabaisser-fort-le-ldl-en-prevention-activity-7534371046674636801-W-Za">Steg ↗</a></div>
+    </div>
+    
+    <div class="kp"><b>Ray on time-averaged siRNA effect; Lp(a) and FH</b><p>Kausik Ray described his time-averaged reduction framework for siRNA therapies, with a zerlasiran analysis (300 and 450 mg at 16- and 24-week intervals) in which two 300 mg doses gave the same time-averaged Lp(a) reduction of &gt;90%. Raul Santos reported on the PerMed FH symposium (Sintra) and LACE LATAM, citing inadequate LDL-C control in LATAM. Erin Michos promoted a Healio Lp(a) CME activity supported by a Novartis educational grant. Lp(a) volume was 3 posts (2 prior week).</p>
+      <div class="refs"><a href="https://www.linkedin.com/posts/kausik-ray-md-fmedsci-19033118_dose-and-dosing-interval-for-sustained-lipoprotein-activity-7534240168262946816-WAju">Ray ↗</a><a href="https://www.linkedin.com/posts/kausik-ray-md-fmedsci-19033118_a-couple-of-screen-shots-of-our-recent-paper-activity-7534559975076057088-nWr3">Ray ↗</a><a href="https://www.linkedin.com/posts/raul-santos-0501733_prevention-cardiovascular-genetics-activity-7534691504351670272-Eejn">Santos ↗</a><a href="https://www.linkedin.com/posts/raul-santos-0501733_prevention-cardiovascular-cholesterol-activity-7535392785424838657-OQyD">Santos ↗</a></div>
+    </div>
+    
+    <div class="kp"><b>Evidence critique and methods rigor rise</b><p>Evidence &amp; trial critique had 8 posts (2 prior week). JACC Editor-in-Chief Harlan Krumholz outlined 5 questions Methods sections should answer, noting that &#34;prespecified&#34; and &#34;we adjusted for relevant variables&#34; don&#39;t tell the whole story. JACC also reported that hsCRP was as stable as LDL-C over 4 years, challenging concerns about its variability. Martha Gulati promoted a CVCT2026 session on changing research to improve women&#39;s heart health.</p>
+      <div class="refs"><a href="https://bsky.app/profile/jaccjournals.bsky.social/post/3n3rufhdltu2o">JACC ↗</a><a href="https://bsky.app/profile/jaccjournals.bsky.social/post/3n3px6symjm2o">JACC ↗</a><a href="https://www.linkedin.com/posts/martha-gulati-9b410496_cvct2026-activity-7535721842288967680-SctA">Gulati ↗</a></div>
+    </div>
+    
+    <div class="kp"><b>Lifestyle: alcohol and exercise-autonomic posts from Topol</b><p>Topol shared a Swedish prospective cohort study associating moderate drinking (2–7 drinks/week) with lower all-cause and CV mortality, and separately a post on exercise training the vagal/autonomic nervous system via neuroplasticity. Lifestyle &amp; nutrition had 7 posts (2 prior week). Risk prediction cooled to 3 posts from 7, and GLP-1/obesity had none (2 prior week).</p>
+      <div class="refs"><a href="https://www.linkedin.com/posts/eric-topol-md-b83a7317_long-term-alcohol-consumption-and-mortality-activity-7533594526687539200-fNS3">Topol ↗</a><a href="https://www.linkedin.com/posts/eric-topol-md-b83a7317_exercise-trains-the-vagal-nerve-and-autonomic-activity-7534287737684770816-WPEd">Topol ↗</a></div>
+    </div>
+    
+  </div>
+  
+  <div class="card"><b>Around the world</b>
+    <ul class="plain"><li><b>North America:</b> 14 posts, led by AI &amp; digital health (5), with CAC/CCTA and lifestyle (2 each); includes Blankstein&#39;s Heartflow move and CVCT2026 in Washington, DC.</li><li><b>Global:</b> 10 posts, mostly JACC on Bluesky: global CV health, LDL &amp; non-statins, plus a China study of 1.4M workers (14% in utilities vs 2% in tech had ≥3 of 5 risk factors) and a World Heart Federation contribution to the NCD Alliance nicotine policy position.</li><li><b>Europe:</b> 5 posts: Fausto Pinto on EACVI Congress in Milan (23 years after founding the EAE), Kausik Ray on siRNA time-averaging and representing EAS at CSI in Bengaluru, and Gabriel Steg on strong LDL lowering in well-treated primary-prevention patients (post truncated).</li><li><b>Asia-Pacific:</b> 2 posts, both from Salim Virani on global health: equitable research partnerships and AKU research across Pakistan, Uganda, Kenya, Tanzania and the UK.</li><li><b>Latin America:</b> 2 posts from Raul Santos on FH and inadequate LDL-C control in LATAM.</li></ul></div>
+  
+  
+  <div class="card"><b>Watch next</b><ul class="plain"><li>Blankstein starts as Heartflow CSO on March 1.</li><li>CVCT2026 (Washington, DC) continues, with AI masterclasses and a women&#39;s-health research session.</li><li>Johns Hopkins &#39;Empowered Transitions: Menopause and Midlife Health&#39; CME, Feb 25–26, 2027 (Erin Michos).</li></ul></div>
+  
+</section>
+
+<section id="topics">
+  <h2>Topic share · 8-week trend</h2>
+  <div class="card">
+  
+    <div class="topic hot">
+      <div class="tname">AI &amp; digital health<span class="badge b-hot">rising</span></div>
+      <div class="tright"><svg class="spark" viewBox="0 0 96 26" width="96" height="26" aria-hidden="true"><path d="M0.0,24.0 L13.7,24.0 L27.4,24.0 L41.1,10.6 L54.9,7.0 L68.6,23.5 L82.3,19.6 L96.0,2.0" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="96.0" cy="2.0" r="2.4" fill="currentColor"/></svg>
+        <span class="share">16.6%</span>
+        <span class="delta up">+13.2</span></div>
+      <div class="tsub">6 posts · 3 KOLs · Topol, Michos, Khera</div>
+      <details style="grid-column:1/3"><summary>Top posts ›</summary><div class="post">
+  <div><a class="who" href="https://www.linkedin.com/posts/eric-topol-md-b83a7317_ai-correctly-detected-every-case-of-kidney-activity-7534651569867309056-DA1q">Eric Topol</a><span class="when">linkedin · 2026-12-04</span></div>
+  <div class="ptext">AI correctly detected every case of kidney cancer from low-dose CT without contrast dye during real world screening of 4,000 participants, outperforming radiologists https://lnkd.in/gJJpcg4s</div>
+  <div class="pfoot"><span>♥ 364</span><span>↻ 0</span><span>💬 19</span></div>
+  <div class="chips"><span class="chip">AI &amp; digital health</span><span class="chip">CAC, CCTA &amp; plaque</span></div>
+</div><div class="post">
+  <div><a class="who" href="https://www.linkedin.com/posts/eric-topol-md-b83a7317_long-term-alcohol-consumption-and-mortality-activity-7533594526687539200-fNS3">Eric Topol</a><span class="when">linkedin · 2026-12-01</span></div>
+  <div class="ptext">On alcohol intake: A new study from prospective cohorts in Sweden showed that moderate drinking (2-7 drinks per week) was associated with less all-cause and cardiovascular mortality https://lnkd.in/g9H8ZyK8 On avoiding alcohol intake: A new way to enhance mocktails using machine learning! https://lnkd.in/gsKhj62W</div>
+  <div class="pfoot"><span>♥ 208</span><span>↻ 0</span><span>💬 60</span></div>
+  <div class="chips"><span class="chip">Lifestyle &amp; nutrition</span><span class="chip">AI &amp; digital health</span></div>
+</div><div class="post">
+  <div><a class="who" href="https://bsky.app/profile/erictopol.bsky.social/post/3n3u6sjqjos2h">Eric Topol</a><span class="when">bluesky · 2026-12-04</span></div>
+  <div class="ptext">AI correctly detected every case of kidney cancer from low-dose CT without contrast dye during real world screening of 4,000 participants, outperforming radiologists
+nature.com/articles/s44...</div>
+  <div class="pfoot"><span>♥ 137</span><span>↻ 46</span><span>💬 3</span></div>
+  <div class="chips"><span class="chip">AI &amp; digital health</span><span class="chip">CAC, CCTA &amp; plaque</span></div>
+</div></details>
+    </div>
+  
+    <div class="topic">
+      <div class="tname">Other</div>
+      <div class="tright"><svg class="spark" viewBox="0 0 96 26" width="96" height="26" aria-hidden="true"><path d="M0.0,24.0 L13.7,24.0 L27.4,2.0 L41.1,15.4 L54.9,14.2 L68.6,15.7 L82.3,20.2 L96.0,20.1" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="96.0" cy="20.1" r="2.4" fill="currentColor"/></svg>
+        <span class="share">12.2%</span>
+        <span class="delta up">+0.2</span></div>
+      <div class="tsub">9 posts · 5 KOLs · Michos, Pinto, JACC +2</div>
+      <details style="grid-column:1/3"><summary>Top posts ›</summary><div class="post">
+  <div><a class="who" href="https://www.linkedin.com/posts/ron-blankstein-46953124b_i-am-excited-to-share-that-on-march-1-after-activity-7533542207564271618-CVI2">Ron Blankstein</a><span class="when">linkedin · 2026-12-01</span></div>
+  <div class="ptext">I am excited to share that on March 1, after more than 20 years at Brigham and Women&#39;s Hospital &amp; Mass General Brigham , I will join Heartflow &#39;s executive leadership team as Chief Scientific Officer. For years, I have been impressed by Heartflow, which is at the forefront of applying AI to improve the detection...</div>
+  <div class="pfoot"><span>♥ 83</span><span>↻ 0</span><span>💬 19</span></div>
+  <div class="chips"><span class="chip">CAC, CCTA &amp; plaque</span><span class="chip">Other</span></div>
+</div><div class="post">
+  <div><a class="who" href="https://www.linkedin.com/posts/fausto-pinto-a7897913_it-is-an-absolute-delight-to-witness-the-activity-7534995376735485953-ASRg">Fausto Pinto</a><span class="when">linkedin · 2026-12-05</span></div>
+  <div class="ptext">It is an absolute delight to witness the growth and fantastic development of something you helped to create. I spent the last couple of days in Milano, attending European Association of Cardiovascular Imaging - EACVI Congress. Twenty three years after we created the EAE, then became EACVI, of which I had the...</div>
+  <div class="pfoot"><span>♥ 40</span><span>↻ 0</span><span>💬 4</span></div>
+  <div class="chips"><span class="chip">Other</span></div>
+</div><div class="post">
+  <div><a class="who" href="https://www.linkedin.com/posts/kausik-ray-md-fmedsci-19033118_great-few-days-at-csi-in-bengaluru-representing-activity-7535156371936202752-Z-ab">Kausik Ray</a><span class="when">linkedin · 2026-12-06</span></div>
+  <div class="ptext">Great few days at CSI in Bengaluru representing EAS Great to see Prof Ng and Prof Nordestgaard receive fellowships of the CSI</div>
+  <div class="pfoot"><span>♥ 28</span><span>↻ 0</span><span>💬 0</span></div>
+  <div class="chips"><span class="chip">Other</span></div>
+</div></details>
+    </div>
+  
+    <div class="topic">
+      <div class="tname">LDL &amp; non-statins</div>
+      <div class="tright"><svg class="spark" viewBox="0 0 96 26" width="96" height="26" aria-hidden="true"><path d="M0.0,24.0 L13.7,24.0 L27.4,8.5 L41.1,14.4 L54.9,18.8 L68.6,2.0 L82.3,10.6 L96.0,10.0" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="96.0" cy="10.0" r="2.4" fill="currentColor"/></svg>
+        <span class="share">11.2%</span>
+        <span class="delta up">+0.5</span></div>
+      <div class="tsub">7 posts · 4 KOLs · Steg, JACC, Ray +1</div>
+      <details style="grid-column:1/3"><summary>Top posts ›</summary><div class="post">
+  <div><a class="who" href="https://www.linkedin.com/posts/raul-santos-0501733_prevention-cardiovascular-cholesterol-activity-7535392785424838657-OQyD">Raul Santos</a><span class="when">linkedin · 2026-12-06</span></div>
+  <div class="ptext">Last week, I participated in 2 international meetings: the PerMed FH symposium in Sintra, Portugal, and the LACE LATAM summit in Mexico City (virtually). At PerMed FH I discussed the state of the art of Familial Hypercholesterolemia and my vision for the future of disease diagnosis and management. In LACE, I...</div>
+  <div class="pfoot"><span>♥ 27</span><span>↻ 0</span><span>💬 1</span></div>
+  <div class="chips"><span class="chip">LDL &amp; non-statins</span><span class="chip">Global CV health</span><span class="chip">Lp(a)</span></div>
+</div><div class="post">
+  <div><a class="who" href="https://www.linkedin.com/posts/kausik-ray-md-fmedsci-19033118_dose-and-dosing-interval-for-sustained-lipoprotein-activity-7534240168262946816-WAju">Kausik Ray</a><span class="when">linkedin · 2026-12-03</span></div>
+  <div class="ptext">When I first got involved with siRNA development. I conceptualised the concept of time averaged reductions. Here we extend all of this and more to inform the wider community about how siRNA based treatments should be viewed both in terms of individual control of a biological parameter over time, how population...</div>
+  <div class="pfoot"><span>♥ 29</span><span>↻ 0</span><span>💬 0</span></div>
+  <div class="chips"><span class="chip">Evidence &amp; trial critique</span><span class="chip">LDL &amp; non-statins</span></div>
+</div><div class="post">
+  <div><a class="who" href="https://fr.linkedin.com/posts/philippe-gabriel-steg-b51320a_effet-dabaisser-fort-le-ldl-en-prevention-activity-7534371046674636801-W-Za">Gabriel Steg</a><span class="when">linkedin · 2026-12-03</span></div>
+  <div class="ptext">effet d’abaisser fort le LDL en prevention primaire chez des patients deja bien traites…</div>
+  <div class="pfoot"><span>♥ 19</span><span>↻ 0</span><span>💬 0</span></div>
+  <div class="chips"><span class="chip">LDL &amp; non-statins</span></div>
+</div></details>
+    </div>
+  
+    <div class="topic hot">
+      <div class="tname">Lifestyle &amp; nutrition<span class="badge b-hot">rising</span></div>
+      <div class="tright"><svg class="spark" viewBox="0 0 96 26" width="96" height="26" aria-hidden="true"><path d="M0.0,24.0 L13.7,2.0 L27.4,24.0 L41.1,22.3 L54.9,24.0 L68.6,21.4 L82.3,21.7 L96.0,20.3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="96.0" cy="20.3" r="2.4" fill="currentColor"/></svg>
+        <span class="share">11.1%</span>
+        <span class="delta up">+4.0</span></div>
+      <div class="tsub">7 posts · 5 KOLs · Gibson, Topol, Michos +2</div>
+      <details style="grid-column:1/3"><summary>Top posts ›</summary><div class="post">
+  <div><a class="who" href="https://www.linkedin.com/posts/eric-topol-md-b83a7317_exercise-trains-the-vagal-nerve-and-autonomic-activity-7534287737684770816-WPEd">Eric Topol</a><span class="when">linkedin · 2026-12-03</span></div>
+  <div class="ptext">Exercise trains the vagal nerve and autonomic nervous system by promoting neuroplasticity https://lnkd.in/grkE8upC</div>
+  <div class="pfoot"><span>♥ 310</span><span>↻ 0</span><span>💬 28</span></div>
+  <div class="chips"><span class="chip">Lifestyle &amp; nutrition</span></div>
+</div><div class="post">
+  <div><a class="who" href="https://www.linkedin.com/posts/eric-topol-md-b83a7317_long-term-alcohol-consumption-and-mortality-activity-7533594526687539200-fNS3">Eric Topol</a><span class="when">linkedin · 2026-12-01</span></div>
+  <div class="ptext">On alcohol intake: A new study from prospective cohorts in Sweden showed that moderate drinking (2-7 drinks per week) was associated with less all-cause and cardiovascular mortality https://lnkd.in/g9H8ZyK8 On avoiding alcohol intake: A new way to enhance mocktails using machine learning! https://lnkd.in/gsKhj62W</div>
+  <div class="pfoot"><span>♥ 208</span><span>↻ 0</span><span>💬 60</span></div>
+  <div class="chips"><span class="chip">Lifestyle &amp; nutrition</span><span class="chip">AI &amp; digital health</span></div>
+</div><div class="post">
+  <div><a class="who" href="https://www.linkedin.com/posts/erinmichos_wcirdc2026-activity-7534778547664490496-enpk">Erin Michos</a><span class="when">linkedin · 2026-12-05</span></div>
+  <div class="ptext">Here at #WCIRDC2026 meeting, we heard an exciting talk on the use of Digital Health &amp; AI in CKM management by my Hopkins Ciccarone Center colleague Professor Seth Shay Martin . With a shout out to our AHA funded Corrie Health mTech Cardiac Rehab trial. We also learned about the ADVOCATE program which is building an...</div>
+  <div class="pfoot"><span>♥ 22</span><span>↻ 0</span><span>💬 1</span></div>
+  <div class="chips"><span class="chip">AI &amp; digital health</span><span class="chip">CKM, diabetes &amp; kidney</span><span class="chip">Lifestyle &amp; nutrition</span></div>
+</div></details>
+    </div>
+  
+    <div class="topic hot">
+      <div class="tname">CAC, CCTA &amp; plaque<span class="badge b-hot">rising</span></div>
+      <div class="tright"><svg class="spark" viewBox="0 0 96 26" width="96" height="26" aria-hidden="true"><path d="M0.0,24.0 L13.7,24.0 L27.4,21.3 L41.1,16.9 L54.9,14.7 L68.6,12.0 L82.3,14.0 L96.0,2.0" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="96.0" cy="2.0" r="2.4" fill="currentColor"/></svg>
+        <span class="share">9.9%</span>
+        <span class="delta up">+5.4</span></div>
+      <div class="tsub">4 posts · 3 KOLs · Gibson, Topol, Blankstein</div>
+      <details style="grid-column:1/3"><summary>Top posts ›</summary><div class="post">
+  <div><a class="who" href="https://www.linkedin.com/posts/eric-topol-md-b83a7317_ai-correctly-detected-every-case-of-kidney-activity-7534651569867309056-DA1q">Eric Topol</a><span class="when">linkedin · 2026-12-04</span></div>
+  <div class="ptext">AI correctly detected every case of kidney cancer from low-dose CT without contrast dye during real world screening of 4,000 participants, outperforming radiologists https://lnkd.in/gJJpcg4s</div>
+  <div class="pfoot"><span>♥ 364</span><span>↻ 0</span><span>💬 19</span></div>
+  <div class="chips"><span class="chip">AI &amp; digital health</span><span class="chip">CAC, CCTA &amp; plaque</span></div>
+</div><div class="post">
+  <div><a class="who" href="https://bsky.app/profile/erictopol.bsky.social/post/3n3u6sjqjos2h">Eric Topol</a><span class="when">bluesky · 2026-12-04</span></div>
+  <div class="ptext">AI correctly detected every case of kidney cancer from low-dose CT without contrast dye during real world screening of 4,000 participants, outperforming radiologists
+nature.com/articles/s44...</div>
+  <div class="pfoot"><span>♥ 137</span><span>↻ 46</span><span>💬 3</span></div>
+  <div class="chips"><span class="chip">AI &amp; digital health</span><span class="chip">CAC, CCTA &amp; plaque</span></div>
+</div><div class="post">
+  <div><a class="who" href="https://www.linkedin.com/posts/ron-blankstein-46953124b_i-am-excited-to-share-that-on-march-1-after-activity-7533542207564271618-CVI2">Ron Blankstein</a><span class="when">linkedin · 2026-12-01</span></div>
+  <div class="ptext">I am excited to share that on March 1, after more than 20 years at Brigham and Women&#39;s Hospital &amp; Mass General Brigham , I will join Heartflow &#39;s executive leadership team as Chief Scientific Officer. For years, I have been impressed by Heartflow, which is at the forefront of applying AI to improve the detection...</div>
+  <div class="pfoot"><span>♥ 83</span><span>↻ 0</span><span>💬 19</span></div>
+  <div class="chips"><span class="chip">CAC, CCTA &amp; plaque</span><span class="chip">Other</span></div>
+</div></details>
+    </div>
+  
+    <div class="topic hot">
+      <div class="tname">Evidence &amp; trial critique<span class="badge b-hot">rising</span></div>
+      <div class="tright"><svg class="spark" viewBox="0 0 96 26" width="96" height="26" aria-hidden="true"><path d="M0.0,24.0 L13.7,24.0 L27.4,24.0 L41.1,6.0 L54.9,21.3 L68.6,18.4 L82.3,16.7 L96.0,2.0" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="96.0" cy="2.0" r="2.4" fill="currentColor"/></svg>
+        <span class="share">9.9%</span>
+        <span class="delta up">+6.6</span></div>
+      <div class="tsub">8 posts · 5 KOLs · JACC, Ray, Gulati +2</div>
+      <details style="grid-column:1/3"><summary>Top posts ›</summary><div class="post">
+  <div><a class="who" href="https://www.linkedin.com/posts/salim-s-virani_great-research-partnerships-begin-with-trust-activity-7533847743887450113-a9gj">Salim Virani</a><span class="when">linkedin · 2026-12-02</span></div>
+  <div class="ptext">Great research partnerships begin with trust, and grow through shared purpose, humility and a willingness to learn from one another. In the second episode of Let’s Talk: Research Leadership!, I had a wonderful conversation with Dr Akbar K. Waljee of the Center for Global Health Equity , University of Michigan about...</div>
+  <div class="pfoot"><span>♥ 54</span><span>↻ 0</span><span>💬 3</span></div>
+  <div class="chips"><span class="chip">Global CV health</span><span class="chip">Evidence &amp; trial critique</span></div>
+</div><div class="post">
+  <div><a class="who" href="https://www.linkedin.com/posts/r-khera_cvct2026-cardiovascularai-clinicaltrials-activity-7535718437260627970-nDuW">Rohan Khera</a><span class="when">linkedin · 2026-12-07</span></div>
+  <div class="ptext">A great start to #CVCT2026 in Washington, DC, with our first AI Masterclass on Artificial Intelligence in Cardiovascular Devices and Hardware, chaired by Kirsten Bibbins-Domingo and Harriette G.C. Van Spall MD MPH FRCPC An excellent discussion bringing together academic investigators, regulators, industry leaders,...</div>
+  <div class="pfoot"><span>♥ 39</span><span>↻ 0</span><span>💬 1</span></div>
+  <div class="chips"><span class="chip">AI &amp; digital health</span><span class="chip">Evidence &amp; trial critique</span></div>
+</div><div class="post">
+  <div><a class="who" href="https://www.linkedin.com/posts/kausik-ray-md-fmedsci-19033118_dose-and-dosing-interval-for-sustained-lipoprotein-activity-7534240168262946816-WAju">Kausik Ray</a><span class="when">linkedin · 2026-12-03</span></div>
+  <div class="ptext">When I first got involved with siRNA development. I conceptualised the concept of time averaged reductions. Here we extend all of this and more to inform the wider community about how siRNA based treatments should be viewed both in terms of individual control of a biological parameter over time, how population...</div>
+  <div class="pfoot"><span>♥ 29</span><span>↻ 0</span><span>💬 0</span></div>
+  <div class="chips"><span class="chip">Evidence &amp; trial critique</span><span class="chip">LDL &amp; non-statins</span></div>
+</div></details>
+    </div>
+  
+    <div class="topic">
+      <div class="tname">Global CV health</div>
+      <div class="tright"><svg class="spark" viewBox="0 0 96 26" width="96" height="26" aria-hidden="true"><path d="M0.0,24.0 L13.7,24.0 L27.4,14.0 L41.1,19.4 L54.9,8.5 L68.6,17.8 L82.3,8.8 L96.0,2.0" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="96.0" cy="2.0" r="2.4" fill="currentColor"/></svg>
+        <span class="share">8.1%</span>
+        <span class="delta up">+2.5</span></div>
+      <div class="tsub">6 posts · 4 KOLs · JACC, Santos, Virani +1</div>
+      <details style="grid-column:1/3"><summary>Top posts ›</summary><div class="post">
+  <div><a class="who" href="https://www.linkedin.com/posts/salim-s-virani_great-research-partnerships-begin-with-trust-activity-7533847743887450113-a9gj">Salim Virani</a><span class="when">linkedin · 2026-12-02</span></div>
+  <div class="ptext">Great research partnerships begin with trust, and grow through shared purpose, humility and a willingness to learn from one another. In the second episode of Let’s Talk: Research Leadership!, I had a wonderful conversation with Dr Akbar K. Waljee of the Center for Global Health Equity , University of Michigan about...</div>
+  <div class="pfoot"><span>♥ 54</span><span>↻ 0</span><span>💬 3</span></div>
+  <div class="chips"><span class="chip">Global CV health</span><span class="chip">Evidence &amp; trial critique</span></div>
+</div><div class="post">
+  <div><a class="who" href="https://www.linkedin.com/posts/raul-santos-0501733_prevention-cardiovascular-cholesterol-activity-7535392785424838657-OQyD">Raul Santos</a><span class="when">linkedin · 2026-12-06</span></div>
+  <div class="ptext">Last week, I participated in 2 international meetings: the PerMed FH symposium in Sintra, Portugal, and the LACE LATAM summit in Mexico City (virtually). At PerMed FH I discussed the state of the art of Familial Hypercholesterolemia and my vision for the future of disease diagnosis and management. In LACE, I...</div>
+  <div class="pfoot"><span>♥ 27</span><span>↻ 0</span><span>💬 1</span></div>
+  <div class="chips"><span class="chip">LDL &amp; non-statins</span><span class="chip">Global CV health</span><span class="chip">Lp(a)</span></div>
+</div><div class="post">
+  <div><a class="who" href="https://www.linkedin.com/posts/salim-s-virani_one-of-the-things-i-am-most-proud-of-is-the-activity-7534511927666929664-LiVx">Salim Virani</a><span class="when">linkedin · 2026-12-04</span></div>
+  <div class="ptext">One of the things I am most proud of is the breadth of research taking place across AKU’s campuses and countries. From Pakistan to Uganda, Kenya, Tanzania and the United Kingdom, our researchers are asking important questions and generating evidence that responds to the needs of the communities we serve. Whether it...</div>
+  <div class="pfoot"><span>♥ 13</span><span>↻ 0</span><span>💬 0</span></div>
+  <div class="chips"><span class="chip">Global CV health</span><span class="chip">Evidence &amp; trial critique</span></div>
+</div></details>
+    </div>
+  
+    <div class="topic">
+      <div class="tname">Lp(a)</div>
+      <div class="tright"><svg class="spark" viewBox="0 0 96 26" width="96" height="26" aria-hidden="true"><path d="M0.0,24.0 L13.7,24.0 L27.4,24.0 L41.1,2.0 L54.9,14.1 L68.6,5.4 L82.3,2.9 L96.0,11.4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="96.0" cy="11.4" r="2.4" fill="currentColor"/></svg>
+        <span class="share">5.5%</span>
+        <span class="delta down">-3.7</span></div>
+      <div class="tsub">3 posts · 3 KOLs · Michos, Ray, Santos</div>
+      <details style="grid-column:1/3"><summary>Top posts ›</summary><div class="post">
+  <div><a class="who" href="https://www.linkedin.com/posts/raul-santos-0501733_prevention-cardiovascular-cholesterol-activity-7535392785424838657-OQyD">Raul Santos</a><span class="when">linkedin · 2026-12-06</span></div>
+  <div class="ptext">Last week, I participated in 2 international meetings: the PerMed FH symposium in Sintra, Portugal, and the LACE LATAM summit in Mexico City (virtually). At PerMed FH I discussed the state of the art of Familial Hypercholesterolemia and my vision for the future of disease diagnosis and management. In LACE, I...</div>
+  <div class="pfoot"><span>♥ 27</span><span>↻ 0</span><span>💬 1</span></div>
+  <div class="chips"><span class="chip">LDL &amp; non-statins</span><span class="chip">Global CV health</span><span class="chip">Lp(a)</span></div>
+</div><div class="post">
+  <div><a class="who" href="https://www.linkedin.com/posts/kausik-ray-md-fmedsci-19033118_a-couple-of-screen-shots-of-our-recent-paper-activity-7534559975076057088-nWr3">Kausik Ray</a><span class="when">linkedin · 2026-12-04</span></div>
+  <div class="ptext">A couple of screen shots of our recent paper. So two doses of zerlasiran were tested 300 and 450mg at 16 and 24 weekly dosing intervals . These provided &lt; 90% lpa lowering . So with monthly bloods we assessed two dosing windows 12 and 16 weeks using time averaged percent and absolute change. After the RISC complex...</div>
+  <div class="pfoot"><span>♥ 24</span><span>↻ 0</span><span>💬 0</span></div>
+  <div class="chips"><span class="chip">Lp(a)</span><span class="chip">Evidence &amp; trial critique</span></div>
+</div><div class="post">
+  <div><a class="who" href="https://www.linkedin.com/posts/erinmichos_understanding-lpa-what-do-i-do-with-this-activity-7534235658240851968-xQfl">Erin Michos</a><span class="when">linkedin · 2026-12-03</span></div>
+  <div class="ptext">Now live on Healio: “Understanding Lp(a): What Do I Do With This Number?.” This activity is supported by an educational grant from Novartis Pharmaceuticals Corporation and provided by @VindicoMedEd. Click here to earn #CME: https://lnkd.in/eUEqMrbD</div>
+  <div class="pfoot"><span>♥ 14</span><span>↻ 0</span><span>💬 0</span></div>
+  <div class="chips"><span class="chip">Lp(a)</span><span class="chip">Other</span></div>
+</div></details>
+    </div>
+  
+    <div class="topic hot">
+      <div class="tname">Women&#39;s heart &amp; equity<span class="badge b-hot">rising</span></div>
+      <div class="tright"><svg class="spark" viewBox="0 0 96 26" width="96" height="26" aria-hidden="true"><path d="M0.0,24.0 L13.7,24.0 L27.4,24.0 L41.1,10.7 L54.9,2.0 L68.6,4.0 L82.3,24.0 L96.0,8.7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="96.0" cy="8.7" r="2.4" fill="currentColor"/></svg>
+        <span class="share">4.6%</span>
+        <span class="delta up">+4.6</span></div>
+      <div class="tsub">3 posts · 3 KOLs · Michos, Gulati, Santos</div>
+      <details style="grid-column:1/3"><summary>Top posts ›</summary><div class="post">
+  <div><a class="who" href="https://www.linkedin.com/posts/raul-santos-0501733_prevention-cardiovascular-genetics-activity-7534691504351670272-Eejn">Raul Santos</a><span class="when">linkedin · 2026-12-04</span></div>
+  <div class="ptext">I had the privilege of being in Sintra, Portugal, to participate in the PerMed FH symposium. There has been tremendous progress in epidemiology, genetics, and therapeutics of Familial Hypercholesterolemia (FH) over the last 2 decades. There are no more theoretical reasons for someone with heterozygous FH to have a...</div>
+  <div class="pfoot"><span>♥ 12</span><span>↻ 0</span><span>💬 0</span></div>
+  <div class="chips"><span class="chip">LDL &amp; non-statins</span><span class="chip">Women&#39;s heart &amp; equity</span><span class="chip">Global CV health</span></div>
+</div><div class="post">
+  <div><a class="who" href="https://www.linkedin.com/posts/erinmichos_cme-menopause-activity-7535052729719668736-u6-z">Erin Michos</a><span class="when">linkedin · 2026-12-05</span></div>
+  <div class="ptext">Looking for #CME in area of #Menopause Health? Check out our &#34; Empowered Transitions: Menopause and Midlife Health&#34; Thursday, February 25, 2027, 7:30 AM - Friday, February 26, 2027, 5:00 PM, The Hotel at Arundel Preserve, Baltimore, MD We have some great internal and external multidisciplinary speakers presenting....</div>
+  <div class="pfoot"><span>♥ 10</span><span>↻ 0</span><span>💬 0</span></div>
+  <div class="chips"><span class="chip">Women&#39;s heart &amp; equity</span><span class="chip">Other</span></div>
+</div><div class="post">
+  <div><a class="who" href="https://www.linkedin.com/posts/martha-gulati-9b410496_cvct2026-activity-7535721842288967680-SctA">Martha Gulati</a><span class="when">linkedin · 2026-12-07</span></div>
+  <div class="ptext">Join us today at #CVCT2026 for this amazing session at 2 pm EST. How do we change research to improve the 🫀health of women?</div>
+  <div class="pfoot"><span>♥ 9</span><span>↻ 0</span><span>💬 0</span></div>
+  <div class="chips"><span class="chip">Women&#39;s heart &amp; equity</span><span class="chip">Evidence &amp; trial critique</span></div>
+</div></details>
+    </div>
+  
+    <div class="topic">
+      <div class="tname">CKM, diabetes &amp; kidney</div>
+      <div class="tright"><svg class="spark" viewBox="0 0 96 26" width="96" height="26" aria-hidden="true"><path d="M0.0,24.0 L13.7,24.0 L27.4,24.0 L41.1,19.5 L54.9,19.2 L68.6,2.0 L82.3,16.4 L96.0,15.0" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="96.0" cy="15.0" r="2.4" fill="currentColor"/></svg>
+        <span class="share">3.2%</span>
+        <span class="delta up">+0.5</span></div>
+      <div class="tsub">2 posts · 1 KOLs · Michos</div>
+      <details style="grid-column:1/3"><summary>Top posts ›</summary><div class="post">
+  <div><a class="who" href="https://www.linkedin.com/posts/erinmichos_wcirdc2026-activity-7534778547664490496-enpk">Erin Michos</a><span class="when">linkedin · 2026-12-05</span></div>
+  <div class="ptext">Here at #WCIRDC2026 meeting, we heard an exciting talk on the use of Digital Health &amp; AI in CKM management by my Hopkins Ciccarone Center colleague Professor Seth Shay Martin . With a shout out to our AHA funded Corrie Health mTech Cardiac Rehab trial. We also learned about the ADVOCATE program which is building an...</div>
+  <div class="pfoot"><span>♥ 22</span><span>↻ 0</span><span>💬 1</span></div>
+  <div class="chips"><span class="chip">AI &amp; digital health</span><span class="chip">CKM, diabetes &amp; kidney</span><span class="chip">Lifestyle &amp; nutrition</span></div>
+</div><div class="post">
+  <div><a class="who" href="https://www.linkedin.com/posts/erinmichos_ckm-activity-7534329284279078912-irVD">Erin Michos</a><span class="when">linkedin · 2026-12-03</span></div>
+  <div class="ptext">Was pleased to take part in this discussion about breaking down silos in #CKM care.</div>
+  <div class="pfoot"><span>♥ 11</span><span>↻ 0</span><span>💬 1</span></div>
+  <div class="chips"><span class="chip">CKM, diabetes &amp; kidney</span><span class="chip">Other</span></div>
+</div></details>
+    </div>
+  
+    <div class="topic">
+      <div class="tname">Heart failure</div>
+      <div class="tright"><svg class="spark" viewBox="0 0 96 26" width="96" height="26" aria-hidden="true"><path d="M0.0,24.0 L13.7,24.0 L27.4,24.0 L41.1,16.1 L54.9,4.6 L68.6,24.0 L82.3,2.0 L96.0,11.7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="96.0" cy="11.7" r="2.4" fill="currentColor"/></svg>
+        <span class="share">2.8%</span>
+        <span class="delta down">-2.2</span></div>
+      <div class="tsub">2 posts · 2 KOLs · Gibson, JACC</div>
+      <details style="grid-column:1/3"><summary>Top posts ›</summary><div class="post">
+  <div><a class="who" href="https://www.linkedin.com/posts/cmichaelgibson_hfpef-activity-7534369522405920768-yb2_">C. Michael Gibson</a><span class="when">linkedin · 2026-12-03</span></div>
+  <div class="ptext">HFpEF accounts for the majority of heart failure cases in the U.S., with significant implications for readmissions, cardiovascular risk, and healthcare costs. Dr. Marat Fudim and I discuss the burden of #HFpEF and why initiating therapy during hospitalization or early on presents a critical opportunity to improve...</div>
+  <div class="pfoot"><span>♥ 20</span><span>↻ 0</span><span>💬 1</span></div>
+  <div class="chips"><span class="chip">Heart failure</span><span class="chip">Lifestyle &amp; nutrition</span></div>
+</div><div class="post">
+  <div><a class="who" href="https://bsky.app/profile/jaccjournals.bsky.social/post/3n3uxvkp6752k">JACC</a><span class="when">bluesky · 2026-12-04</span></div>
+  <div class="ptext">Anthracycline-induced cardiotoxicity can emerge years after treatment. New findings from #EACVI26 &amp; #JACCCardioOnc shed light on the role of persistent myocardial fibroblast activation in delayed anthracycline-induced LV systolic impairment. Read more: https://bit.ly/4ArGpOo #cvImaging #CardioSky</div>
+  <div class="pfoot"><span>♥ 0</span><span>↻ 0</span><span>💬 0</span></div>
+  <div class="chips"><span class="chip">Heart failure</span><span class="chip">Other</span></div>
+</div></details>
+    </div>
+  
+    <div class="topic">
+      <div class="tname">Risk prediction<span class="badge b-cool">cooling</span></div>
+      <div class="tright"><svg class="spark" viewBox="0 0 96 26" width="96" height="26" aria-hidden="true"><path d="M0.0,24.0 L13.7,24.0 L27.4,24.0 L41.1,23.1 L54.9,14.9 L68.6,24.0 L82.3,2.0 L96.0,21.8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="96.0" cy="21.8" r="2.4" fill="currentColor"/></svg>
+        <span class="share">2.5%</span>
+        <span class="delta down">-22.9</span></div>
+      <div class="tsub">3 posts · 1 KOLs · JACC</div>
+      <details style="grid-column:1/3"><summary>Top posts ›</summary><div class="post">
+  <div><a class="who" href="https://bsky.app/profile/jaccjournals.bsky.social/post/3n3x6edrp4k2f">JACC</a><span class="when">bluesky · 2026-12-05</span></div>
+  <div class="ptext">Could &gt;20M U.S. adults be #statin candidates? Applying 2026 vs. 2018 dyslipidemia guidelines to NHANES identifies more potential statin candidates... Mainly driven by 30-year PREVENT-ASCVD risk ≥10%. Read the Original Research in #JACC: https://bit.ly/4AnN6AL
+
+#CardioSky #ClinicalGuidelines</div>
+  <div class="pfoot"><span>♥ 1</span><span>↻ 2</span><span>💬 0</span></div>
+  <div class="chips"><span class="chip">Risk prediction</span><span class="chip">LDL &amp; non-statins</span></div>
+</div><div class="post">
+  <div><a class="who" href="https://bsky.app/profile/jaccjournals.bsky.social/post/3n3nb6w6uph2c">JACC</a><span class="when">bluesky · 2026-12-01</span></div>
+  <div class="ptext">High-risk patients, no prior myocardial infarction or stroke: evolocumab was projected to prevent 55 major adverse cardiovascular events (4-point MACE) per 1,000 over 5 years, 31 first and 24 recurrent events. VESALIUS-CV in #JACC: https://bit.ly/4AiFYpf
+
+#CardioSky #PCSK9</div>
+  <div class="pfoot"><span>♥ 2</span><span>↻ 1</span><span>💬 0</span></div>
+  <div class="chips"><span class="chip">VESALIUS-CV</span><span class="chip">LDL &amp; non-statins</span><span class="chip">Risk prediction</span></div>
+</div><div class="post">
+  <div><a class="who" href="https://bsky.app/profile/jaccjournals.bsky.social/post/3n3px6symjm2o">JACC</a><span class="when">bluesky · 2026-12-02</span></div>
+  <div class="ptext">Is hsCRP stable enough for routine CV risk assessment? 📊 Over a 4-year period, hsCRP showed stability comparable to LDL-C, challenging concerns that hsCRP may be too variable for routine assessment. Now in #JACC: https://bit.ly/4AnK8MO
+
+#CardioSky</div>
+  <div class="pfoot"><span>♥ 0</span><span>↻ 0</span><span>💬 0</span></div>
+  <div class="chips"><span class="chip">Inflammation</span><span class="chip">Risk prediction</span></div>
+</div></details>
+    </div>
+  
+    <div class="topic">
+      <div class="tname">Interventional &amp; physiology</div>
+      <div class="tright"><svg class="spark" viewBox="0 0 96 26" width="96" height="26" aria-hidden="true"><path d="M0.0,24.0 L13.7,24.0 L27.4,2.0 L41.1,9.5 L54.9,15.2 L68.6,3.3 L82.3,24.0 L96.0,21.2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="96.0" cy="21.2" r="2.4" fill="currentColor"/></svg>
+        <span class="share">1.5%</span>
+        <span class="delta up">+1.5</span></div>
+      <div class="tsub">1 posts · 1 KOLs · Gibson</div>
+      <details style="grid-column:1/3"><summary>Top posts ›</summary><div class="post">
+  <div><a class="who" href="https://www.linkedin.com/posts/cmichaelgibson_dr-carlos-collet-dr-ziad-ali-and-i-discuss-activity-7534007164278013952-kQEn">C. Michael Gibson</a><span class="when">linkedin · 2026-12-02</span></div>
+  <div class="ptext">Dr. Carlos Collet, Dr. Ziad Ali and I discuss insights from NAVIGATE PCI and P4 and explore how Heartflow PCI Navigator can leverage CCTA-derived anatomy and physiology to inform procedural strategy, guide decision-making, and support more personalized PCI planning. Watch video here:...</div>
+  <div class="pfoot"><span>♥ 81</span><span>↻ 0</span><span>💬 1</span></div>
+  <div class="chips"><span class="chip">NAVIGATE PCI</span><span class="chip">P4</span><span class="chip">CAC, CCTA &amp; plaque</span><span class="chip">Interventional &amp; physiology</span></div>
+</div></details>
+    </div>
+  
+    <div class="topic">
+      <div class="tname">Inflammation</div>
+      <div class="tright"><svg class="spark" viewBox="0 0 96 26" width="96" height="26" aria-hidden="true"><path d="M0.0,24.0 L13.7,24.0 L27.4,24.0 L41.1,2.0 L54.9,24.0 L68.6,24.0 L82.3,24.0 L96.0,16.7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="96.0" cy="16.7" r="2.4" fill="currentColor"/></svg>
+        <span class="share">0.5%</span>
+        <span class="delta up">+0.5</span></div>
+      <div class="tsub">1 posts · 1 KOLs · JACC</div>
+      <details style="grid-column:1/3"><summary>Top posts ›</summary><div class="post">
+  <div><a class="who" href="https://bsky.app/profile/jaccjournals.bsky.social/post/3n3px6symjm2o">JACC</a><span class="when">bluesky · 2026-12-02</span></div>
+  <div class="ptext">Is hsCRP stable enough for routine CV risk assessment? 📊 Over a 4-year period, hsCRP showed stability comparable to LDL-C, challenging concerns that hsCRP may be too variable for routine assessment. Now in #JACC: https://bit.ly/4AnK8MO
+
+#CardioSky</div>
+  <div class="pfoot"><span>♥ 0</span><span>↻ 0</span><span>💬 0</span></div>
+  <div class="chips"><span class="chip">Inflammation</span><span class="chip">Risk prediction</span></div>
+</div></details>
+    </div>
+  
+    <div class="topic">
+      <div class="tname">Hypertension</div>
+      <div class="tright"><svg class="spark" viewBox="0 0 96 26" width="96" height="26" aria-hidden="true"><path d="M0.0,24.0 L13.7,24.0 L27.4,24.0 L41.1,2.0 L54.9,12.8 L68.6,24.0 L82.3,18.4 L96.0,21.8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="96.0" cy="21.8" r="2.4" fill="currentColor"/></svg>
+        <span class="share">0.5%</span>
+        <span class="delta down">-0.9</span></div>
+      <div class="tsub">1 posts · 1 KOLs · JACC</div>
+      <details style="grid-column:1/3"><summary>Top posts ›</summary><div class="post">
+  <div><a class="who" href="https://bsky.app/profile/jaccjournals.bsky.social/post/3n3pefyyvgb23">JACC</a><span class="when">bluesky · 2026-12-02</span></div>
+  <div class="ptext">What can serial proteomics tell us about blood pressure? In MESA + Jackson Heart Study, it found several-fold more protein-BP associations than a baseline sample, suggesting longitudinal sampling can aid discovery. https://bit.ly/4lixMRh #CardioSky #JACC</div>
+  <div class="pfoot"><span>♥ 1</span><span>↻ 0</span><span>💬 0</span></div>
+  <div class="chips"><span class="chip">Other</span><span class="chip">Hypertension</span></div>
+</div></details>
+    </div>
+  
+  </div>
+  <div class="small" style="margin:6px 4px">Share = engagement-weighted fraction of the week's relevant posts. Δ in percentage points vs prior week.</div>
+</section>
+
+<section id="trials">
+  <h2>Trials in the conversation</h2>
+  <div class="card">
+  
+    <div class="row"><div class="l"><b>VESALIUS-CV</b><span class="badge b-new">new</span>
+      <span class="small trunc">JACC</span></div>
+      <div class="r">1 posts<br>1 KOLs</div></div>
+  
+    <div class="row"><div class="l"><b>BRIDGE</b><span class="badge b-new">new</span>
+      <span class="small trunc">JACC</span></div>
+      <div class="r">1 posts<br>1 KOLs</div></div>
+  
+    <div class="row"><div class="l"><b>NAVIGATE PCI</b><span class="badge b-new">new</span>
+      <span class="small trunc">Gibson</span></div>
+      <div class="r">1 posts<br>1 KOLs</div></div>
+  
+    <div class="row"><div class="l"><b>P4</b><span class="badge b-new">new</span>
+      <span class="small trunc">Gibson</span></div>
+      <div class="r">1 posts<br>1 KOLs</div></div>
+  
+  </div>
+</section>
+
+<section id="papers">
+  <h2>Most-shared papers & sources</h2>
+  <div class="card">
+  
+    <div class="row"><div class="l"><a class="trunc" href="https://nature.com/articles/s44360-026-00223-w">nature.com › s44360-026-00223-w</a>
+      <span class="small">AI detected all kidney cancers on low-dose CT screening of 4,000 participants, outperforming radiologists.</span></div>
+      <div class="r">1 KOL</div></div>
+  
+  </div>
+</section>
+
+<section id="debates">
+  <h2>Debates & pushback</h2>
+  
+  <div class="card"><div class="small">No skeptical or critical posts flagged.</div></div>
+</section>
+
+<section id="top">
+  <h2>Highest-engagement posts</h2>
+  <div class="card"><div class="post">
+  <div><a class="who" href="https://www.linkedin.com/posts/eric-topol-md-b83a7317_ai-correctly-detected-every-case-of-kidney-activity-7534651569867309056-DA1q">Eric Topol</a><span class="when">linkedin · 2026-12-04</span></div>
+  <div class="ptext">AI correctly detected every case of kidney cancer from low-dose CT without contrast dye during real world screening of 4,000 participants, outperforming radiologists https://lnkd.in/gJJpcg4s</div>
+  <div class="pfoot"><span>♥ 364</span><span>↻ 0</span><span>💬 19</span></div>
+  <div class="chips"><span class="chip">AI &amp; digital health</span><span class="chip">CAC, CCTA &amp; plaque</span></div>
+</div><div class="post">
+  <div><a class="who" href="https://www.linkedin.com/posts/eric-topol-md-b83a7317_exercise-trains-the-vagal-nerve-and-autonomic-activity-7534287737684770816-WPEd">Eric Topol</a><span class="when">linkedin · 2026-12-03</span></div>
+  <div class="ptext">Exercise trains the vagal nerve and autonomic nervous system by promoting neuroplasticity https://lnkd.in/grkE8upC</div>
+  <div class="pfoot"><span>♥ 310</span><span>↻ 0</span><span>💬 28</span></div>
+  <div class="chips"><span class="chip">Lifestyle &amp; nutrition</span></div>
+</div><div class="post">
+  <div><a class="who" href="https://www.linkedin.com/posts/eric-topol-md-b83a7317_long-term-alcohol-consumption-and-mortality-activity-7533594526687539200-fNS3">Eric Topol</a><span class="when">linkedin · 2026-12-01</span></div>
+  <div class="ptext">On alcohol intake: A new study from prospective cohorts in Sweden showed that moderate drinking (2-7 drinks per week) was associated with less all-cause and cardiovascular mortality https://lnkd.in/g9H8ZyK8 On avoiding alcohol intake: A new way to enhance mocktails using machine learning! https://lnkd.in/gsKhj62W</div>
+  <div class="pfoot"><span>♥ 208</span><span>↻ 0</span><span>💬 60</span></div>
+  <div class="chips"><span class="chip">Lifestyle &amp; nutrition</span><span class="chip">AI &amp; digital health</span></div>
+</div><div class="post">
+  <div><a class="who" href="https://bsky.app/profile/erictopol.bsky.social/post/3n3u6sjqjos2h">Eric Topol</a><span class="when">bluesky · 2026-12-04</span></div>
+  <div class="ptext">AI correctly detected every case of kidney cancer from low-dose CT without contrast dye during real world screening of 4,000 participants, outperforming radiologists
+nature.com/articles/s44...</div>
+  <div class="pfoot"><span>♥ 137</span><span>↻ 46</span><span>💬 3</span></div>
+  <div class="chips"><span class="chip">AI &amp; digital health</span><span class="chip">CAC, CCTA &amp; plaque</span></div>
+</div><div class="post">
+  <div><a class="who" href="https://www.linkedin.com/posts/ron-blankstein-46953124b_i-am-excited-to-share-that-on-march-1-after-activity-7533542207564271618-CVI2">Ron Blankstein</a><span class="when">linkedin · 2026-12-01</span></div>
+  <div class="ptext">I am excited to share that on March 1, after more than 20 years at Brigham and Women&#39;s Hospital &amp; Mass General Brigham , I will join Heartflow &#39;s executive leadership team as Chief Scientific Officer. For years, I have been impressed by Heartflow, which is at the forefront of applying AI to improve the detection...</div>
+  <div class="pfoot"><span>♥ 83</span><span>↻ 0</span><span>💬 19</span></div>
+  <div class="chips"><span class="chip">CAC, CCTA &amp; plaque</span><span class="chip">Other</span></div>
+</div><div class="post">
+  <div><a class="who" href="https://www.linkedin.com/posts/cmichaelgibson_dr-carlos-collet-dr-ziad-ali-and-i-discuss-activity-7534007164278013952-kQEn">C. Michael Gibson</a><span class="when">linkedin · 2026-12-02</span></div>
+  <div class="ptext">Dr. Carlos Collet, Dr. Ziad Ali and I discuss insights from NAVIGATE PCI and P4 and explore how Heartflow PCI Navigator can leverage CCTA-derived anatomy and physiology to inform procedural strategy, guide decision-making, and support more personalized PCI planning. Watch video here:...</div>
+  <div class="pfoot"><span>♥ 81</span><span>↻ 0</span><span>💬 1</span></div>
+  <div class="chips"><span class="chip">NAVIGATE PCI</span><span class="chip">P4</span><span class="chip">CAC, CCTA &amp; plaque</span><span class="chip">Interventional &amp; physiology</span></div>
+</div><div class="post">
+  <div><a class="who" href="https://www.linkedin.com/posts/salim-s-virani_great-research-partnerships-begin-with-trust-activity-7533847743887450113-a9gj">Salim Virani</a><span class="when">linkedin · 2026-12-02</span></div>
+  <div class="ptext">Great research partnerships begin with trust, and grow through shared purpose, humility and a willingness to learn from one another. In the second episode of Let’s Talk: Research Leadership!, I had a wonderful conversation with Dr Akbar K. Waljee of the Center for Global Health Equity , University of Michigan about...</div>
+  <div class="pfoot"><span>♥ 54</span><span>↻ 0</span><span>💬 3</span></div>
+  <div class="chips"><span class="chip">Global CV health</span><span class="chip">Evidence &amp; trial critique</span></div>
+</div><div class="post">
+  <div><a class="who" href="https://www.linkedin.com/posts/fausto-pinto-a7897913_it-is-an-absolute-delight-to-witness-the-activity-7534995376735485953-ASRg">Fausto Pinto</a><span class="when">linkedin · 2026-12-05</span></div>
+  <div class="ptext">It is an absolute delight to witness the growth and fantastic development of something you helped to create. I spent the last couple of days in Milano, attending European Association of Cardiovascular Imaging - EACVI Congress. Twenty three years after we created the EAE, then became EACVI, of which I had the...</div>
+  <div class="pfoot"><span>♥ 40</span><span>↻ 0</span><span>💬 4</span></div>
+  <div class="chips"><span class="chip">Other</span></div>
+</div><div class="post">
+  <div><a class="who" href="https://www.linkedin.com/posts/r-khera_cvct2026-cardiovascularai-clinicaltrials-activity-7535718437260627970-nDuW">Rohan Khera</a><span class="when">linkedin · 2026-12-07</span></div>
+  <div class="ptext">A great start to #CVCT2026 in Washington, DC, with our first AI Masterclass on Artificial Intelligence in Cardiovascular Devices and Hardware, chaired by Kirsten Bibbins-Domingo and Harriette G.C. Van Spall MD MPH FRCPC An excellent discussion bringing together academic investigators, regulators, industry leaders,...</div>
+  <div class="pfoot"><span>♥ 39</span><span>↻ 0</span><span>💬 1</span></div>
+  <div class="chips"><span class="chip">AI &amp; digital health</span><span class="chip">Evidence &amp; trial critique</span></div>
+</div><div class="post">
+  <div><a class="who" href="https://www.linkedin.com/posts/raul-santos-0501733_prevention-cardiovascular-cholesterol-activity-7535392785424838657-OQyD">Raul Santos</a><span class="when">linkedin · 2026-12-06</span></div>
+  <div class="ptext">Last week, I participated in 2 international meetings: the PerMed FH symposium in Sintra, Portugal, and the LACE LATAM summit in Mexico City (virtually). At PerMed FH I discussed the state of the art of Familial Hypercholesterolemia and my vision for the future of disease diagnosis and management. In LACE, I...</div>
+  <div class="pfoot"><span>♥ 27</span><span>↻ 0</span><span>💬 1</span></div>
+  <div class="chips"><span class="chip">LDL &amp; non-statins</span><span class="chip">Global CV health</span><span class="chip">Lp(a)</span></div>
+</div><div class="post">
+  <div><a class="who" href="https://www.linkedin.com/posts/kausik-ray-md-fmedsci-19033118_dose-and-dosing-interval-for-sustained-lipoprotein-activity-7534240168262946816-WAju">Kausik Ray</a><span class="when">linkedin · 2026-12-03</span></div>
+  <div class="ptext">When I first got involved with siRNA development. I conceptualised the concept of time averaged reductions. Here we extend all of this and more to inform the wider community about how siRNA based treatments should be viewed both in terms of individual control of a biological parameter over time, how population...</div>
+  <div class="pfoot"><span>♥ 29</span><span>↻ 0</span><span>💬 0</span></div>
+  <div class="chips"><span class="chip">Evidence &amp; trial critique</span><span class="chip">LDL &amp; non-statins</span></div>
+</div><div class="post">
+  <div><a class="who" href="https://www.linkedin.com/posts/kausik-ray-md-fmedsci-19033118_great-few-days-at-csi-in-bengaluru-representing-activity-7535156371936202752-Z-ab">Kausik Ray</a><span class="when">linkedin · 2026-12-06</span></div>
+  <div class="ptext">Great few days at CSI in Bengaluru representing EAS Great to see Prof Ng and Prof Nordestgaard receive fellowships of the CSI</div>
+  <div class="pfoot"><span>♥ 28</span><span>↻ 0</span><span>💬 0</span></div>
+  <div class="chips"><span class="chip">Other</span></div>
+</div></div>
+</section>
+
+<section id="regions">
+  <h2>By region</h2>
+  <div class="card scroll-x">
+    <table class="grid"><tr><th>Region</th><th>AI &amp; digital health</th><th>Other</th><th>LDL &amp; non-statins</th><th>Lifestyle &amp; nutrition</th><th>CAC, CCTA &amp; plaque</th><th>Evidence &amp; trial critique</th><th>All</th></tr>
+    <tr><td>North America</td><td><span class="heat" style="background:color-mix(in srgb, var(--accent) 70%, transparent)">5</span></td><td>·</td><td>·</td><td><span class="heat" style="background:color-mix(in srgb, var(--accent) 28%, transparent)">2</span></td><td><span class="heat" style="background:color-mix(in srgb, var(--accent) 28%, transparent)">2</span></td><td>·</td><td><b>14</b></td></tr><tr><td>Global</td><td>·</td><td><span class="heat" style="background:color-mix(in srgb, var(--accent) 40%, transparent)">2</span></td><td><span class="heat" style="background:color-mix(in srgb, var(--accent) 40%, transparent)">2</span></td><td>·</td><td>·</td><td><span class="heat" style="background:color-mix(in srgb, var(--accent) 20%, transparent)">1</span></td><td><b>10</b></td></tr><tr><td>Europe</td><td>·</td><td><span class="heat" style="background:color-mix(in srgb, var(--accent) 70%, transparent)">2</span></td><td><span class="heat" style="background:color-mix(in srgb, var(--accent) 40%, transparent)">1</span></td><td>·</td><td>·</td><td><span class="heat" style="background:color-mix(in srgb, var(--accent) 40%, transparent)">1</span></td><td><b>5</b></td></tr><tr><td>Asia-Pacific</td><td>·</td><td>·</td><td>·</td><td>·</td><td>·</td><td>·</td><td><b>2</b></td></tr><tr><td>Latin America</td><td>·</td><td>·</td><td><span class="heat" style="background:color-mix(in srgb, var(--accent) 70%, transparent)">2</span></td><td>·</td><td>·</td><td>·</td><td><b>2</b></td></tr>
+    </table>
+    <div class="small" style="margin-top:6px">Primary topic of each post. Cell shading = share of that region's posts.</div>
+  </div>
+</section>
+
+<section id="kols">
+  <h2>Most active KOLs</h2>
+  <div class="card">
+    <div class="row"><div class="l"><b>JACC</b><br><span class="small">Global</span></div>
+    <div class="r">9 posts · 16 eng.</div></div>
+    <div class="row"><div class="l"><b>Eric Topol</b><br><span class="small">North America</span></div>
+    <div class="r">4 posts · 1441 eng.</div></div>
+    <div class="row"><div class="l"><b>Erin Michos</b><br><span class="small">North America</span></div>
+    <div class="r">4 posts · 63 eng.</div></div>
+    <div class="row"><div class="l"><b>Kausik Ray</b><br><span class="small">Europe</span></div>
+    <div class="r">3 posts · 81 eng.</div></div>
+    <div class="row"><div class="l"><b>Salim Virani</b><br><span class="small">Asia-Pacific</span></div>
+    <div class="r">2 posts · 76 eng.</div></div>
+    <div class="row"><div class="l"><b>C. Michael Gibson</b><br><span class="small">North America</span></div>
+    <div class="r">2 posts · 107 eng.</div></div>
+    <div class="row"><div class="l"><b>Raul Santos</b><br><span class="small">Latin America</span></div>
+    <div class="r">2 posts · 42 eng.</div></div>
+    <div class="row"><div class="l"><b>Rohan Khera</b><br><span class="small">North America</span></div>
+    <div class="r">2 posts · 70 eng.</div></div>
+    <div class="row"><div class="l"><b>Ron Blankstein</b><br><span class="small">North America</span></div>
+    <div class="r">1 posts · 140 eng.</div></div>
+    <div class="row"><div class="l"><b>World Heart Federation</b><br><span class="small">Global</span></div>
+    <div class="r">1 posts · 0 eng.</div></div>
+    <div class="row"><div class="l"><b>Gabriel Steg</b><br><span class="small">Europe</span></div>
+    <div class="r">1 posts · 19 eng.</div></div>
+    <div class="row"><div class="l"><b>Fausto Pinto</b><br><span class="small">Europe</span></div>
+    <div class="r">1 posts · 52 eng.</div></div>
+  </div>
+  <div class="small" style="margin:6px 4px">Coverage: 20 KOLs on Bluesky, 58 on LinkedIn ·
+    31 linkedin posts, 16 bluesky posts.</div>
+</section>
+
+
+<section id="archive">
+  <h2>Archive</h2>
+  <div class="card"><div class="row"><a href="/archive/2026-12-08.html">Dec 01 – Dec 08, 2026</a><span class="r">33 posts</span></div><div class="row"><a href="/archive/2026-12-01.html">Nov 24 – Dec 01, 2026</a><span class="r">19 posts</span></div><div class="row"><a href="/archive/2026-11-24.html">Nov 17 – Nov 24, 2026</a><span class="r">22 posts</span></div><div class="row"><a href="/archive/2026-11-16.html">Nov 09 – Nov 16, 2026</a><span class="r">38 posts</span></div><div class="row"><a href="/archive/2026-11-09.html">Nov 02 – Nov 09, 2026</a><span class="r">82 posts</span></div></div>
+</section>
+
+
+<footer>Personal research dashboard · public posts only · tags and digest are AI-generated, check sources before relying on them.</footer>
+</div>
+</body>
+</html>
