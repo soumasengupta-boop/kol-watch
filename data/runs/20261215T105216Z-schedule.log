@@ -1,0 +1,79 @@
+ANTHROPIC_API_KEY: set
+BRIGHTDATA_API_KEY: set
+RESEND_API_KEY: set
+REPORT_EMAIL_TO: set
+10:52:16 INFO Bluesky: 20 of 91 KOLs have handles
+10:52:16 INFO   Seth Martin                    0 posts
+10:52:16 INFO   Erin Michos                    0 posts
+10:52:16 INFO   Roger Blumenthal               0 posts
+10:52:16 INFO   Martha Gulati                  0 posts
+10:52:17 INFO   Michael Shapiro                0 posts
+10:52:17 INFO   Amit Khera                     0 posts
+10:52:17 INFO   Rohan Khera                    0 posts
+10:52:17 INFO   Eric Topol                     5 posts
+10:52:17 INFO   Harlan Krumholz                0 posts
+10:52:17 INFO   Deepak Bhatt                   0 posts
+10:52:17 INFO   David Maron                    0 posts
+10:52:18 INFO   Gabriel Steg                   0 posts
+10:52:18 INFO   Fausto Pinto                   0 posts
+10:52:18 INFO   Clara Chow                     0 posts
+10:52:18 INFO   Raul Santos                    0 posts
+10:52:18 INFO   AHA (American Heart Association)   0 posts
+10:52:18 INFO   National Lipid Association     0 posts
+10:52:18 INFO   European Atherosclerosis Society   0 posts
+10:52:19 INFO   World Heart Federation         0 posts
+10:52:19 INFO   JACC                           9 posts
+10:52:19 INFO LinkedIn: 58 of 91 KOLs have profile URLs
+10:52:19 INFO   triggered snapshot sd_mxol1461258m80lh18
+10:52:19 INFO   Bright Data snapshot sd_mxol1461258m80lh18: running
+10:52:39 INFO   Bright Data snapshot sd_mxol1461258m80lh18: running
+10:52:59 INFO   Bright Data snapshot sd_mxol1461258m80lh18: running
+10:53:19 INFO   Bright Data snapshot sd_mxol1461258m80lh18: running
+10:53:39 INFO   Bright Data snapshot sd_mxol1461258m80lh18: running
+10:53:59 INFO   Bright Data snapshot sd_mxol1461258m80lh18: running
+10:54:19 INFO   Bright Data snapshot sd_mxol1461258m80lh18: running
+10:54:39 INFO   Bright Data snapshot sd_mxol1461258m80lh18: running
+10:54:59 INFO   Bright Data snapshot sd_mxol1461258m80lh18: running
+10:55:19 INFO   Bright Data snapshot sd_mxol1461258m80lh18: running
+10:55:39 INFO   Bright Data snapshot sd_mxol1461258m80lh18: running
+10:55:59 INFO   Bright Data snapshot sd_mxol1461258m80lh18: running
+10:56:19 INFO   Bright Data snapshot sd_mxol1461258m80lh18: running
+10:56:39 INFO   Bright Data snapshot sd_mxol1461258m80lh18: running
+10:56:59 INFO   Bright Data snapshot sd_mxol1461258m80lh18: running
+10:57:19 INFO   Bright Data snapshot sd_mxol1461258m80lh18: running
+10:57:39 INFO   Bright Data snapshot sd_mxol1461258m80lh18: running
+10:57:59 INFO   Bright Data snapshot sd_mxol1461258m80lh18: running
+10:58:19 INFO   Bright Data snapshot sd_mxol1461258m80lh18: running
+10:58:40 INFO   Bright Data snapshot sd_mxol1461258m80lh18: running
+10:59:00 INFO   Bright Data snapshot sd_mxol1461258m80lh18: running
+10:59:20 INFO   Bright Data snapshot sd_mxol1461258m80lh18: running
+10:59:40 INFO   Bright Data snapshot sd_mxol1461258m80lh18: running
+11:00:00 INFO   Bright Data snapshot sd_mxol1461258m80lh18: running
+11:00:20 INFO   Bright Data snapshot sd_mxol1461258m80lh18: running
+11:00:40 INFO   Bright Data snapshot sd_mxol1461258m80lh18: running
+11:01:00 INFO   Bright Data snapshot sd_mxol1461258m80lh18: running
+11:01:20 INFO   Bright Data snapshot sd_mxol1461258m80lh18: running
+11:01:40 INFO   Bright Data snapshot sd_mxol1461258m80lh18: running
+11:02:00 INFO   Bright Data snapshot sd_mxol1461258m80lh18: running
+11:02:20 INFO   Bright Data snapshot sd_mxol1461258m80lh18: running
+11:02:40 INFO   Bright Data snapshot sd_mxol1461258m80lh18: running
+11:03:00 INFO   Bright Data snapshot sd_mxol1461258m80lh18: running
+11:03:20 INFO   Bright Data snapshot sd_mxol1461258m80lh18: running
+11:03:40 INFO   Bright Data snapshot sd_mxol1461258m80lh18: running
+11:04:00 INFO   Bright Data snapshot sd_mxol1461258m80lh18: running
+11:04:20 INFO   Bright Data snapshot sd_mxol1461258m80lh18: running
+11:04:40 INFO   Bright Data snapshot sd_mxol1461258m80lh18: ready
+11:04:41 INFO   176 raw records -> 16 posts in window
+11:04:41 INFO Stored posts: 27 new, 3 updated (engagement refresh)
+11:04:41 INFO Tagging: 323 posts, 271 cached, 52 to tag
+11:04:56 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+11:04:56 INFO   tagged 25/52
+11:05:07 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+11:05:07 INFO   tagged 50/52
+11:05:09 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+11:05:09 INFO   tagged 52/52
+11:05:09 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+11:05:09 INFO Model rejected forced tool_choice; retrying with auto
+11:05:22 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+11:05:23 INFO Report: /home/runner/work/kol-watch/kol-watch/site/index.html  (16 relevant posts, 16 topics)
+11:05:23 INFO Emailed report to souma.sengupta@gmail.com via Resend (id 01a27960-e6f6-7690-8439-7bb075849492)

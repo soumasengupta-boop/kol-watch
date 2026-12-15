@@ -1,0 +1,1564 @@
+{
+ "stats": {
+  "start": "2026-12-08T11:04:41.519716+00:00",
+  "end": "2026-12-15T11:04:41.519716+00:00",
+  "label": "Dec 08 \u2013 Dec 15, 2026",
+  "week_labels": [
+   "Oct 27",
+   "Nov 03",
+   "Nov 10",
+   "Nov 17",
+   "Nov 24",
+   "Dec 01",
+   "Dec 08",
+   "Dec 15"
+  ],
+  "topics": [
+   {
+    "id": "other",
+    "label": "Other",
+    "group": "Other cardiology",
+    "posts": 6,
+    "posts_prev": 9,
+    "kols": [
+     "Eric Topol",
+     "JACC",
+     "Kausik Ray"
+    ],
+    "n_kols": 3,
+    "share": 17.1,
+    "share_prev": 12.0,
+    "delta": 5.1,
+    "history": [
+     0.0,
+     68.5,
+     26.7,
+     30.4,
+     25.8,
+     11.9,
+     12.0,
+     17.1
+    ],
+    "top_posts": [
+     {
+      "id": "bsky:at://did:plc:6vwezbhj7wwowu4sbur5npjk/app.bsky.feed.post/3n4fodiayak2f",
+      "kol": "Eric Topol",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/erictopol.bsky.social/post/3n4fodiayak2f",
+      "created_at": "2026-12-11",
+      "is_repost": false,
+      "text": "This article fails to mention we are well on our way to completing a large trial of Tirzepatide (GLP-1 drug, Zepbound) of 1,000 participants with #LongCovid led by @julialmv.bsky.social \nwww.wsj.com/health/pharm...",
+      "summary": "Topol says a news article omits a 1,000-participant tirzepatide Long COVID trial nearing completion.",
+      "topics": [
+       "incretins_obesity",
+       "other"
+      ],
+      "trials": [],
+      "stance": "critical",
+      "likes": 251,
+      "reposts": 65,
+      "replies": 10,
+      "engagement": 411,
+      "region": "North America",
+      "industry": false
+     },
+     {
+      "id": "li:7537456974028926977",
+      "kol": "Kausik Ray",
+      "platform": "linkedin",
+      "url": "https://www.linkedin.com/posts/kausik-ray-md-fmedsci-19033118_dcrm-30multispecialty-practice-recommendations-activity-7537456974028926977-rzZB",
+      "created_at": "2026-12-12",
+      "is_repost": false,
+      "text": "Well done Yehuda Handelsman . Once again your passion and unique skills in bringing people together have provided this timely update. Thanks for the invitation to be a part of this. The interface of cardiometabolic risk across the spectrum of diabetes-cario-renal-metabolism Open Access https://lnkd.in/eZNxUMyE",
+      "summary": "Kausik Ray praises Handelsman's open-access review on cardiometabolic risk across diabetes, CV and renal disease.",
+      "topics": [
+       "ckm_diabetes",
+       "other"
+      ],
+      "trials": [],
+      "stance": "supportive",
+      "likes": 19,
+      "reposts": 0,
+      "replies": 1,
+      "engagement": 22,
+      "region": "Europe",
+      "industry": false
+     },
+     {
+      "id": "bsky:at://did:plc:4ishw7rkrolkkkvqvkdcdgvl/app.bsky.feed.post/3n4gmdiygf52b",
+      "kol": "JACC",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/jaccjournals.bsky.social/post/3n4gmdiygf52b",
+      "created_at": "2026-12-12",
+      "is_repost": false,
+      "text": "Detection \u2260 Diagnosis. When hs-cTn is elevated, how should we interpret it - and how should that shape management? \ud83e\udd28 Read more in #JACC: https://bit.ly/49a1sZO #CardioSky",
+      "summary": "JACC piece asks how to interpret elevated high-sensitivity troponin and shape management.",
+      "topics": [
+       "other"
+      ],
+      "trials": [],
+      "stance": "neutral",
+      "likes": 4,
+      "reposts": 4,
+      "replies": 0,
+      "engagement": 12,
+      "region": "Global",
+      "industry": false
+     }
+    ],
+    "trending": true,
+    "cooling": false
+   },
+   {
+    "id": "lpa",
+    "label": "Lp(a)",
+    "group": "Lipids",
+    "posts": 3,
+    "posts_prev": 3,
+    "kols": [
+     "JACC",
+     "Kausik Ray",
+     "Raul Santos"
+    ],
+    "n_kols": 3,
+    "share": 12.0,
+    "share_prev": 5.5,
+    "delta": 6.5,
+    "history": [
+     0.0,
+     0.0,
+     9.6,
+     4.3,
+     8.1,
+     9.2,
+     5.5,
+     12.0
+    ],
+    "top_posts": [
+     {
+      "id": "li:7537460701301264384",
+      "kol": "Kausik Ray",
+      "platform": "linkedin",
+      "url": "https://www.linkedin.com/posts/kausik-ray-md-fmedsci-19033118_i-have-been-fortunate-this-year-to-lead-and-activity-7537460701301264384-rWz9",
+      "created_at": "2026-12-12",
+      "is_repost": false,
+      "text": "I have been fortunate this year to lead and be a part of 61 publications which ahve all been useful in informing data gaps, informing the wider community about emerging therapies or how to visualise assess cardiovascular risk. In 2027 I hope to be able to share lots more. Things we have been working on: These include 4 seperate pieces of work from the largest and only global registry of heterozygo",
+      "summary": "Kausik Ray summarizes 61 publications: HeFH registry, Lp(a), women with HeFH, PCSK9, and primary-prevention LDL trials.",
+      "topics": [
+       "ldl_nonstatin",
+       "lpa",
+       "womens_equity"
+      ],
+      "trials": [],
+      "stance": "supportive",
+      "likes": 88,
+      "reposts": 0,
+      "replies": 3,
+      "engagement": 97,
+      "region": "Europe",
+      "industry": false
+     },
+     {
+      "id": "li:7536433264023207937",
+      "kol": "Raul Santos",
+      "platform": "linkedin",
+      "url": "https://www.linkedin.com/posts/raul-santos-0501733_exame-de-lpa-ajuda-a-identificar-risco-activity-7536433264023207937-3qTo",
+      "created_at": "2026-12-09",
+      "is_repost": false,
+      "text": "Discussing the Lp(a) situation post-HORIZON for Brazil\u2019s largest newspaper! Measure, stratify risk, treat risk factors. Waiting for the ongoing Lp(a) lowering trials. Einstein Hospital Israelita Sociedade Brasileira de Cardiologia International Atherosclerosis Society (IAS) World Heart Federation European Atherosclerosis Society",
+      "summary": "Raul Santos discusses post-HORIZON Lp(a) situation: measure and stratify risk, await ongoing Lp(a)-lowering trials.",
+      "topics": [
+       "lpa",
+       "trial_methods"
+      ],
+      "trials": [],
+      "stance": "neutral",
+      "likes": 18,
+      "reposts": 0,
+      "replies": 1,
+      "engagement": 21,
+      "region": "Latin America",
+      "industry": false
+     },
+     {
+      "id": "bsky:at://did:plc:4ishw7rkrolkkkvqvkdcdgvl/app.bsky.feed.post/3n4awmis65r2k",
+      "kol": "JACC",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/jaccjournals.bsky.social/post/3n4awmis65r2k",
+      "created_at": "2026-12-09",
+      "is_repost": false,
+      "text": "Can lepodisiran lower oxidized phospholipids? In adults with elevated lipoprotein(a), two 400-mg doses reduced levels on apolipoproteins (a) and B by 80.7% and 79.9% vs placebo at day 360. Will this translate into fewer CV events? \n\nhttps://bit.ly/3UiDsQ1\n\n#JACC #CardioSky\n",
+      "summary": "JACC post: lepodisiran cut apo(a) and apoB by about 80% vs placebo at day 360; asks if events will fall.",
+      "topics": [
+       "lpa"
+      ],
+      "trials": [],
+      "stance": "neutral",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 1,
+      "engagement": 3,
+      "region": "Global",
+      "industry": false
+     }
+    ],
+    "trending": true,
+    "cooling": false
+   },
+   {
+    "id": "risk_scores",
+    "label": "Risk prediction",
+    "group": "Prevention strategy",
+    "posts": 5,
+    "posts_prev": 3,
+    "kols": [
+     "Erin Michos",
+     "JACC"
+    ],
+    "n_kols": 2,
+    "share": 10.3,
+    "share_prev": 2.5,
+    "delta": 7.8,
+    "history": [
+     0.0,
+     0.0,
+     1.0,
+     10.5,
+     0.0,
+     25.4,
+     2.5,
+     10.3
+    ],
+    "top_posts": [
+     {
+      "id": "li:7537723514032680960",
+      "kol": "Erin Michos",
+      "platform": "linkedin",
+      "url": "https://www.linkedin.com/posts/erinmichos_reproductive-risk-factors-demand-earlier-activity-7537723514032680960-1pft",
+      "created_at": "2026-12-13",
+      "is_repost": false,
+      "text": "Nice summary of my talk at #WCIRDC2026 by Healio . #womenshealth #CKM #prevention Reproductive risk factors demand earlier cardiovascular screening in women https://lnkd.in/e-J29jew",
+      "summary": "Erin Michos shares a Healio summary of her talk: reproductive risk factors warrant earlier CV screening in women.",
+      "topics": [
+       "womens_equity",
+       "risk_scores"
+      ],
+      "trials": [],
+      "stance": "supportive",
+      "likes": 10,
+      "reposts": 0,
+      "replies": 0,
+      "engagement": 10,
+      "region": "North America",
+      "industry": false
+     },
+     {
+      "id": "bsky:at://did:plc:4ishw7rkrolkkkvqvkdcdgvl/app.bsky.feed.post/3n4e4irey2d2z",
+      "kol": "JACC",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/jaccjournals.bsky.social/post/3n4e4irey2d2z",
+      "created_at": "2026-12-11",
+      "is_repost": false,
+      "text": "Can your coffee brew raise LDL? Is dark chocolate heart-healthy? What about plant vs. animal protein? Read the full 2026 Primary Prevention Guideline in #JACC: https://bit.ly/3VlFDDl \n\n#cvPrev #ClinicalGuidelines #CardioSky",
+      "summary": "JACC asks whether coffee, dark chocolate, and protein sources matter, pointing to the 2026 Primary Prevention Guideline.",
+      "topics": [
+       "lifestyle",
+       "risk_scores"
+      ],
+      "trials": [],
+      "stance": "neutral",
+      "likes": 3,
+      "reposts": 0,
+      "replies": 0,
+      "engagement": 3,
+      "region": "Global",
+      "industry": false
+     },
+     {
+      "id": "bsky:at://did:plc:4ishw7rkrolkkkvqvkdcdgvl/app.bsky.feed.post/3n4iqqak7of2m",
+      "kol": "JACC",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/jaccjournals.bsky.social/post/3n4iqqak7of2m",
+      "created_at": "2026-12-12",
+      "is_repost": false,
+      "text": "Better CV prevention through collaboration. \ud83e\udd1d\n\nThe new 2026 ACC/AHA/Multisociety Primary Prevention Guideline brings together expertise from across medical specialties to advance evidence-based, patient-centered care. https://bit.ly/3VlFDDl\n\n#cvPrev #ClinicalGuidelines",
+      "summary": "JACC promotes the 2026 Primary Prevention Guideline as a multispecialty, collaborative approach to CV prevention.",
+      "topics": [
+       "risk_scores",
+       "other"
+      ],
+      "trials": [],
+      "stance": "supportive",
+      "likes": 1,
+      "reposts": 1,
+      "replies": 0,
+      "engagement": 3,
+      "region": "Global",
+      "industry": false
+     }
+    ],
+    "trending": true,
+    "cooling": false
+   },
+   {
+    "id": "lifestyle",
+    "label": "Lifestyle & nutrition",
+    "group": "Prevention strategy",
+    "posts": 2,
+    "posts_prev": 7,
+    "kols": [
+     "Eric Topol",
+     "JACC"
+    ],
+    "n_kols": 2,
+    "share": 10.0,
+    "share_prev": 11.0,
+    "delta": -0.9,
+    "history": [
+     66.7,
+     0.0,
+     5.2,
+     0.0,
+     8.0,
+     7.1,
+     11.0,
+     10.0
+    ],
+    "top_posts": [
+     {
+      "id": "li:7538412715019698176",
+      "kol": "Eric Topol",
+      "platform": "linkedin",
+      "url": "https://www.linkedin.com/posts/eric-topol-md-b83a7317_things-not-to-have-on-your-holiday-list-activity-7538412715019698176-EE1V",
+      "created_at": "2026-12-15",
+      "is_repost": false,
+      "text": "Things not to have on your holiday list, from BMJ \u2014Peptides (unlicensed) \u2014Beef tallow \u2014Parasite cleanses \u2014Full body MRI https://lnkd.in/ge6QvfsR",
+      "summary": "Shares a BMJ list of holiday items to avoid: unlicensed peptides, beef tallow, parasite cleanses, full-body MRI.",
+      "topics": [
+       "lifestyle",
+       "trial_methods"
+      ],
+      "trials": [],
+      "stance": "supportive",
+      "likes": 60,
+      "reposts": 0,
+      "replies": 6,
+      "engagement": 78,
+      "region": "North America",
+      "industry": false
+     },
+     {
+      "id": "bsky:at://did:plc:4ishw7rkrolkkkvqvkdcdgvl/app.bsky.feed.post/3n4e4irey2d2z",
+      "kol": "JACC",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/jaccjournals.bsky.social/post/3n4e4irey2d2z",
+      "created_at": "2026-12-11",
+      "is_repost": false,
+      "text": "Can your coffee brew raise LDL? Is dark chocolate heart-healthy? What about plant vs. animal protein? Read the full 2026 Primary Prevention Guideline in #JACC: https://bit.ly/3VlFDDl \n\n#cvPrev #ClinicalGuidelines #CardioSky",
+      "summary": "JACC asks whether coffee, dark chocolate, and protein sources matter, pointing to the 2026 Primary Prevention Guideline.",
+      "topics": [
+       "lifestyle",
+       "risk_scores"
+      ],
+      "trials": [],
+      "stance": "neutral",
+      "likes": 3,
+      "reposts": 0,
+      "replies": 0,
+      "engagement": 3,
+      "region": "Global",
+      "industry": false
+     }
+    ],
+    "trending": false,
+    "cooling": false
+   },
+   {
+    "id": "incretins_obesity",
+    "label": "GLP-1 / obesity",
+    "group": "Cardiometabolic",
+    "posts": 1,
+    "posts_prev": 0,
+    "kols": [
+     "Eric Topol"
+    ],
+    "n_kols": 1,
+    "share": 9.1,
+    "share_prev": 0.0,
+    "delta": 9.1,
+    "history": [
+     33.3,
+     0.0,
+     1.6,
+     1.3,
+     3.3,
+     9.2,
+     0.0,
+     9.1
+    ],
+    "top_posts": [
+     {
+      "id": "bsky:at://did:plc:6vwezbhj7wwowu4sbur5npjk/app.bsky.feed.post/3n4fodiayak2f",
+      "kol": "Eric Topol",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/erictopol.bsky.social/post/3n4fodiayak2f",
+      "created_at": "2026-12-11",
+      "is_repost": false,
+      "text": "This article fails to mention we are well on our way to completing a large trial of Tirzepatide (GLP-1 drug, Zepbound) of 1,000 participants with #LongCovid led by @julialmv.bsky.social \nwww.wsj.com/health/pharm...",
+      "summary": "Topol says a news article omits a 1,000-participant tirzepatide Long COVID trial nearing completion.",
+      "topics": [
+       "incretins_obesity",
+       "other"
+      ],
+      "trials": [],
+      "stance": "critical",
+      "likes": 251,
+      "reposts": 65,
+      "replies": 10,
+      "engagement": 411,
+      "region": "North America",
+      "industry": false
+     }
+    ],
+    "trending": false,
+    "cooling": false
+   },
+   {
+    "id": "ldl_nonstatin",
+    "label": "LDL & non-statins",
+    "group": "Lipids",
+    "posts": 3,
+    "posts_prev": 7,
+    "kols": [
+     "JACC",
+     "Kausik Ray"
+    ],
+    "n_kols": 2,
+    "share": 9.0,
+    "share_prev": 11.1,
+    "delta": -2.1,
+    "history": [
+     0.0,
+     12.4,
+     7.7,
+     4.2,
+     17.6,
+     10.7,
+     11.1,
+     9.0
+    ],
+    "top_posts": [
+     {
+      "id": "li:7537460701301264384",
+      "kol": "Kausik Ray",
+      "platform": "linkedin",
+      "url": "https://www.linkedin.com/posts/kausik-ray-md-fmedsci-19033118_i-have-been-fortunate-this-year-to-lead-and-activity-7537460701301264384-rWz9",
+      "created_at": "2026-12-12",
+      "is_repost": false,
+      "text": "I have been fortunate this year to lead and be a part of 61 publications which ahve all been useful in informing data gaps, informing the wider community about emerging therapies or how to visualise assess cardiovascular risk. In 2027 I hope to be able to share lots more. Things we have been working on: These include 4 seperate pieces of work from the largest and only global registry of heterozygo",
+      "summary": "Kausik Ray summarizes 61 publications: HeFH registry, Lp(a), women with HeFH, PCSK9, and primary-prevention LDL trials.",
+      "topics": [
+       "ldl_nonstatin",
+       "lpa",
+       "womens_equity"
+      ],
+      "trials": [],
+      "stance": "supportive",
+      "likes": 88,
+      "reposts": 0,
+      "replies": 3,
+      "engagement": 97,
+      "region": "Europe",
+      "industry": false
+     },
+     {
+      "id": "bsky:at://did:plc:4ishw7rkrolkkkvqvkdcdgvl/app.bsky.feed.post/3n4dmfbb6iq2m",
+      "kol": "JACC",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/jaccjournals.bsky.social/post/3n4dmfbb6iq2m",
+      "created_at": "2026-12-10",
+      "is_repost": false,
+      "text": "The \ud83c\udd95 2026 Primary Prevention Guideline is out! Access the full guideline here in #JACC and get started with implementing key recommendations into everyday clinical practice: https://bit.ly/3VlFDDl\n\n#ClinicalGuidelines #cvPrev",
+      "summary": "JACC announces the 2026 ACC/AHA Primary Prevention Guideline is published and linked for implementation.",
+      "topics": [
+       "risk_scores",
+       "ldl_nonstatin"
+      ],
+      "trials": [],
+      "stance": "supportive",
+      "likes": 1,
+      "reposts": 0,
+      "replies": 0,
+      "engagement": 1,
+      "region": "Global",
+      "industry": false
+     },
+     {
+      "id": "bsky:at://did:plc:4ishw7rkrolkkkvqvkdcdgvl/app.bsky.feed.post/3n4fombe5x72g",
+      "kol": "JACC",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/jaccjournals.bsky.social/post/3n4fombe5x72g",
+      "created_at": "2026-12-11",
+      "is_repost": false,
+      "text": "New Guideline. 15 expert perspectives. 1\ufe0f\u20e3 goal: advancing cardiovascular prevention.\n\nExplore how to put the 2026 ACC/AHA/Multisociety Primary Prevention Guideline into practice in this #JACC Spotlight Issue: https://bit.ly/4AbUTAP\n\n#ClinicalGuidelines #cvPrev #CardioSky",
+      "summary": "JACC Spotlight Issue with 15 expert perspectives on implementing the 2026 Primary Prevention Guideline.",
+      "topics": [
+       "risk_scores",
+       "ldl_nonstatin"
+      ],
+      "trials": [],
+      "stance": "supportive",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 0,
+      "engagement": 0,
+      "region": "Global",
+      "industry": false
+     }
+    ],
+    "trending": false,
+    "cooling": false
+   },
+   {
+    "id": "womens_equity",
+    "label": "Women's heart & equity",
+    "group": "Populations",
+    "posts": 2,
+    "posts_prev": 3,
+    "kols": [
+     "Erin Michos",
+     "Kausik Ray"
+    ],
+    "n_kols": 2,
+    "share": 8.0,
+    "share_prev": 4.7,
+    "delta": 3.3,
+    "history": [
+     0.0,
+     0.0,
+     4.0,
+     6.6,
+     6.0,
+     0.0,
+     4.7,
+     8.0
+    ],
+    "top_posts": [
+     {
+      "id": "li:7537460701301264384",
+      "kol": "Kausik Ray",
+      "platform": "linkedin",
+      "url": "https://www.linkedin.com/posts/kausik-ray-md-fmedsci-19033118_i-have-been-fortunate-this-year-to-lead-and-activity-7537460701301264384-rWz9",
+      "created_at": "2026-12-12",
+      "is_repost": false,
+      "text": "I have been fortunate this year to lead and be a part of 61 publications which ahve all been useful in informing data gaps, informing the wider community about emerging therapies or how to visualise assess cardiovascular risk. In 2027 I hope to be able to share lots more. Things we have been working on: These include 4 seperate pieces of work from the largest and only global registry of heterozygo",
+      "summary": "Kausik Ray summarizes 61 publications: HeFH registry, Lp(a), women with HeFH, PCSK9, and primary-prevention LDL trials.",
+      "topics": [
+       "ldl_nonstatin",
+       "lpa",
+       "womens_equity"
+      ],
+      "trials": [],
+      "stance": "supportive",
+      "likes": 88,
+      "reposts": 0,
+      "replies": 3,
+      "engagement": 97,
+      "region": "Europe",
+      "industry": false
+     },
+     {
+      "id": "li:7537723514032680960",
+      "kol": "Erin Michos",
+      "platform": "linkedin",
+      "url": "https://www.linkedin.com/posts/erinmichos_reproductive-risk-factors-demand-earlier-activity-7537723514032680960-1pft",
+      "created_at": "2026-12-13",
+      "is_repost": false,
+      "text": "Nice summary of my talk at #WCIRDC2026 by Healio . #womenshealth #CKM #prevention Reproductive risk factors demand earlier cardiovascular screening in women https://lnkd.in/e-J29jew",
+      "summary": "Erin Michos shares a Healio summary of her talk: reproductive risk factors warrant earlier CV screening in women.",
+      "topics": [
+       "womens_equity",
+       "risk_scores"
+      ],
+      "trials": [],
+      "stance": "supportive",
+      "likes": 10,
+      "reposts": 0,
+      "replies": 0,
+      "engagement": 10,
+      "region": "North America",
+      "industry": false
+     }
+    ],
+    "trending": false,
+    "cooling": false
+   },
+   {
+    "id": "ai_digital",
+    "label": "AI & digital health",
+    "group": "Methods",
+    "posts": 1,
+    "posts_prev": 6,
+    "kols": [
+     "Eric Topol"
+    ],
+    "n_kols": 1,
+    "share": 7.8,
+    "share_prev": 16.9,
+    "delta": -9.1,
+    "history": [
+     0.0,
+     0.0,
+     10.1,
+     12.8,
+     0.4,
+     3.3,
+     16.9,
+     7.8
+    ],
+    "top_posts": [
+     {
+      "id": "li:7536828479682695168",
+      "kol": "Eric Topol",
+      "platform": "linkedin",
+      "url": "https://www.linkedin.com/posts/eric-topol-md-b83a7317_opinion-ai-will-help-your-doctor-sort-his-activity-7536828479682695168-RNZ5",
+      "created_at": "2026-12-10",
+      "is_repost": false,
+      "text": "AI to the rescue vs medical faxes! \"Today we're saving about 1,300 staff hours each month\"\u2014 Manesh Patel, MD https://lnkd.in/eErMXDkt",
+      "summary": "Eric Topol highlights AI replacing medical faxes, saving about 1,300 staff hours monthly, per Manesh Patel.",
+      "topics": [
+       "ai_digital"
+      ],
+      "trials": [],
+      "stance": "supportive",
+      "likes": 81,
+      "reposts": 0,
+      "replies": 23,
+      "engagement": 150,
+      "region": "North America",
+      "industry": false
+     }
+    ],
+    "trending": false,
+    "cooling": true
+   },
+   {
+    "id": "trial_methods",
+    "label": "Evidence & trial critique",
+    "group": "Methods",
+    "posts": 3,
+    "posts_prev": 8,
+    "kols": [
+     "Eric Topol",
+     "JACC",
+     "Raul Santos"
+    ],
+    "n_kols": 3,
+    "share": 7.4,
+    "share_prev": 10.1,
+    "delta": -2.7,
+    "history": [
+     0.0,
+     0.0,
+     8.1,
+     1.2,
+     2.5,
+     3.3,
+     10.1,
+     7.4
+    ],
+    "top_posts": [
+     {
+      "id": "li:7538412715019698176",
+      "kol": "Eric Topol",
+      "platform": "linkedin",
+      "url": "https://www.linkedin.com/posts/eric-topol-md-b83a7317_things-not-to-have-on-your-holiday-list-activity-7538412715019698176-EE1V",
+      "created_at": "2026-12-15",
+      "is_repost": false,
+      "text": "Things not to have on your holiday list, from BMJ \u2014Peptides (unlicensed) \u2014Beef tallow \u2014Parasite cleanses \u2014Full body MRI https://lnkd.in/ge6QvfsR",
+      "summary": "Shares a BMJ list of holiday items to avoid: unlicensed peptides, beef tallow, parasite cleanses, full-body MRI.",
+      "topics": [
+       "lifestyle",
+       "trial_methods"
+      ],
+      "trials": [],
+      "stance": "supportive",
+      "likes": 60,
+      "reposts": 0,
+      "replies": 6,
+      "engagement": 78,
+      "region": "North America",
+      "industry": false
+     },
+     {
+      "id": "li:7536433264023207937",
+      "kol": "Raul Santos",
+      "platform": "linkedin",
+      "url": "https://www.linkedin.com/posts/raul-santos-0501733_exame-de-lpa-ajuda-a-identificar-risco-activity-7536433264023207937-3qTo",
+      "created_at": "2026-12-09",
+      "is_repost": false,
+      "text": "Discussing the Lp(a) situation post-HORIZON for Brazil\u2019s largest newspaper! Measure, stratify risk, treat risk factors. Waiting for the ongoing Lp(a) lowering trials. Einstein Hospital Israelita Sociedade Brasileira de Cardiologia International Atherosclerosis Society (IAS) World Heart Federation European Atherosclerosis Society",
+      "summary": "Raul Santos discusses post-HORIZON Lp(a) situation: measure and stratify risk, await ongoing Lp(a)-lowering trials.",
+      "topics": [
+       "lpa",
+       "trial_methods"
+      ],
+      "trials": [],
+      "stance": "neutral",
+      "likes": 18,
+      "reposts": 0,
+      "replies": 1,
+      "engagement": 21,
+      "region": "Latin America",
+      "industry": false
+     },
+     {
+      "id": "bsky:at://did:plc:4ishw7rkrolkkkvqvkdcdgvl/app.bsky.feed.post/3n4lai5wdvs2o",
+      "kol": "JACC",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/jaccjournals.bsky.social/post/3n4lai5wdvs2o",
+      "created_at": "2026-12-13",
+      "is_repost": false,
+      "text": "Discovery is only part of the job. The other part: getting it to patients. Dr. Harlan Krumholz (@hmkyale) urges us to ask what stands between discovery and the people who need it. \n\nRead more in the Editor's Page of #JACC: https://bit.ly/4CLcuSF",
+      "summary": "Krumholz's JACC editorial urges focus on moving discoveries from research into patient care.",
+      "topics": [
+       "trial_methods",
+       "other"
+      ],
+      "trials": [],
+      "stance": "supportive",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 0,
+      "engagement": 0,
+      "region": "Global",
+      "industry": false
+     }
+    ],
+    "trending": false,
+    "cooling": false
+   },
+   {
+    "id": "ckm_diabetes",
+    "label": "CKM, diabetes & kidney",
+    "group": "Cardiometabolic",
+    "posts": 1,
+    "posts_prev": 2,
+    "kols": [
+     "Kausik Ray"
+    ],
+    "n_kols": 1,
+    "share": 5.4,
+    "share_prev": 3.1,
+    "delta": 2.2,
+    "history": [
+     0.0,
+     0.0,
+     1.6,
+     1.7,
+     7.8,
+     2.7,
+     3.1,
+     5.4
+    ],
+    "top_posts": [
+     {
+      "id": "li:7537456974028926977",
+      "kol": "Kausik Ray",
+      "platform": "linkedin",
+      "url": "https://www.linkedin.com/posts/kausik-ray-md-fmedsci-19033118_dcrm-30multispecialty-practice-recommendations-activity-7537456974028926977-rzZB",
+      "created_at": "2026-12-12",
+      "is_repost": false,
+      "text": "Well done Yehuda Handelsman . Once again your passion and unique skills in bringing people together have provided this timely update. Thanks for the invitation to be a part of this. The interface of cardiometabolic risk across the spectrum of diabetes-cario-renal-metabolism Open Access https://lnkd.in/eZNxUMyE",
+      "summary": "Kausik Ray praises Handelsman's open-access review on cardiometabolic risk across diabetes, CV and renal disease.",
+      "topics": [
+       "ckm_diabetes",
+       "other"
+      ],
+      "trials": [],
+      "stance": "supportive",
+      "likes": 19,
+      "reposts": 0,
+      "replies": 1,
+      "engagement": 22,
+      "region": "Europe",
+      "industry": false
+     }
+    ],
+    "trending": false,
+    "cooling": false
+   },
+   {
+    "id": "interventional",
+    "label": "Interventional & physiology",
+    "group": "Imaging",
+    "posts": 1,
+    "posts_prev": 1,
+    "kols": [
+     "JACC"
+    ],
+    "n_kols": 1,
+    "share": 3.8,
+    "share_prev": 1.5,
+    "delta": 2.3,
+    "history": [
+     0.0,
+     11.7,
+     7.7,
+     4.7,
+     11.0,
+     0.0,
+     1.5,
+     3.8
+    ],
+    "top_posts": [
+     {
+      "id": "bsky:at://did:plc:4ishw7rkrolkkkvqvkdcdgvl/app.bsky.feed.post/3n4iqqa346x2f",
+      "kol": "JACC",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/jaccjournals.bsky.social/post/3n4iqqa346x2f",
+      "created_at": "2026-12-12",
+      "is_repost": false,
+      "text": "\u26a1 DanGer Shock: survival benefit with microaxial flow pump therapy in STEMI-related cardiogenic shock\u2014but at what cost? \ud83c\udfe5Hospital spending was ~$42,000 higher per patient through 180 days. \n\nRead more in this Research Letter in #JACC: https://bit.ly/4foxsNc\n\n#CardioSky",
+      "summary": "DanGer Shock: microaxial pump improves survival in STEMI shock but adds about $42,000 per patient spending.",
+      "topics": [
+       "interventional"
+      ],
+      "trials": [
+       "DANGER SHOCK"
+      ],
+      "stance": "neutral",
+      "likes": 2,
+      "reposts": 2,
+      "replies": 0,
+      "engagement": 6,
+      "region": "Global",
+      "industry": false
+     }
+    ],
+    "trending": false,
+    "cooling": false
+   },
+   {
+    "id": "inflammation",
+    "label": "Inflammation",
+    "group": "Residual risk",
+    "posts": 0,
+    "posts_prev": 1,
+    "kols": [],
+    "n_kols": 0,
+    "share": 0.0,
+    "share_prev": 0.5,
+    "delta": -0.5,
+    "history": [
+     0.0,
+     0.0,
+     1.5,
+     0.0,
+     0.0,
+     0.0,
+     0.5,
+     0.0
+    ],
+    "top_posts": [],
+    "trending": false,
+    "cooling": false
+   },
+   {
+    "id": "hypertension",
+    "label": "Hypertension",
+    "group": "Risk factors",
+    "posts": 0,
+    "posts_prev": 1,
+    "kols": [],
+    "n_kols": 0,
+    "share": 0.0,
+    "share_prev": 0.5,
+    "delta": -0.5,
+    "history": [
+     0.0,
+     0.0,
+     5.1,
+     2.6,
+     0.0,
+     1.3,
+     0.5,
+     0.0
+    ],
+    "top_posts": [],
+    "trending": false,
+    "cooling": false
+   },
+   {
+    "id": "cac_ccta",
+    "label": "CAC, CCTA & plaque",
+    "group": "Imaging",
+    "posts": 0,
+    "posts_prev": 4,
+    "kols": [],
+    "n_kols": 0,
+    "share": 0.0,
+    "share_prev": 9.8,
+    "delta": -9.8,
+    "history": [
+     0.0,
+     1.2,
+     3.2,
+     4.2,
+     5.4,
+     4.5,
+     9.8,
+     0.0
+    ],
+    "top_posts": [],
+    "trending": false,
+    "cooling": true
+   },
+   {
+    "id": "global_health",
+    "label": "Global CV health",
+    "group": "Populations",
+    "posts": 0,
+    "posts_prev": 6,
+    "kols": [],
+    "n_kols": 0,
+    "share": 0.0,
+    "share_prev": 8.0,
+    "delta": -8.0,
+    "history": [
+     0.0,
+     3.7,
+     1.7,
+     5.7,
+     2.3,
+     5.6,
+     8.0,
+     0.0
+    ],
+    "top_posts": [],
+    "trending": false,
+    "cooling": true
+   },
+   {
+    "id": "heart_failure",
+    "label": "Heart failure",
+    "group": "Other cardiology",
+    "posts": 0,
+    "posts_prev": 2,
+    "kols": [],
+    "n_kols": 0,
+    "share": 0.0,
+    "share_prev": 2.8,
+    "delta": -2.8,
+    "history": [
+     0.0,
+     0.0,
+     1.8,
+     4.4,
+     0.0,
+     5.0,
+     2.8,
+     0.0
+    ],
+    "top_posts": [],
+    "trending": false,
+    "cooling": false
+   }
+  ],
+  "region_topic_labels": [
+   "Other",
+   "Lp(a)",
+   "Risk prediction",
+   "Lifestyle & nutrition",
+   "GLP-1 / obesity",
+   "LDL & non-statins"
+  ],
+  "regions": [
+   {
+    "region": "Global",
+    "posts": 9,
+    "top": [
+     {
+      "label": "Risk prediction",
+      "n": 3
+     },
+     {
+      "label": "Other",
+      "n": 2
+     },
+     {
+      "label": "Lp(a)",
+      "n": 1
+     }
+    ],
+    "cells": [
+     2,
+     1,
+     3,
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "region": "North America",
+    "posts": 4,
+    "top": [
+     {
+      "label": "AI & digital health",
+      "n": 1
+     },
+     {
+      "label": "GLP-1 / obesity",
+      "n": 1
+     },
+     {
+      "label": "Women's heart & equity",
+      "n": 1
+     }
+    ],
+    "cells": [
+     0,
+     0,
+     0,
+     1,
+     1,
+     0
+    ]
+   },
+   {
+    "region": "Europe",
+    "posts": 2,
+    "top": [
+     {
+      "label": "CKM, diabetes & kidney",
+      "n": 1
+     },
+     {
+      "label": "LDL & non-statins",
+      "n": 1
+     }
+    ],
+    "cells": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "region": "Latin America",
+    "posts": 1,
+    "top": [
+     {
+      "label": "Lp(a)",
+      "n": 1
+     }
+    ],
+    "cells": [
+     0,
+     1,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "trials": [
+   {
+    "name": "DANGER SHOCK",
+    "posts": 1,
+    "prev": 0,
+    "kols": [
+     "JACC"
+    ],
+    "n_kols": 1,
+    "new": true
+   }
+  ],
+  "papers": [],
+  "debates": [
+   {
+    "id": "bsky:at://did:plc:6vwezbhj7wwowu4sbur5npjk/app.bsky.feed.post/3n4fodiayak2f",
+    "kol": "Eric Topol",
+    "platform": "bluesky",
+    "url": "https://bsky.app/profile/erictopol.bsky.social/post/3n4fodiayak2f",
+    "created_at": "2026-12-11",
+    "is_repost": false,
+    "text": "This article fails to mention we are well on our way to completing a large trial of Tirzepatide (GLP-1 drug, Zepbound) of 1,000 participants with #LongCovid led by @julialmv.bsky.social \nwww.wsj.com/health/pharm...",
+    "summary": "Topol says a news article omits a 1,000-participant tirzepatide Long COVID trial nearing completion.",
+    "topics": [
+     "incretins_obesity",
+     "other"
+    ],
+    "trials": [],
+    "stance": "critical",
+    "likes": 251,
+    "reposts": 65,
+    "replies": 10,
+    "engagement": 411,
+    "region": "North America",
+    "industry": false
+   }
+  ],
+  "top_posts": [
+   {
+    "id": "bsky:at://did:plc:6vwezbhj7wwowu4sbur5npjk/app.bsky.feed.post/3n4fodiayak2f",
+    "kol": "Eric Topol",
+    "platform": "bluesky",
+    "url": "https://bsky.app/profile/erictopol.bsky.social/post/3n4fodiayak2f",
+    "created_at": "2026-12-11",
+    "is_repost": false,
+    "text": "This article fails to mention we are well on our way to completing a large trial of Tirzepatide (GLP-1 drug, Zepbound) of 1,000 participants with #LongCovid led by @julialmv.bsky.social \nwww.wsj.com/health/pharm...",
+    "summary": "Topol says a news article omits a 1,000-participant tirzepatide Long COVID trial nearing completion.",
+    "topics": [
+     "incretins_obesity",
+     "other"
+    ],
+    "trials": [],
+    "stance": "critical",
+    "likes": 251,
+    "reposts": 65,
+    "replies": 10,
+    "engagement": 411,
+    "region": "North America",
+    "industry": false
+   },
+   {
+    "id": "li:7536828479682695168",
+    "kol": "Eric Topol",
+    "platform": "linkedin",
+    "url": "https://www.linkedin.com/posts/eric-topol-md-b83a7317_opinion-ai-will-help-your-doctor-sort-his-activity-7536828479682695168-RNZ5",
+    "created_at": "2026-12-10",
+    "is_repost": false,
+    "text": "AI to the rescue vs medical faxes! \"Today we're saving about 1,300 staff hours each month\"\u2014 Manesh Patel, MD https://lnkd.in/eErMXDkt",
+    "summary": "Eric Topol highlights AI replacing medical faxes, saving about 1,300 staff hours monthly, per Manesh Patel.",
+    "topics": [
+     "ai_digital"
+    ],
+    "trials": [],
+    "stance": "supportive",
+    "likes": 81,
+    "reposts": 0,
+    "replies": 23,
+    "engagement": 150,
+    "region": "North America",
+    "industry": false
+   },
+   {
+    "id": "li:7537460701301264384",
+    "kol": "Kausik Ray",
+    "platform": "linkedin",
+    "url": "https://www.linkedin.com/posts/kausik-ray-md-fmedsci-19033118_i-have-been-fortunate-this-year-to-lead-and-activity-7537460701301264384-rWz9",
+    "created_at": "2026-12-12",
+    "is_repost": false,
+    "text": "I have been fortunate this year to lead and be a part of 61 publications which ahve all been useful in informing data gaps, informing the wider community about emerging therapies or how to visualise assess cardiovascular risk. In 2027 I hope to be able to share lots more. Things we have been working on: These include 4 seperate pieces of work from the largest and only global registry of heterozygo",
+    "summary": "Kausik Ray summarizes 61 publications: HeFH registry, Lp(a), women with HeFH, PCSK9, and primary-prevention LDL trials.",
+    "topics": [
+     "ldl_nonstatin",
+     "lpa",
+     "womens_equity"
+    ],
+    "trials": [],
+    "stance": "supportive",
+    "likes": 88,
+    "reposts": 0,
+    "replies": 3,
+    "engagement": 97,
+    "region": "Europe",
+    "industry": false
+   },
+   {
+    "id": "li:7538412715019698176",
+    "kol": "Eric Topol",
+    "platform": "linkedin",
+    "url": "https://www.linkedin.com/posts/eric-topol-md-b83a7317_things-not-to-have-on-your-holiday-list-activity-7538412715019698176-EE1V",
+    "created_at": "2026-12-15",
+    "is_repost": false,
+    "text": "Things not to have on your holiday list, from BMJ \u2014Peptides (unlicensed) \u2014Beef tallow \u2014Parasite cleanses \u2014Full body MRI https://lnkd.in/ge6QvfsR",
+    "summary": "Shares a BMJ list of holiday items to avoid: unlicensed peptides, beef tallow, parasite cleanses, full-body MRI.",
+    "topics": [
+     "lifestyle",
+     "trial_methods"
+    ],
+    "trials": [],
+    "stance": "supportive",
+    "likes": 60,
+    "reposts": 0,
+    "replies": 6,
+    "engagement": 78,
+    "region": "North America",
+    "industry": false
+   },
+   {
+    "id": "li:7537456974028926977",
+    "kol": "Kausik Ray",
+    "platform": "linkedin",
+    "url": "https://www.linkedin.com/posts/kausik-ray-md-fmedsci-19033118_dcrm-30multispecialty-practice-recommendations-activity-7537456974028926977-rzZB",
+    "created_at": "2026-12-12",
+    "is_repost": false,
+    "text": "Well done Yehuda Handelsman . Once again your passion and unique skills in bringing people together have provided this timely update. Thanks for the invitation to be a part of this. The interface of cardiometabolic risk across the spectrum of diabetes-cario-renal-metabolism Open Access https://lnkd.in/eZNxUMyE",
+    "summary": "Kausik Ray praises Handelsman's open-access review on cardiometabolic risk across diabetes, CV and renal disease.",
+    "topics": [
+     "ckm_diabetes",
+     "other"
+    ],
+    "trials": [],
+    "stance": "supportive",
+    "likes": 19,
+    "reposts": 0,
+    "replies": 1,
+    "engagement": 22,
+    "region": "Europe",
+    "industry": false
+   },
+   {
+    "id": "li:7536433264023207937",
+    "kol": "Raul Santos",
+    "platform": "linkedin",
+    "url": "https://www.linkedin.com/posts/raul-santos-0501733_exame-de-lpa-ajuda-a-identificar-risco-activity-7536433264023207937-3qTo",
+    "created_at": "2026-12-09",
+    "is_repost": false,
+    "text": "Discussing the Lp(a) situation post-HORIZON for Brazil\u2019s largest newspaper! Measure, stratify risk, treat risk factors. Waiting for the ongoing Lp(a) lowering trials. Einstein Hospital Israelita Sociedade Brasileira de Cardiologia International Atherosclerosis Society (IAS) World Heart Federation European Atherosclerosis Society",
+    "summary": "Raul Santos discusses post-HORIZON Lp(a) situation: measure and stratify risk, await ongoing Lp(a)-lowering trials.",
+    "topics": [
+     "lpa",
+     "trial_methods"
+    ],
+    "trials": [],
+    "stance": "neutral",
+    "likes": 18,
+    "reposts": 0,
+    "replies": 1,
+    "engagement": 21,
+    "region": "Latin America",
+    "industry": false
+   },
+   {
+    "id": "bsky:at://did:plc:4ishw7rkrolkkkvqvkdcdgvl/app.bsky.feed.post/3n4gmdiygf52b",
+    "kol": "JACC",
+    "platform": "bluesky",
+    "url": "https://bsky.app/profile/jaccjournals.bsky.social/post/3n4gmdiygf52b",
+    "created_at": "2026-12-12",
+    "is_repost": false,
+    "text": "Detection \u2260 Diagnosis. When hs-cTn is elevated, how should we interpret it - and how should that shape management? \ud83e\udd28 Read more in #JACC: https://bit.ly/49a1sZO #CardioSky",
+    "summary": "JACC piece asks how to interpret elevated high-sensitivity troponin and shape management.",
+    "topics": [
+     "other"
+    ],
+    "trials": [],
+    "stance": "neutral",
+    "likes": 4,
+    "reposts": 4,
+    "replies": 0,
+    "engagement": 12,
+    "region": "Global",
+    "industry": false
+   },
+   {
+    "id": "li:7537723514032680960",
+    "kol": "Erin Michos",
+    "platform": "linkedin",
+    "url": "https://www.linkedin.com/posts/erinmichos_reproductive-risk-factors-demand-earlier-activity-7537723514032680960-1pft",
+    "created_at": "2026-12-13",
+    "is_repost": false,
+    "text": "Nice summary of my talk at #WCIRDC2026 by Healio . #womenshealth #CKM #prevention Reproductive risk factors demand earlier cardiovascular screening in women https://lnkd.in/e-J29jew",
+    "summary": "Erin Michos shares a Healio summary of her talk: reproductive risk factors warrant earlier CV screening in women.",
+    "topics": [
+     "womens_equity",
+     "risk_scores"
+    ],
+    "trials": [],
+    "stance": "supportive",
+    "likes": 10,
+    "reposts": 0,
+    "replies": 0,
+    "engagement": 10,
+    "region": "North America",
+    "industry": false
+   },
+   {
+    "id": "bsky:at://did:plc:4ishw7rkrolkkkvqvkdcdgvl/app.bsky.feed.post/3n4iqqa346x2f",
+    "kol": "JACC",
+    "platform": "bluesky",
+    "url": "https://bsky.app/profile/jaccjournals.bsky.social/post/3n4iqqa346x2f",
+    "created_at": "2026-12-12",
+    "is_repost": false,
+    "text": "\u26a1 DanGer Shock: survival benefit with microaxial flow pump therapy in STEMI-related cardiogenic shock\u2014but at what cost? \ud83c\udfe5Hospital spending was ~$42,000 higher per patient through 180 days. \n\nRead more in this Research Letter in #JACC: https://bit.ly/4foxsNc\n\n#CardioSky",
+    "summary": "DanGer Shock: microaxial pump improves survival in STEMI shock but adds about $42,000 per patient spending.",
+    "topics": [
+     "interventional"
+    ],
+    "trials": [
+     "DANGER SHOCK"
+    ],
+    "stance": "neutral",
+    "likes": 2,
+    "reposts": 2,
+    "replies": 0,
+    "engagement": 6,
+    "region": "Global",
+    "industry": false
+   },
+   {
+    "id": "bsky:at://did:plc:4ishw7rkrolkkkvqvkdcdgvl/app.bsky.feed.post/3n4awmis65r2k",
+    "kol": "JACC",
+    "platform": "bluesky",
+    "url": "https://bsky.app/profile/jaccjournals.bsky.social/post/3n4awmis65r2k",
+    "created_at": "2026-12-09",
+    "is_repost": false,
+    "text": "Can lepodisiran lower oxidized phospholipids? In adults with elevated lipoprotein(a), two 400-mg doses reduced levels on apolipoproteins (a) and B by 80.7% and 79.9% vs placebo at day 360. Will this translate into fewer CV events? \n\nhttps://bit.ly/3UiDsQ1\n\n#JACC #CardioSky\n",
+    "summary": "JACC post: lepodisiran cut apo(a) and apoB by about 80% vs placebo at day 360; asks if events will fall.",
+    "topics": [
+     "lpa"
+    ],
+    "trials": [],
+    "stance": "neutral",
+    "likes": 0,
+    "reposts": 0,
+    "replies": 1,
+    "engagement": 3,
+    "region": "Global",
+    "industry": false
+   },
+   {
+    "id": "bsky:at://did:plc:4ishw7rkrolkkkvqvkdcdgvl/app.bsky.feed.post/3n4e4irey2d2z",
+    "kol": "JACC",
+    "platform": "bluesky",
+    "url": "https://bsky.app/profile/jaccjournals.bsky.social/post/3n4e4irey2d2z",
+    "created_at": "2026-12-11",
+    "is_repost": false,
+    "text": "Can your coffee brew raise LDL? Is dark chocolate heart-healthy? What about plant vs. animal protein? Read the full 2026 Primary Prevention Guideline in #JACC: https://bit.ly/3VlFDDl \n\n#cvPrev #ClinicalGuidelines #CardioSky",
+    "summary": "JACC asks whether coffee, dark chocolate, and protein sources matter, pointing to the 2026 Primary Prevention Guideline.",
+    "topics": [
+     "lifestyle",
+     "risk_scores"
+    ],
+    "trials": [],
+    "stance": "neutral",
+    "likes": 3,
+    "reposts": 0,
+    "replies": 0,
+    "engagement": 3,
+    "region": "Global",
+    "industry": false
+   },
+   {
+    "id": "bsky:at://did:plc:4ishw7rkrolkkkvqvkdcdgvl/app.bsky.feed.post/3n4iqqak7of2m",
+    "kol": "JACC",
+    "platform": "bluesky",
+    "url": "https://bsky.app/profile/jaccjournals.bsky.social/post/3n4iqqak7of2m",
+    "created_at": "2026-12-12",
+    "is_repost": false,
+    "text": "Better CV prevention through collaboration. \ud83e\udd1d\n\nThe new 2026 ACC/AHA/Multisociety Primary Prevention Guideline brings together expertise from across medical specialties to advance evidence-based, patient-centered care. https://bit.ly/3VlFDDl\n\n#cvPrev #ClinicalGuidelines",
+    "summary": "JACC promotes the 2026 Primary Prevention Guideline as a multispecialty, collaborative approach to CV prevention.",
+    "topics": [
+     "risk_scores",
+     "other"
+    ],
+    "trials": [],
+    "stance": "supportive",
+    "likes": 1,
+    "reposts": 1,
+    "replies": 0,
+    "engagement": 3,
+    "region": "Global",
+    "industry": false
+   }
+  ],
+  "active_kols": [
+   {
+    "name": "JACC",
+    "posts": 9,
+    "engagement": 31,
+    "region": "Global",
+    "industry": false
+   },
+   {
+    "name": "Eric Topol",
+    "posts": 3,
+    "engagement": 639,
+    "region": "North America",
+    "industry": false
+   },
+   {
+    "name": "Kausik Ray",
+    "posts": 2,
+    "engagement": 119,
+    "region": "Europe",
+    "industry": false
+   },
+   {
+    "name": "Raul Santos",
+    "posts": 1,
+    "engagement": 21,
+    "region": "Latin America",
+    "industry": false
+   },
+   {
+    "name": "Erin Michos",
+    "posts": 1,
+    "engagement": 10,
+    "region": "North America",
+    "industry": false
+   }
+  ],
+  "coverage": {
+   "kols_total": 91,
+   "kols_bluesky": 20,
+   "kols_linkedin": 58,
+   "kols_active": 5,
+   "posts_total": 27,
+   "posts_relevant": 16,
+   "posts_prev": 33,
+   "by_platform": {
+    "linkedin": 13,
+    "bluesky": 14
+   }
+  },
+  "post_links": {
+   "bsky:at://did:plc:6vwezbhj7wwowu4sbur5npjk/app.bsky.feed.post/3n4fodiayak2f": {
+    "kol": "Eric Topol",
+    "url": "https://bsky.app/profile/erictopol.bsky.social/post/3n4fodiayak2f"
+   },
+   "li:7536828479682695168": {
+    "kol": "Eric Topol",
+    "url": "https://www.linkedin.com/posts/eric-topol-md-b83a7317_opinion-ai-will-help-your-doctor-sort-his-activity-7536828479682695168-RNZ5"
+   },
+   "li:7537460701301264384": {
+    "kol": "Kausik Ray",
+    "url": "https://www.linkedin.com/posts/kausik-ray-md-fmedsci-19033118_i-have-been-fortunate-this-year-to-lead-and-activity-7537460701301264384-rWz9"
+   },
+   "li:7538412715019698176": {
+    "kol": "Eric Topol",
+    "url": "https://www.linkedin.com/posts/eric-topol-md-b83a7317_things-not-to-have-on-your-holiday-list-activity-7538412715019698176-EE1V"
+   },
+   "li:7536433264023207937": {
+    "kol": "Raul Santos",
+    "url": "https://www.linkedin.com/posts/raul-santos-0501733_exame-de-lpa-ajuda-a-identificar-risco-activity-7536433264023207937-3qTo"
+   },
+   "bsky:at://did:plc:4ishw7rkrolkkkvqvkdcdgvl/app.bsky.feed.post/3n4gmdiygf52b": {
+    "kol": "JACC",
+    "url": "https://bsky.app/profile/jaccjournals.bsky.social/post/3n4gmdiygf52b"
+   },
+   "li:7537723514032680960": {
+    "kol": "Erin Michos",
+    "url": "https://www.linkedin.com/posts/erinmichos_reproductive-risk-factors-demand-earlier-activity-7537723514032680960-1pft"
+   },
+   "bsky:at://did:plc:4ishw7rkrolkkkvqvkdcdgvl/app.bsky.feed.post/3n4iqqa346x2f": {
+    "kol": "JACC",
+    "url": "https://bsky.app/profile/jaccjournals.bsky.social/post/3n4iqqa346x2f"
+   },
+   "bsky:at://did:plc:4ishw7rkrolkkkvqvkdcdgvl/app.bsky.feed.post/3n4awmis65r2k": {
+    "kol": "JACC",
+    "url": "https://bsky.app/profile/jaccjournals.bsky.social/post/3n4awmis65r2k"
+   },
+   "bsky:at://did:plc:4ishw7rkrolkkkvqvkdcdgvl/app.bsky.feed.post/3n4e4irey2d2z": {
+    "kol": "JACC",
+    "url": "https://bsky.app/profile/jaccjournals.bsky.social/post/3n4e4irey2d2z"
+   },
+   "bsky:at://did:plc:4ishw7rkrolkkkvqvkdcdgvl/app.bsky.feed.post/3n4iqqak7of2m": {
+    "kol": "JACC",
+    "url": "https://bsky.app/profile/jaccjournals.bsky.social/post/3n4iqqak7of2m"
+   },
+   "bsky:at://did:plc:4ishw7rkrolkkkvqvkdcdgvl/app.bsky.feed.post/3n4nibn7ghw2b": {
+    "kol": "JACC",
+    "url": "https://bsky.app/profile/jaccjournals.bsky.social/post/3n4nibn7ghw2b"
+   },
+   "bsky:at://did:plc:4ishw7rkrolkkkvqvkdcdgvl/app.bsky.feed.post/3n4dmfbb6iq2m": {
+    "kol": "JACC",
+    "url": "https://bsky.app/profile/jaccjournals.bsky.social/post/3n4dmfbb6iq2m"
+   },
+   "bsky:at://did:plc:4ishw7rkrolkkkvqvkdcdgvl/app.bsky.feed.post/3n4fombe5x72g": {
+    "kol": "JACC",
+    "url": "https://bsky.app/profile/jaccjournals.bsky.social/post/3n4fombe5x72g"
+   }
+  }
+ },
+ "digest": {
+  "headline": "The 2026 ACC/AHA/Multisociety Primary Prevention Guideline dominated the week, driven almost entirely by JACC's Bluesky account, while Lp(a) discussion centered on post-HORIZON framing and lepodisiran data.",
+  "key_points": [
+   {
+    "title": "2026 Primary Prevention Guideline rollout via JACC",
+    "body": "JACC posted repeatedly on the new 2026 ACC/AHA/Multisociety Primary Prevention Guideline: release, multispecialty collaboration, lifestyle questions (coffee and LDL, dark chocolate, plant vs animal protein), and a Spotlight Issue with 15 expert perspectives on implementation. Engagement was low (0\u20133 per post). Risk prediction rose to 5 posts (from 3), but only 2 KOLs drove it.",
+    "post_ids": [
+     "bsky:at://did:plc:4ishw7rkrolkkkvqvkdcdgvl/app.bsky.feed.post/3n4dmfbb6iq2m",
+     "bsky:at://did:plc:4ishw7rkrolkkkvqvkdcdgvl/app.bsky.feed.post/3n4iqqak7of2m",
+     "bsky:at://did:plc:4ishw7rkrolkkkvqvkdcdgvl/app.bsky.feed.post/3n4e4irey2d2z",
+     "bsky:at://did:plc:4ishw7rkrolkkkvqvkdcdgvl/app.bsky.feed.post/3n4fombe5x72g"
+    ]
+   },
+   {
+    "title": "Lp(a): post-HORIZON stance and lepodisiran data",
+    "body": "Raul Santos discussed the Lp(a) situation post-HORIZON in Brazil's largest newspaper: measure, stratify risk, treat risk factors, and await ongoing Lp(a)-lowering trials. JACC highlighted a lepodisiran study in adults with elevated Lp(a): two 400-mg doses reduced oxidized phospholipids on apoA and apoB by 80.7% and 79.9% vs placebo at day 360, asking whether this will translate into fewer CV events.",
+    "post_ids": [
+     "li:7536433264023207937",
+     "bsky:at://did:plc:4ishw7rkrolkkkvqvkdcdgvl/app.bsky.feed.post/3n4awmis65r2k"
+    ]
+   },
+   {
+    "title": "DanGer Shock cost analysis",
+    "body": "JACC flagged a Research Letter on DanGer Shock: survival benefit with microaxial flow pump therapy in STEMI-related cardiogenic shock, but hospital spending ~$42,000 higher per patient through 180 days.",
+    "post_ids": [
+     "bsky:at://did:plc:4ishw7rkrolkkkvqvkdcdgvl/app.bsky.feed.post/3n4iqqa346x2f"
+    ]
+   },
+   {
+    "title": "Topol: tirzepatide in Long COVID; AI vs faxes",
+    "body": "Eric Topol (most engaged post, 411) critiqued a WSJ article for omitting a trial of tirzepatide in ~1,000 participants with Long COVID, led by Julia Moore Vogel. He also shared an AI-vs-medical-faxes item quoting Manesh Patel: about 1,300 staff hours saved monthly.",
+    "post_ids": [
+     "bsky:at://did:plc:6vwezbhj7wwowu4sbur5npjk/app.bsky.feed.post/3n4fodiayak2f",
+     "li:7536828479682695168"
+    ]
+   },
+   {
+    "title": "Women's health and reproductive risk factors",
+    "body": "Erin Michos shared a Healio summary of her WCIRDC2026 talk arguing reproductive risk factors warrant earlier cardiovascular screening in women. Kausik Ray's year-in-review also touched on women's health, Lp(a) and LDL work.",
+    "post_ids": [
+     "li:7537723514032680960",
+     "li:7537460701301264384"
+    ]
+   },
+   {
+    "title": "Cautions on consumer health trends; hs-cTn interpretation",
+    "body": "Topol shared a BMJ list of things not to put on a holiday list: unlicensed peptides, beef tallow, parasite cleanses, full body MRI. JACC raised hs-cTn interpretation ('Detection \u2260 Diagnosis') and a vericiguat/nitric oxide angle in vasospastic angina.",
+    "post_ids": [
+     "li:7538412715019698176",
+     "bsky:at://did:plc:4ishw7rkrolkkkvqvkdcdgvl/app.bsky.feed.post/3n4gmdiygf52b",
+     "bsky:at://did:plc:4ishw7rkrolkkkvqvkdcdgvl/app.bsky.feed.post/3n4nibn7ghw2b"
+    ]
+   }
+  ],
+  "debates": [
+   "No substantive KOL disagreement this week; the only pushback was Topol's critique of a WSJ article for omitting the Long COVID tirzepatide trial, and his BMJ-sourced caution against full body MRI and other trends."
+  ],
+  "regional": [
+   {
+    "region": "Global",
+    "note": "9 posts, nearly all JACC: risk prediction (3), Lp(a), and guideline content."
+   },
+   {
+    "region": "North America",
+    "note": "4 posts: Topol on GLP-1 and AI, Michos on women's heart health."
+   },
+   {
+    "region": "Europe",
+    "note": "2 posts from Kausik Ray: annual publication review (LDL, Lp(a)) and a cardio-renal-metabolic risk update with Yehuda Handelsman."
+   },
+   {
+    "region": "Latin America",
+    "note": "Raul Santos on Lp(a) after HORIZON, in Brazilian press."
+   }
+  ],
+  "watch_next": [
+   "Ongoing Lp(a)-lowering outcomes trials, referenced by Raul Santos",
+   "Whether lepodisiran's effects translate into fewer CV events (question raised by JACC)",
+   "Implementation of the 2026 Primary Prevention Guideline (JACC Spotlight Issue)",
+   "Tirzepatide Long COVID trial (~1,000 participants), per Eric Topol"
+  ],
+  "generated_by": "claude-sonnet-5-5"
+ }
+}

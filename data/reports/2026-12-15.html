@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Cardiology KOL Watch · Dec 08 – Dec 15, 2026</title>
+<style>
+:root{
+  --bg:#f7f6f3; --card:#fff; --ink:#1b1b1f; --muted:#6b6b73; --line:#e6e4df;
+  --accent:#b4232a; --up:#0f7b4f; --down:#9a5a00; --chip:#f0eee9; --link:#1c4f9c;
+  --radius:14px;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#111214; --card:#1a1b1f; --ink:#ececf0; --muted:#9a9aa5; --line:#2a2b31;
+         --accent:#ff6b6b; --up:#4fd19a; --down:#f0b25a; --chip:#24252b; --link:#8fb6ff; }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font:15px/1.5 -apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  padding:env(safe-area-inset-top) 0 40px}
+a{color:var(--link);text-decoration:none}
+.wrap{max-width:760px;margin:0 auto;padding:0 14px}
+header{padding:22px 2px 10px}
+.kicker{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);font-weight:700}
+h1{font-size:24px;line-height:1.2;margin:4px 0 6px;letter-spacing:-.01em}
+.meta{color:var(--muted);font-size:13px}
+nav.toc{display:flex;gap:6px;overflow-x:auto;padding:10px 0 4px;margin:0 -14px;padding-left:14px;
+  scrollbar-width:none;position:sticky;top:0;background:var(--bg);z-index:2}
+nav.toc::-webkit-scrollbar{display:none}
+nav.toc a{flex:none;font-size:13px;padding:6px 11px;border-radius:999px;background:var(--chip);color:var(--ink)}
+section{margin-top:18px}
+h2{font-size:13px;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);margin:0 2px 8px;font-weight:700}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:14px 15px}
+.card + .card{margin-top:10px}
+.headline{font-size:18px;line-height:1.35;font-weight:650;margin:0 0 4px}
+.kp{padding:10px 0;border-top:1px solid var(--line)}
+.kp:first-of-type{border-top:0;padding-top:4px}
+.kp b{display:block;font-size:15px;margin-bottom:2px}
+.kp p{margin:0;color:var(--ink)}
+.refs{margin-top:4px;font-size:12px}
+.refs a{margin-right:8px}
+ul.plain{margin:0;padding-left:18px}
+ul.plain li{margin:4px 0}
+.topic{display:grid;grid-template-columns:1fr auto;gap:2px 10px;align-items:center;padding:11px 0;border-top:1px solid var(--line)}
+.topic:first-child{border-top:0;padding-top:2px}
+.tname{font-weight:600}
+.tsub{grid-column:1/2;color:var(--muted);font-size:12.5px}
+.tright{grid-row:1/3;grid-column:2;text-align:right;color:var(--muted)}
+.share{font-variant-numeric:tabular-nums;font-weight:700;color:var(--ink);font-size:15px}
+.delta{font-size:12px;font-variant-numeric:tabular-nums}
+.up{color:var(--up)} .down{color:var(--down)}
+.spark{display:block;margin-left:auto;color:var(--muted)}
+.topic.hot .spark{color:var(--accent)}
+.badge{display:inline-block;font-size:10.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;
+  padding:1px 6px;border-radius:5px;margin-left:6px;vertical-align:2px}
+.b-hot{background:var(--accent);color:#fff}
+.b-cool{background:var(--chip);color:var(--down)}
+.b-new{background:var(--chip);color:var(--up)}
+.b-ind{background:var(--chip);color:var(--down)}
+details{margin-top:6px}
+details summary{cursor:pointer;color:var(--link);font-size:13px;list-style:none}
+details summary::-webkit-details-marker{display:none}
+.post{padding:10px 0;border-top:1px solid var(--line)}
+.post:first-child{border-top:0}
+.who{font-weight:600;font-size:14px}
+.when{color:var(--muted);font-size:12px;margin-left:6px}
+.ptext{margin:3px 0 4px;font-size:14px;white-space:pre-wrap;word-wrap:break-word}
+.pfoot{font-size:12px;color:var(--muted);display:flex;gap:10px;flex-wrap:wrap}
+.chips{display:flex;gap:5px;flex-wrap:wrap;margin-top:4px}
+.chip{font-size:11.5px;background:var(--chip);border-radius:6px;padding:1px 7px;color:var(--muted)}
+.row{display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-top:1px solid var(--line)}
+.row:first-child{border-top:0}
+.row .l{min-width:0}
+.row .r{flex:none;color:var(--muted);font-variant-numeric:tabular-nums;font-size:13px;text-align:right}
+.small{font-size:12.5px;color:var(--muted)}
+.trunc{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;display:block}
+table.grid{width:100%;border-collapse:collapse;font-size:12.5px;font-variant-numeric:tabular-nums}
+table.grid th{font-weight:600;color:var(--muted);text-align:center;padding:4px 2px;vertical-align:bottom}
+table.grid th:first-child,table.grid td:first-child{text-align:left}
+table.grid td{padding:6px 2px;text-align:center;border-top:1px solid var(--line)}
+.heat{display:inline-block;min-width:22px;border-radius:5px;padding:1px 4px}
+.scroll-x{overflow-x:auto}
+footer{margin-top:28px;color:var(--muted);font-size:12px;text-align:center}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:10px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:9px 10px}
+.stat .n{font-size:19px;font-weight:700;font-variant-numeric:tabular-nums}
+.stat .k{font-size:11.5px;color:var(--muted)}
+@media (max-width:420px){.stats{grid-template-columns:repeat(2,1fr)}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="kicker">Cardiology KOL Watch</div>
+  <h1>Dec 08 – Dec 15, 2026</h1>
+  <div class="meta">Generated Tue Dec 15, 11:05 · digest: claude-sonnet-5-5 · <a href="#archive">Archive</a></div>
+  <div class="stats">
+    <div class="stat"><div class="n">16</div><div class="k">relevant posts</div></div>
+    <div class="stat"><div class="n">5</div><div class="k">active of 91 tracked</div></div>
+    <div class="stat"><div class="n">1</div><div class="k">trials discussed</div></div>
+    <div class="stat"><div class="n">-52%</div><div class="k">volume vs prior wk</div></div>
+  </div>
+</header>
+
+<nav class="toc">
+  <a href="#digest">Digest</a><a href="#topics">Topics</a><a href="#trials">Trials</a>
+  <a href="#papers">Papers</a><a href="#debates">Debates</a><a href="#top">Top posts</a>
+  <a href="#regions">Regions</a><a href="#kols">KOLs</a>
+</nav>
+
+
+
+<section id="digest">
+  <h2>This week</h2>
+  <div class="card">
+    <p class="headline">The 2026 ACC/AHA/Multisociety Primary Prevention Guideline dominated the week, driven almost entirely by JACC&#39;s Bluesky account, while Lp(a) discussion centered on post-HORIZON framing and lepodisiran data.</p>
+    
+    <div class="kp"><b>2026 Primary Prevention Guideline rollout via JACC</b><p>JACC posted repeatedly on the new 2026 ACC/AHA/Multisociety Primary Prevention Guideline: release, multispecialty collaboration, lifestyle questions (coffee and LDL, dark chocolate, plant vs animal protein), and a Spotlight Issue with 15 expert perspectives on implementation. Engagement was low (0–3 per post). Risk prediction rose to 5 posts (from 3), but only 2 KOLs drove it.</p>
+      <div class="refs"><a href="https://bsky.app/profile/jaccjournals.bsky.social/post/3n4dmfbb6iq2m">JACC ↗</a><a href="https://bsky.app/profile/jaccjournals.bsky.social/post/3n4iqqak7of2m">JACC ↗</a><a href="https://bsky.app/profile/jaccjournals.bsky.social/post/3n4e4irey2d2z">JACC ↗</a><a href="https://bsky.app/profile/jaccjournals.bsky.social/post/3n4fombe5x72g">JACC ↗</a></div>
+    </div>
+    
+    <div class="kp"><b>Lp(a): post-HORIZON stance and lepodisiran data</b><p>Raul Santos discussed the Lp(a) situation post-HORIZON in Brazil&#39;s largest newspaper: measure, stratify risk, treat risk factors, and await ongoing Lp(a)-lowering trials. JACC highlighted a lepodisiran study in adults with elevated Lp(a): two 400-mg doses reduced oxidized phospholipids on apoA and apoB by 80.7% and 79.9% vs placebo at day 360, asking whether this will translate into fewer CV events.</p>
+      <div class="refs"><a href="https://www.linkedin.com/posts/raul-santos-0501733_exame-de-lpa-ajuda-a-identificar-risco-activity-7536433264023207937-3qTo">Santos ↗</a><a href="https://bsky.app/profile/jaccjournals.bsky.social/post/3n4awmis65r2k">JACC ↗</a></div>
+    </div>
+    
+    <div class="kp"><b>DanGer Shock cost analysis</b><p>JACC flagged a Research Letter on DanGer Shock: survival benefit with microaxial flow pump therapy in STEMI-related cardiogenic shock, but hospital spending ~$42,000 higher per patient through 180 days.</p>
+      <div class="refs"><a href="https://bsky.app/profile/jaccjournals.bsky.social/post/3n4iqqa346x2f">JACC ↗</a></div>
+    </div>
+    
+    <div class="kp"><b>Topol: tirzepatide in Long COVID; AI vs faxes</b><p>Eric Topol (most engaged post, 411) critiqued a WSJ article for omitting a trial of tirzepatide in ~1,000 participants with Long COVID, led by Julia Moore Vogel. He also shared an AI-vs-medical-faxes item quoting Manesh Patel: about 1,300 staff hours saved monthly.</p>
+      <div class="refs"><a href="https://bsky.app/profile/erictopol.bsky.social/post/3n4fodiayak2f">Topol ↗</a><a href="https://www.linkedin.com/posts/eric-topol-md-b83a7317_opinion-ai-will-help-your-doctor-sort-his-activity-7536828479682695168-RNZ5">Topol ↗</a></div>
+    </div>
+    
+    <div class="kp"><b>Women&#39;s health and reproductive risk factors</b><p>Erin Michos shared a Healio summary of her WCIRDC2026 talk arguing reproductive risk factors warrant earlier cardiovascular screening in women. Kausik Ray&#39;s year-in-review also touched on women&#39;s health, Lp(a) and LDL work.</p>
+      <div class="refs"><a href="https://www.linkedin.com/posts/erinmichos_reproductive-risk-factors-demand-earlier-activity-7537723514032680960-1pft">Michos ↗</a><a href="https://www.linkedin.com/posts/kausik-ray-md-fmedsci-19033118_i-have-been-fortunate-this-year-to-lead-and-activity-7537460701301264384-rWz9">Ray ↗</a></div>
+    </div>
+    
+    <div class="kp"><b>Cautions on consumer health trends; hs-cTn interpretation</b><p>Topol shared a BMJ list of things not to put on a holiday list: unlicensed peptides, beef tallow, parasite cleanses, full body MRI. JACC raised hs-cTn interpretation (&#39;Detection ≠ Diagnosis&#39;) and a vericiguat/nitric oxide angle in vasospastic angina.</p>
+      <div class="refs"><a href="https://www.linkedin.com/posts/eric-topol-md-b83a7317_things-not-to-have-on-your-holiday-list-activity-7538412715019698176-EE1V">Topol ↗</a><a href="https://bsky.app/profile/jaccjournals.bsky.social/post/3n4gmdiygf52b">JACC ↗</a><a href="https://bsky.app/profile/jaccjournals.bsky.social/post/3n4nibn7ghw2b">JACC ↗</a></div>
+    </div>
+    
+  </div>
+  
+  <div class="card"><b>Around the world</b>
+    <ul class="plain"><li><b>Global:</b> 9 posts, nearly all JACC: risk prediction (3), Lp(a), and guideline content.</li><li><b>North America:</b> 4 posts: Topol on GLP-1 and AI, Michos on women&#39;s heart health.</li><li><b>Europe:</b> 2 posts from Kausik Ray: annual publication review (LDL, Lp(a)) and a cardio-renal-metabolic risk update with Yehuda Handelsman.</li><li><b>Latin America:</b> Raul Santos on Lp(a) after HORIZON, in Brazilian press.</li></ul></div>
+  
+  
+  <div class="card"><b>Watch next</b><ul class="plain"><li>Ongoing Lp(a)-lowering outcomes trials, referenced by Raul Santos</li><li>Whether lepodisiran&#39;s effects translate into fewer CV events (question raised by JACC)</li><li>Implementation of the 2026 Primary Prevention Guideline (JACC Spotlight Issue)</li><li>Tirzepatide Long COVID trial (~1,000 participants), per Eric Topol</li></ul></div>
+  
+</section>
+
+<section id="topics">
+  <h2>Topic share · 8-week trend</h2>
+  <div class="card">
+  
+    <div class="topic hot">
+      <div class="tname">Other<span class="badge b-hot">rising</span></div>
+      <div class="tright"><svg class="spark" viewBox="0 0 96 26" width="96" height="26" aria-hidden="true"><path d="M0.0,24.0 L13.7,2.0 L27.4,15.4 L41.1,14.2 L54.9,15.7 L68.6,20.2 L82.3,20.1 L96.0,18.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="96.0" cy="18.5" r="2.4" fill="currentColor"/></svg>
+        <span class="share">17.1%</span>
+        <span class="delta up">+5.1</span></div>
+      <div class="tsub">6 posts · 3 KOLs · Topol, JACC, Ray</div>
+      <details style="grid-column:1/3"><summary>Top posts ›</summary><div class="post">
+  <div><a class="who" href="https://bsky.app/profile/erictopol.bsky.social/post/3n4fodiayak2f">Eric Topol</a><span class="when">bluesky · 2026-12-11</span></div>
+  <div class="ptext">This article fails to mention we are well on our way to completing a large trial of Tirzepatide (GLP-1 drug, Zepbound) of 1,000 participants with #LongCovid led by @julialmv.bsky.social 
+www.wsj.com/health/pharm...</div>
+  <div class="pfoot"><span>♥ 251</span><span>↻ 65</span><span>💬 10</span><span class="down">critical</span></div>
+  <div class="chips"><span class="chip">GLP-1 / obesity</span><span class="chip">Other</span></div>
+</div><div class="post">
+  <div><a class="who" href="https://www.linkedin.com/posts/kausik-ray-md-fmedsci-19033118_dcrm-30multispecialty-practice-recommendations-activity-7537456974028926977-rzZB">Kausik Ray</a><span class="when">linkedin · 2026-12-12</span></div>
+  <div class="ptext">Well done Yehuda Handelsman . Once again your passion and unique skills in bringing people together have provided this timely update. Thanks for the invitation to be a part of this. The interface of cardiometabolic risk across the spectrum of diabetes-cario-renal-metabolism Open Access https://lnkd.in/eZNxUMyE</div>
+  <div class="pfoot"><span>♥ 19</span><span>↻ 0</span><span>💬 1</span></div>
+  <div class="chips"><span class="chip">CKM, diabetes &amp; kidney</span><span class="chip">Other</span></div>
+</div><div class="post">
+  <div><a class="who" href="https://bsky.app/profile/jaccjournals.bsky.social/post/3n4gmdiygf52b">JACC</a><span class="when">bluesky · 2026-12-12</span></div>
+  <div class="ptext">Detection ≠ Diagnosis. When hs-cTn is elevated, how should we interpret it - and how should that shape management? 🤨 Read more in #JACC: https://bit.ly/49a1sZO #CardioSky</div>
+  <div class="pfoot"><span>♥ 4</span><span>↻ 4</span><span>💬 0</span></div>
+  <div class="chips"><span class="chip">Other</span></div>
+</div></details>
+    </div>
+  
+    <div class="topic hot">
+      <div class="tname">Lp(a)<span class="badge b-hot">rising</span></div>
+      <div class="tright"><svg class="spark" viewBox="0 0 96 26" width="96" height="26" aria-hidden="true"><path d="M0.0,24.0 L13.7,24.0 L27.4,6.4 L41.1,16.1 L54.9,9.2 L68.6,7.1 L82.3,13.9 L96.0,2.0" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="96.0" cy="2.0" r="2.4" fill="currentColor"/></svg>
+        <span class="share">12.0%</span>
+        <span class="delta up">+6.5</span></div>
+      <div class="tsub">3 posts · 3 KOLs · JACC, Ray, Santos</div>
+      <details style="grid-column:1/3"><summary>Top posts ›</summary><div class="post">
+  <div><a class="who" href="https://www.linkedin.com/posts/kausik-ray-md-fmedsci-19033118_i-have-been-fortunate-this-year-to-lead-and-activity-7537460701301264384-rWz9">Kausik Ray</a><span class="when">linkedin · 2026-12-12</span></div>
+  <div class="ptext">I have been fortunate this year to lead and be a part of 61 publications which ahve all been useful in informing data gaps, informing the wider community about emerging therapies or how to visualise assess cardiovascular risk. In 2027 I hope to be able to share lots more. Things we have been working on: These...</div>
+  <div class="pfoot"><span>♥ 88</span><span>↻ 0</span><span>💬 3</span></div>
+  <div class="chips"><span class="chip">LDL &amp; non-statins</span><span class="chip">Lp(a)</span><span class="chip">Women&#39;s heart &amp; equity</span></div>
+</div><div class="post">
+  <div><a class="who" href="https://www.linkedin.com/posts/raul-santos-0501733_exame-de-lpa-ajuda-a-identificar-risco-activity-7536433264023207937-3qTo">Raul Santos</a><span class="when">linkedin · 2026-12-09</span></div>
+  <div class="ptext">Discussing the Lp(a) situation post-HORIZON for Brazil’s largest newspaper! Measure, stratify risk, treat risk factors. Waiting for the ongoing Lp(a) lowering trials. Einstein Hospital Israelita Sociedade Brasileira de Cardiologia International Atherosclerosis Society (IAS) World Heart Federation European...</div>
+  <div class="pfoot"><span>♥ 18</span><span>↻ 0</span><span>💬 1</span></div>
+  <div class="chips"><span class="chip">Lp(a)</span><span class="chip">Evidence &amp; trial critique</span></div>
+</div><div class="post">
+  <div><a class="who" href="https://bsky.app/profile/jaccjournals.bsky.social/post/3n4awmis65r2k">JACC</a><span class="when">bluesky · 2026-12-09</span></div>
+  <div class="ptext">Can lepodisiran lower oxidized phospholipids? In adults with elevated lipoprotein(a), two 400-mg doses reduced levels on apolipoproteins (a) and B by 80.7% and 79.9% vs placebo at day 360. Will this translate into fewer CV events? 
+
+https://bit.ly/3UiDsQ1
+
+#JACC #CardioSky
+</div>
+  <div class="pfoot"><span>♥ 0</span><span>↻ 0</span><span>💬 1</span></div>
+  <div class="chips"><span class="chip">Lp(a)</span></div>
+</div></details>
+    </div>
+  
+    <div class="topic hot">
+      <div class="tname">Risk prediction<span class="badge b-hot">rising</span></div>
+      <div class="tright"><svg class="spark" viewBox="0 0 96 26" width="96" height="26" aria-hidden="true"><path d="M0.0,24.0 L13.7,24.0 L27.4,23.1 L41.1,14.9 L54.9,24.0 L68.6,2.0 L82.3,21.8 L96.0,15.1" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="96.0" cy="15.1" r="2.4" fill="currentColor"/></svg>
+        <span class="share">10.3%</span>
+        <span class="delta up">+7.8</span></div>
+      <div class="tsub">5 posts · 2 KOLs · Michos, JACC</div>
+      <details style="grid-column:1/3"><summary>Top posts ›</summary><div class="post">
+  <div><a class="who" href="https://www.linkedin.com/posts/erinmichos_reproductive-risk-factors-demand-earlier-activity-7537723514032680960-1pft">Erin Michos</a><span class="when">linkedin · 2026-12-13</span></div>
+  <div class="ptext">Nice summary of my talk at #WCIRDC2026 by Healio . #womenshealth #CKM #prevention Reproductive risk factors demand earlier cardiovascular screening in women https://lnkd.in/e-J29jew</div>
+  <div class="pfoot"><span>♥ 10</span><span>↻ 0</span><span>💬 0</span></div>
+  <div class="chips"><span class="chip">Women&#39;s heart &amp; equity</span><span class="chip">Risk prediction</span></div>
+</div><div class="post">
+  <div><a class="who" href="https://bsky.app/profile/jaccjournals.bsky.social/post/3n4e4irey2d2z">JACC</a><span class="when">bluesky · 2026-12-11</span></div>
+  <div class="ptext">Can your coffee brew raise LDL? Is dark chocolate heart-healthy? What about plant vs. animal protein? Read the full 2026 Primary Prevention Guideline in #JACC: https://bit.ly/3VlFDDl 
+
+#cvPrev #ClinicalGuidelines #CardioSky</div>
+  <div class="pfoot"><span>♥ 3</span><span>↻ 0</span><span>💬 0</span></div>
+  <div class="chips"><span class="chip">Lifestyle &amp; nutrition</span><span class="chip">Risk prediction</span></div>
+</div><div class="post">
+  <div><a class="who" href="https://bsky.app/profile/jaccjournals.bsky.social/post/3n4iqqak7of2m">JACC</a><span class="when">bluesky · 2026-12-12</span></div>
+  <div class="ptext">Better CV prevention through collaboration. 🤝
+
+The new 2026 ACC/AHA/Multisociety Primary Prevention Guideline brings together expertise from across medical specialties to advance evidence-based, patient-centered care. https://bit.ly/3VlFDDl
+
+#cvPrev #ClinicalGuidelines</div>
+  <div class="pfoot"><span>♥ 1</span><span>↻ 1</span><span>💬 0</span></div>
+  <div class="chips"><span class="chip">Risk prediction</span><span class="chip">Other</span></div>
+</div></details>
+    </div>
+  
+    <div class="topic">
+      <div class="tname">Lifestyle &amp; nutrition</div>
+      <div class="tright"><svg class="spark" viewBox="0 0 96 26" width="96" height="26" aria-hidden="true"><path d="M0.0,2.0 L13.7,24.0 L27.4,22.3 L41.1,24.0 L54.9,21.4 L68.6,21.7 L82.3,20.4 L96.0,20.7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="96.0" cy="20.7" r="2.4" fill="currentColor"/></svg>
+        <span class="share">10.0%</span>
+        <span class="delta down">-0.9</span></div>
+      <div class="tsub">2 posts · 2 KOLs · Topol, JACC</div>
+      <details style="grid-column:1/3"><summary>Top posts ›</summary><div class="post">
+  <div><a class="who" href="https://www.linkedin.com/posts/eric-topol-md-b83a7317_things-not-to-have-on-your-holiday-list-activity-7538412715019698176-EE1V">Eric Topol</a><span class="when">linkedin · 2026-12-15</span></div>
+  <div class="ptext">Things not to have on your holiday list, from BMJ —Peptides (unlicensed) —Beef tallow —Parasite cleanses —Full body MRI https://lnkd.in/ge6QvfsR</div>
+  <div class="pfoot"><span>♥ 60</span><span>↻ 0</span><span>💬 6</span></div>
+  <div class="chips"><span class="chip">Lifestyle &amp; nutrition</span><span class="chip">Evidence &amp; trial critique</span></div>
+</div><div class="post">
+  <div><a class="who" href="https://bsky.app/profile/jaccjournals.bsky.social/post/3n4e4irey2d2z">JACC</a><span class="when">bluesky · 2026-12-11</span></div>
+  <div class="ptext">Can your coffee brew raise LDL? Is dark chocolate heart-healthy? What about plant vs. animal protein? Read the full 2026 Primary Prevention Guideline in #JACC: https://bit.ly/3VlFDDl 
+
+#cvPrev #ClinicalGuidelines #CardioSky</div>
+  <div class="pfoot"><span>♥ 3</span><span>↻ 0</span><span>💬 0</span></div>
+  <div class="chips"><span class="chip">Lifestyle &amp; nutrition</span><span class="chip">Risk prediction</span></div>
+</div></details>
+    </div>
+  
+    <div class="topic">
+      <div class="tname">GLP-1 / obesity</div>
+      <div class="tright"><svg class="spark" viewBox="0 0 96 26" width="96" height="26" aria-hidden="true"><path d="M0.0,2.0 L13.7,24.0 L27.4,22.9 L41.1,23.1 L54.9,21.8 L68.6,17.9 L82.3,24.0 L96.0,18.0" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="96.0" cy="18.0" r="2.4" fill="currentColor"/></svg>
+        <span class="share">9.1%</span>
+        <span class="delta up">+9.1</span></div>
+      <div class="tsub">1 posts · 1 KOLs · Topol</div>
+      <details style="grid-column:1/3"><summary>Top posts ›</summary><div class="post">
+  <div><a class="who" href="https://bsky.app/profile/erictopol.bsky.social/post/3n4fodiayak2f">Eric Topol</a><span class="when">bluesky · 2026-12-11</span></div>
+  <div class="ptext">This article fails to mention we are well on our way to completing a large trial of Tirzepatide (GLP-1 drug, Zepbound) of 1,000 participants with #LongCovid led by @julialmv.bsky.social 
+www.wsj.com/health/pharm...</div>
+  <div class="pfoot"><span>♥ 251</span><span>↻ 65</span><span>💬 10</span><span class="down">critical</span></div>
+  <div class="chips"><span class="chip">GLP-1 / obesity</span><span class="chip">Other</span></div>
+</div></details>
+    </div>
+  
+    <div class="topic">
+      <div class="tname">LDL &amp; non-statins</div>
+      <div class="tright"><svg class="spark" viewBox="0 0 96 26" width="96" height="26" aria-hidden="true"><path d="M0.0,24.0 L13.7,8.5 L27.4,14.4 L41.1,18.8 L54.9,2.0 L68.6,10.6 L82.3,10.1 L96.0,12.8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="96.0" cy="12.8" r="2.4" fill="currentColor"/></svg>
+        <span class="share">9.0%</span>
+        <span class="delta down">-2.1</span></div>
+      <div class="tsub">3 posts · 2 KOLs · JACC, Ray</div>
+      <details style="grid-column:1/3"><summary>Top posts ›</summary><div class="post">
+  <div><a class="who" href="https://www.linkedin.com/posts/kausik-ray-md-fmedsci-19033118_i-have-been-fortunate-this-year-to-lead-and-activity-7537460701301264384-rWz9">Kausik Ray</a><span class="when">linkedin · 2026-12-12</span></div>
+  <div class="ptext">I have been fortunate this year to lead and be a part of 61 publications which ahve all been useful in informing data gaps, informing the wider community about emerging therapies or how to visualise assess cardiovascular risk. In 2027 I hope to be able to share lots more. Things we have been working on: These...</div>
+  <div class="pfoot"><span>♥ 88</span><span>↻ 0</span><span>💬 3</span></div>
+  <div class="chips"><span class="chip">LDL &amp; non-statins</span><span class="chip">Lp(a)</span><span class="chip">Women&#39;s heart &amp; equity</span></div>
+</div><div class="post">
+  <div><a class="who" href="https://bsky.app/profile/jaccjournals.bsky.social/post/3n4dmfbb6iq2m">JACC</a><span class="when">bluesky · 2026-12-10</span></div>
+  <div class="ptext">The 🆕 2026 Primary Prevention Guideline is out! Access the full guideline here in #JACC and get started with implementing key recommendations into everyday clinical practice: https://bit.ly/3VlFDDl
+
+#ClinicalGuidelines #cvPrev</div>
+  <div class="pfoot"><span>♥ 1</span><span>↻ 0</span><span>💬 0</span></div>
+  <div class="chips"><span class="chip">Risk prediction</span><span class="chip">LDL &amp; non-statins</span></div>
+</div><div class="post">
+  <div><a class="who" href="https://bsky.app/profile/jaccjournals.bsky.social/post/3n4fombe5x72g">JACC</a><span class="when">bluesky · 2026-12-11</span></div>
+  <div class="ptext">New Guideline. 15 expert perspectives. 1️⃣ goal: advancing cardiovascular prevention.
+
+Explore how to put the 2026 ACC/AHA/Multisociety Primary Prevention Guideline into practice in this #JACC Spotlight Issue: https://bit.ly/4AbUTAP
+
+#ClinicalGuidelines #cvPrev #CardioSky</div>
+  <div class="pfoot"><span>♥ 0</span><span>↻ 0</span><span>💬 0</span></div>
+  <div class="chips"><span class="chip">Risk prediction</span><span class="chip">LDL &amp; non-statins</span></div>
+</div></details>
+    </div>
+  
+    <div class="topic">
+      <div class="tname">Women&#39;s heart &amp; equity</div>
+      <div class="tright"><svg class="spark" viewBox="0 0 96 26" width="96" height="26" aria-hidden="true"><path d="M0.0,24.0 L13.7,24.0 L27.4,13.0 L41.1,5.9 L54.9,7.5 L68.6,24.0 L82.3,11.1 L96.0,2.0" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="96.0" cy="2.0" r="2.4" fill="currentColor"/></svg>
+        <span class="share">8.0%</span>
+        <span class="delta up">+3.3</span></div>
+      <div class="tsub">2 posts · 2 KOLs · Michos, Ray</div>
+      <details style="grid-column:1/3"><summary>Top posts ›</summary><div class="post">
+  <div><a class="who" href="https://www.linkedin.com/posts/kausik-ray-md-fmedsci-19033118_i-have-been-fortunate-this-year-to-lead-and-activity-7537460701301264384-rWz9">Kausik Ray</a><span class="when">linkedin · 2026-12-12</span></div>
+  <div class="ptext">I have been fortunate this year to lead and be a part of 61 publications which ahve all been useful in informing data gaps, informing the wider community about emerging therapies or how to visualise assess cardiovascular risk. In 2027 I hope to be able to share lots more. Things we have been working on: These...</div>
+  <div class="pfoot"><span>♥ 88</span><span>↻ 0</span><span>💬 3</span></div>
+  <div class="chips"><span class="chip">LDL &amp; non-statins</span><span class="chip">Lp(a)</span><span class="chip">Women&#39;s heart &amp; equity</span></div>
+</div><div class="post">
+  <div><a class="who" href="https://www.linkedin.com/posts/erinmichos_reproductive-risk-factors-demand-earlier-activity-7537723514032680960-1pft">Erin Michos</a><span class="when">linkedin · 2026-12-13</span></div>
+  <div class="ptext">Nice summary of my talk at #WCIRDC2026 by Healio . #womenshealth #CKM #prevention Reproductive risk factors demand earlier cardiovascular screening in women https://lnkd.in/e-J29jew</div>
+  <div class="pfoot"><span>♥ 10</span><span>↻ 0</span><span>💬 0</span></div>
+  <div class="chips"><span class="chip">Women&#39;s heart &amp; equity</span><span class="chip">Risk prediction</span></div>
+</div></details>
+    </div>
+  
+    <div class="topic">
+      <div class="tname">AI &amp; digital health<span class="badge b-cool">cooling</span></div>
+      <div class="tright"><svg class="spark" viewBox="0 0 96 26" width="96" height="26" aria-hidden="true"><path d="M0.0,24.0 L13.7,24.0 L27.4,10.9 L41.1,7.3 L54.9,23.5 L68.6,19.7 L82.3,2.0 L96.0,13.8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="96.0" cy="13.8" r="2.4" fill="currentColor"/></svg>
+        <span class="share">7.8%</span>
+        <span class="delta down">-9.1</span></div>
+      <div class="tsub">1 posts · 1 KOLs · Topol</div>
+      <details style="grid-column:1/3"><summary>Top posts ›</summary><div class="post">
+  <div><a class="who" href="https://www.linkedin.com/posts/eric-topol-md-b83a7317_opinion-ai-will-help-your-doctor-sort-his-activity-7536828479682695168-RNZ5">Eric Topol</a><span class="when">linkedin · 2026-12-10</span></div>
+  <div class="ptext">AI to the rescue vs medical faxes! &#34;Today we&#39;re saving about 1,300 staff hours each month&#34;— Manesh Patel, MD https://lnkd.in/eErMXDkt</div>
+  <div class="pfoot"><span>♥ 81</span><span>↻ 0</span><span>💬 23</span></div>
+  <div class="chips"><span class="chip">AI &amp; digital health</span></div>
+</div></details>
+    </div>
+  
+    <div class="topic">
+      <div class="tname">Evidence &amp; trial critique</div>
+      <div class="tright"><svg class="spark" viewBox="0 0 96 26" width="96" height="26" aria-hidden="true"><path d="M0.0,24.0 L13.7,24.0 L27.4,6.4 L41.1,21.4 L54.9,18.6 L68.6,16.8 L82.3,2.0 L96.0,7.9" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="96.0" cy="7.9" r="2.4" fill="currentColor"/></svg>
+        <span class="share">7.4%</span>
+        <span class="delta down">-2.7</span></div>
+      <div class="tsub">3 posts · 3 KOLs · Topol, JACC, Santos</div>
+      <details style="grid-column:1/3"><summary>Top posts ›</summary><div class="post">
+  <div><a class="who" href="https://www.linkedin.com/posts/eric-topol-md-b83a7317_things-not-to-have-on-your-holiday-list-activity-7538412715019698176-EE1V">Eric Topol</a><span class="when">linkedin · 2026-12-15</span></div>
+  <div class="ptext">Things not to have on your holiday list, from BMJ —Peptides (unlicensed) —Beef tallow —Parasite cleanses —Full body MRI https://lnkd.in/ge6QvfsR</div>
+  <div class="pfoot"><span>♥ 60</span><span>↻ 0</span><span>💬 6</span></div>
+  <div class="chips"><span class="chip">Lifestyle &amp; nutrition</span><span class="chip">Evidence &amp; trial critique</span></div>
+</div><div class="post">
+  <div><a class="who" href="https://www.linkedin.com/posts/raul-santos-0501733_exame-de-lpa-ajuda-a-identificar-risco-activity-7536433264023207937-3qTo">Raul Santos</a><span class="when">linkedin · 2026-12-09</span></div>
+  <div class="ptext">Discussing the Lp(a) situation post-HORIZON for Brazil’s largest newspaper! Measure, stratify risk, treat risk factors. Waiting for the ongoing Lp(a) lowering trials. Einstein Hospital Israelita Sociedade Brasileira de Cardiologia International Atherosclerosis Society (IAS) World Heart Federation European...</div>
+  <div class="pfoot"><span>♥ 18</span><span>↻ 0</span><span>💬 1</span></div>
+  <div class="chips"><span class="chip">Lp(a)</span><span class="chip">Evidence &amp; trial critique</span></div>
+</div><div class="post">
+  <div><a class="who" href="https://bsky.app/profile/jaccjournals.bsky.social/post/3n4lai5wdvs2o">JACC</a><span class="when">bluesky · 2026-12-13</span></div>
+  <div class="ptext">Discovery is only part of the job. The other part: getting it to patients. Dr. Harlan Krumholz (@hmkyale) urges us to ask what stands between discovery and the people who need it. 
+
+Read more in the Editor&#39;s Page of #JACC: https://bit.ly/4CLcuSF</div>
+  <div class="pfoot"><span>♥ 0</span><span>↻ 0</span><span>💬 0</span></div>
+  <div class="chips"><span class="chip">Evidence &amp; trial critique</span><span class="chip">Other</span></div>
+</div></details>
+    </div>
+  
+    <div class="topic">
+      <div class="tname">CKM, diabetes &amp; kidney</div>
+      <div class="tright"><svg class="spark" viewBox="0 0 96 26" width="96" height="26" aria-hidden="true"><path d="M0.0,24.0 L13.7,24.0 L27.4,19.5 L41.1,19.2 L54.9,2.0 L68.6,16.4 L82.3,15.3 L96.0,8.8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="96.0" cy="8.8" r="2.4" fill="currentColor"/></svg>
+        <span class="share">5.4%</span>
+        <span class="delta up">+2.2</span></div>
+      <div class="tsub">1 posts · 1 KOLs · Ray</div>
+      <details style="grid-column:1/3"><summary>Top posts ›</summary><div class="post">
+  <div><a class="who" href="https://www.linkedin.com/posts/kausik-ray-md-fmedsci-19033118_dcrm-30multispecialty-practice-recommendations-activity-7537456974028926977-rzZB">Kausik Ray</a><span class="when">linkedin · 2026-12-12</span></div>
+  <div class="ptext">Well done Yehuda Handelsman . Once again your passion and unique skills in bringing people together have provided this timely update. Thanks for the invitation to be a part of this. The interface of cardiometabolic risk across the spectrum of diabetes-cario-renal-metabolism Open Access https://lnkd.in/eZNxUMyE</div>
+  <div class="pfoot"><span>♥ 19</span><span>↻ 0</span><span>💬 1</span></div>
+  <div class="chips"><span class="chip">CKM, diabetes &amp; kidney</span><span class="chip">Other</span></div>
+</div></details>
+    </div>
+  
+    <div class="topic">
+      <div class="tname">Interventional &amp; physiology</div>
+      <div class="tright"><svg class="spark" viewBox="0 0 96 26" width="96" height="26" aria-hidden="true"><path d="M0.0,24.0 L13.7,2.0 L27.4,9.5 L41.1,15.2 L54.9,3.3 L68.6,24.0 L82.3,21.2 L96.0,16.9" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="96.0" cy="16.9" r="2.4" fill="currentColor"/></svg>
+        <span class="share">3.8%</span>
+        <span class="delta up">+2.3</span></div>
+      <div class="tsub">1 posts · 1 KOLs · JACC</div>
+      <details style="grid-column:1/3"><summary>Top posts ›</summary><div class="post">
+  <div><a class="who" href="https://bsky.app/profile/jaccjournals.bsky.social/post/3n4iqqa346x2f">JACC</a><span class="when">bluesky · 2026-12-12</span></div>
+  <div class="ptext">⚡ DanGer Shock: survival benefit with microaxial flow pump therapy in STEMI-related cardiogenic shock—but at what cost? 🏥Hospital spending was ~$42,000 higher per patient through 180 days. 
+
+Read more in this Research Letter in #JACC: https://bit.ly/4foxsNc
+
+#CardioSky</div>
+  <div class="pfoot"><span>♥ 2</span><span>↻ 2</span><span>💬 0</span></div>
+  <div class="chips"><span class="chip">DANGER SHOCK</span><span class="chip">Interventional &amp; physiology</span></div>
+</div></details>
+    </div>
+  
+  </div>
+  <div class="small" style="margin:6px 4px">Share = engagement-weighted fraction of the week's relevant posts. Δ in percentage points vs prior week.</div>
+</section>
+
+<section id="trials">
+  <h2>Trials in the conversation</h2>
+  <div class="card">
+  
+    <div class="row"><div class="l"><b>DANGER SHOCK</b><span class="badge b-new">new</span>
+      <span class="small trunc">JACC</span></div>
+      <div class="r">1 posts<br>1 KOLs</div></div>
+  
+  </div>
+</section>
+
+<section id="papers">
+  <h2>Most-shared papers & sources</h2>
+  <div class="card">
+  <div class="small">No journal links shared this week.</div>
+  </div>
+</section>
+
+<section id="debates">
+  <h2>Debates & pushback</h2>
+  <div class="card"><ul class="plain"><li>No substantive KOL disagreement this week; the only pushback was Topol&#39;s critique of a WSJ article for omitting the Long COVID tirzepatide trial, and his BMJ-sourced caution against full body MRI and other trends.</li></ul></div>
+  <div class="card"><div class="post">
+  <div><a class="who" href="https://bsky.app/profile/erictopol.bsky.social/post/3n4fodiayak2f">Eric Topol</a><span class="when">bluesky · 2026-12-11</span></div>
+  <div class="ptext">This article fails to mention we are well on our way to completing a large trial of Tirzepatide (GLP-1 drug, Zepbound) of 1,000 participants with #LongCovid led by @julialmv.bsky.social 
+www.wsj.com/health/pharm...</div>
+  <div class="pfoot"><span>♥ 251</span><span>↻ 65</span><span>💬 10</span><span class="down">critical</span></div>
+  <div class="chips"><span class="chip">GLP-1 / obesity</span><span class="chip">Other</span></div>
+</div></div>
+</section>
+
+<section id="top">
+  <h2>Highest-engagement posts</h2>
+  <div class="card"><div class="post">
+  <div><a class="who" href="https://bsky.app/profile/erictopol.bsky.social/post/3n4fodiayak2f">Eric Topol</a><span class="when">bluesky · 2026-12-11</span></div>
+  <div class="ptext">This article fails to mention we are well on our way to completing a large trial of Tirzepatide (GLP-1 drug, Zepbound) of 1,000 participants with #LongCovid led by @julialmv.bsky.social 
+www.wsj.com/health/pharm...</div>
+  <div class="pfoot"><span>♥ 251</span><span>↻ 65</span><span>💬 10</span><span class="down">critical</span></div>
+  <div class="chips"><span class="chip">GLP-1 / obesity</span><span class="chip">Other</span></div>
+</div><div class="post">
+  <div><a class="who" href="https://www.linkedin.com/posts/eric-topol-md-b83a7317_opinion-ai-will-help-your-doctor-sort-his-activity-7536828479682695168-RNZ5">Eric Topol</a><span class="when">linkedin · 2026-12-10</span></div>
+  <div class="ptext">AI to the rescue vs medical faxes! &#34;Today we&#39;re saving about 1,300 staff hours each month&#34;— Manesh Patel, MD https://lnkd.in/eErMXDkt</div>
+  <div class="pfoot"><span>♥ 81</span><span>↻ 0</span><span>💬 23</span></div>
+  <div class="chips"><span class="chip">AI &amp; digital health</span></div>
+</div><div class="post">
+  <div><a class="who" href="https://www.linkedin.com/posts/kausik-ray-md-fmedsci-19033118_i-have-been-fortunate-this-year-to-lead-and-activity-7537460701301264384-rWz9">Kausik Ray</a><span class="when">linkedin · 2026-12-12</span></div>
+  <div class="ptext">I have been fortunate this year to lead and be a part of 61 publications which ahve all been useful in informing data gaps, informing the wider community about emerging therapies or how to visualise assess cardiovascular risk. In 2027 I hope to be able to share lots more. Things we have been working on: These...</div>
+  <div class="pfoot"><span>♥ 88</span><span>↻ 0</span><span>💬 3</span></div>
+  <div class="chips"><span class="chip">LDL &amp; non-statins</span><span class="chip">Lp(a)</span><span class="chip">Women&#39;s heart &amp; equity</span></div>
+</div><div class="post">
+  <div><a class="who" href="https://www.linkedin.com/posts/eric-topol-md-b83a7317_things-not-to-have-on-your-holiday-list-activity-7538412715019698176-EE1V">Eric Topol</a><span class="when">linkedin · 2026-12-15</span></div>
+  <div class="ptext">Things not to have on your holiday list, from BMJ —Peptides (unlicensed) —Beef tallow —Parasite cleanses —Full body MRI https://lnkd.in/ge6QvfsR</div>
+  <div class="pfoot"><span>♥ 60</span><span>↻ 0</span><span>💬 6</span></div>
+  <div class="chips"><span class="chip">Lifestyle &amp; nutrition</span><span class="chip">Evidence &amp; trial critique</span></div>
+</div><div class="post">
+  <div><a class="who" href="https://www.linkedin.com/posts/kausik-ray-md-fmedsci-19033118_dcrm-30multispecialty-practice-recommendations-activity-7537456974028926977-rzZB">Kausik Ray</a><span class="when">linkedin · 2026-12-12</span></div>
+  <div class="ptext">Well done Yehuda Handelsman . Once again your passion and unique skills in bringing people together have provided this timely update. Thanks for the invitation to be a part of this. The interface of cardiometabolic risk across the spectrum of diabetes-cario-renal-metabolism Open Access https://lnkd.in/eZNxUMyE</div>
+  <div class="pfoot"><span>♥ 19</span><span>↻ 0</span><span>💬 1</span></div>
+  <div class="chips"><span class="chip">CKM, diabetes &amp; kidney</span><span class="chip">Other</span></div>
+</div><div class="post">
+  <div><a class="who" href="https://www.linkedin.com/posts/raul-santos-0501733_exame-de-lpa-ajuda-a-identificar-risco-activity-7536433264023207937-3qTo">Raul Santos</a><span class="when">linkedin · 2026-12-09</span></div>
+  <div class="ptext">Discussing the Lp(a) situation post-HORIZON for Brazil’s largest newspaper! Measure, stratify risk, treat risk factors. Waiting for the ongoing Lp(a) lowering trials. Einstein Hospital Israelita Sociedade Brasileira de Cardiologia International Atherosclerosis Society (IAS) World Heart Federation European...</div>
+  <div class="pfoot"><span>♥ 18</span><span>↻ 0</span><span>💬 1</span></div>
+  <div class="chips"><span class="chip">Lp(a)</span><span class="chip">Evidence &amp; trial critique</span></div>
+</div><div class="post">
+  <div><a class="who" href="https://bsky.app/profile/jaccjournals.bsky.social/post/3n4gmdiygf52b">JACC</a><span class="when">bluesky · 2026-12-12</span></div>
+  <div class="ptext">Detection ≠ Diagnosis. When hs-cTn is elevated, how should we interpret it - and how should that shape management? 🤨 Read more in #JACC: https://bit.ly/49a1sZO #CardioSky</div>
+  <div class="pfoot"><span>♥ 4</span><span>↻ 4</span><span>💬 0</span></div>
+  <div class="chips"><span class="chip">Other</span></div>
+</div><div class="post">
+  <div><a class="who" href="https://www.linkedin.com/posts/erinmichos_reproductive-risk-factors-demand-earlier-activity-7537723514032680960-1pft">Erin Michos</a><span class="when">linkedin · 2026-12-13</span></div>
+  <div class="ptext">Nice summary of my talk at #WCIRDC2026 by Healio . #womenshealth #CKM #prevention Reproductive risk factors demand earlier cardiovascular screening in women https://lnkd.in/e-J29jew</div>
+  <div class="pfoot"><span>♥ 10</span><span>↻ 0</span><span>💬 0</span></div>
+  <div class="chips"><span class="chip">Women&#39;s heart &amp; equity</span><span class="chip">Risk prediction</span></div>
+</div><div class="post">
+  <div><a class="who" href="https://bsky.app/profile/jaccjournals.bsky.social/post/3n4iqqa346x2f">JACC</a><span class="when">bluesky · 2026-12-12</span></div>
+  <div class="ptext">⚡ DanGer Shock: survival benefit with microaxial flow pump therapy in STEMI-related cardiogenic shock—but at what cost? 🏥Hospital spending was ~$42,000 higher per patient through 180 days. 
+
+Read more in this Research Letter in #JACC: https://bit.ly/4foxsNc
+
+#CardioSky</div>
+  <div class="pfoot"><span>♥ 2</span><span>↻ 2</span><span>💬 0</span></div>
+  <div class="chips"><span class="chip">DANGER SHOCK</span><span class="chip">Interventional &amp; physiology</span></div>
+</div><div class="post">
+  <div><a class="who" href="https://bsky.app/profile/jaccjournals.bsky.social/post/3n4awmis65r2k">JACC</a><span class="when">bluesky · 2026-12-09</span></div>
+  <div class="ptext">Can lepodisiran lower oxidized phospholipids? In adults with elevated lipoprotein(a), two 400-mg doses reduced levels on apolipoproteins (a) and B by 80.7% and 79.9% vs placebo at day 360. Will this translate into fewer CV events? 
+
+https://bit.ly/3UiDsQ1
+
+#JACC #CardioSky
+</div>
+  <div class="pfoot"><span>♥ 0</span><span>↻ 0</span><span>💬 1</span></div>
+  <div class="chips"><span class="chip">Lp(a)</span></div>
+</div><div class="post">
+  <div><a class="who" href="https://bsky.app/profile/jaccjournals.bsky.social/post/3n4e4irey2d2z">JACC</a><span class="when">bluesky · 2026-12-11</span></div>
+  <div class="ptext">Can your coffee brew raise LDL? Is dark chocolate heart-healthy? What about plant vs. animal protein? Read the full 2026 Primary Prevention Guideline in #JACC: https://bit.ly/3VlFDDl 
+
+#cvPrev #ClinicalGuidelines #CardioSky</div>
+  <div class="pfoot"><span>♥ 3</span><span>↻ 0</span><span>💬 0</span></div>
+  <div class="chips"><span class="chip">Lifestyle &amp; nutrition</span><span class="chip">Risk prediction</span></div>
+</div><div class="post">
+  <div><a class="who" href="https://bsky.app/profile/jaccjournals.bsky.social/post/3n4iqqak7of2m">JACC</a><span class="when">bluesky · 2026-12-12</span></div>
+  <div class="ptext">Better CV prevention through collaboration. 🤝
+
+The new 2026 ACC/AHA/Multisociety Primary Prevention Guideline brings together expertise from across medical specialties to advance evidence-based, patient-centered care. https://bit.ly/3VlFDDl
+
+#cvPrev #ClinicalGuidelines</div>
+  <div class="pfoot"><span>♥ 1</span><span>↻ 1</span><span>💬 0</span></div>
+  <div class="chips"><span class="chip">Risk prediction</span><span class="chip">Other</span></div>
+</div></div>
+</section>
+
+<section id="regions">
+  <h2>By region</h2>
+  <div class="card scroll-x">
+    <table class="grid"><tr><th>Region</th><th>Other</th><th>Lp(a)</th><th>Risk prediction</th><th>Lifestyle &amp; nutrition</th><th>GLP-1 / obesity</th><th>LDL &amp; non-statins</th><th>All</th></tr>
+    <tr><td>Global</td><td><span class="heat" style="background:color-mix(in srgb, var(--accent) 44%, transparent)">2</span></td><td><span class="heat" style="background:color-mix(in srgb, var(--accent) 22%, transparent)">1</span></td><td><span class="heat" style="background:color-mix(in srgb, var(--accent) 66%, transparent)">3</span></td><td><span class="heat" style="background:color-mix(in srgb, var(--accent) 22%, transparent)">1</span></td><td>·</td><td>·</td><td><b>9</b></td></tr><tr><td>North America</td><td>·</td><td>·</td><td>·</td><td><span class="heat" style="background:color-mix(in srgb, var(--accent) 50%, transparent)">1</span></td><td><span class="heat" style="background:color-mix(in srgb, var(--accent) 50%, transparent)">1</span></td><td>·</td><td><b>4</b></td></tr><tr><td>Europe</td><td>·</td><td>·</td><td>·</td><td>·</td><td>·</td><td><span class="heat" style="background:color-mix(in srgb, var(--accent) 70%, transparent)">1</span></td><td><b>2</b></td></tr><tr><td>Latin America</td><td>·</td><td><span class="heat" style="background:color-mix(in srgb, var(--accent) 70%, transparent)">1</span></td><td>·</td><td>·</td><td>·</td><td>·</td><td><b>1</b></td></tr>
+    </table>
+    <div class="small" style="margin-top:6px">Primary topic of each post. Cell shading = share of that region's posts.</div>
+  </div>
+</section>
+
+<section id="kols">
+  <h2>Most active KOLs</h2>
+  <div class="card">
+    <div class="row"><div class="l"><b>JACC</b><br><span class="small">Global</span></div>
+    <div class="r">9 posts · 31 eng.</div></div>
+    <div class="row"><div class="l"><b>Eric Topol</b><br><span class="small">North America</span></div>
+    <div class="r">3 posts · 639 eng.</div></div>
+    <div class="row"><div class="l"><b>Kausik Ray</b><br><span class="small">Europe</span></div>
+    <div class="r">2 posts · 119 eng.</div></div>
+    <div class="row"><div class="l"><b>Raul Santos</b><br><span class="small">Latin America</span></div>
+    <div class="r">1 posts · 21 eng.</div></div>
+    <div class="row"><div class="l"><b>Erin Michos</b><br><span class="small">North America</span></div>
+    <div class="r">1 posts · 10 eng.</div></div>
+  </div>
+  <div class="small" style="margin:6px 4px">Coverage: 20 KOLs on Bluesky, 58 on LinkedIn ·
+    13 linkedin posts, 14 bluesky posts.</div>
+</section>
+
+
+<section id="archive">
+  <h2>Archive</h2>
+  <div class="card"><div class="row"><a href="/archive/2026-12-15.html">Dec 08 – Dec 15, 2026</a><span class="r">16 posts</span></div><div class="row"><a href="/archive/2026-12-08.html">Dec 01 – Dec 08, 2026</a><span class="r">33 posts</span></div><div class="row"><a href="/archive/2026-12-01.html">Nov 24 – Dec 01, 2026</a><span class="r">19 posts</span></div><div class="row"><a href="/archive/2026-11-24.html">Nov 17 – Nov 24, 2026</a><span class="r">22 posts</span></div><div class="row"><a href="/archive/2026-11-16.html">Nov 09 – Nov 16, 2026</a><span class="r">38 posts</span></div><div class="row"><a href="/archive/2026-11-09.html">Nov 02 – Nov 09, 2026</a><span class="r">82 posts</span></div></div>
+</section>
+
+
+<footer>Personal research dashboard · public posts only · tags and digest are AI-generated, check sources before relying on them.</footer>
+</div>
+</body>
+</html>
