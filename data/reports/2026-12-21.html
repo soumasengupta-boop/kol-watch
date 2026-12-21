@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Cardiology KOL Watch · Dec 14 – Dec 21, 2026</title>
+<style>
+:root{
+  --bg:#f7f6f3; --card:#fff; --ink:#1b1b1f; --muted:#6b6b73; --line:#e6e4df;
+  --accent:#b4232a; --up:#0f7b4f; --down:#9a5a00; --chip:#f0eee9; --link:#1c4f9c;
+  --radius:14px;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#111214; --card:#1a1b1f; --ink:#ececf0; --muted:#9a9aa5; --line:#2a2b31;
+         --accent:#ff6b6b; --up:#4fd19a; --down:#f0b25a; --chip:#24252b; --link:#8fb6ff; }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font:15px/1.5 -apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  padding:env(safe-area-inset-top) 0 40px}
+a{color:var(--link);text-decoration:none}
+.wrap{max-width:760px;margin:0 auto;padding:0 14px}
+header{padding:22px 2px 10px}
+.kicker{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);font-weight:700}
+h1{font-size:24px;line-height:1.2;margin:4px 0 6px;letter-spacing:-.01em}
+.meta{color:var(--muted);font-size:13px}
+nav.toc{display:flex;gap:6px;overflow-x:auto;padding:10px 0 4px;margin:0 -14px;padding-left:14px;
+  scrollbar-width:none;position:sticky;top:0;background:var(--bg);z-index:2}
+nav.toc::-webkit-scrollbar{display:none}
+nav.toc a{flex:none;font-size:13px;padding:6px 11px;border-radius:999px;background:var(--chip);color:var(--ink)}
+section{margin-top:18px}
+h2{font-size:13px;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);margin:0 2px 8px;font-weight:700}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:14px 15px}
+.card + .card{margin-top:10px}
+.headline{font-size:18px;line-height:1.35;font-weight:650;margin:0 0 4px}
+.kp{padding:10px 0;border-top:1px solid var(--line)}
+.kp:first-of-type{border-top:0;padding-top:4px}
+.kp b{display:block;font-size:15px;margin-bottom:2px}
+.kp p{margin:0;color:var(--ink)}
+.refs{margin-top:4px;font-size:12px}
+.refs a{margin-right:8px}
+ul.plain{margin:0;padding-left:18px}
+ul.plain li{margin:4px 0}
+.topic{display:grid;grid-template-columns:1fr auto;gap:2px 10px;align-items:center;padding:11px 0;border-top:1px solid var(--line)}
+.topic:first-child{border-top:0;padding-top:2px}
+.tname{font-weight:600}
+.tsub{grid-column:1/2;color:var(--muted);font-size:12.5px}
+.tright{grid-row:1/3;grid-column:2;text-align:right;color:var(--muted)}
+.share{font-variant-numeric:tabular-nums;font-weight:700;color:var(--ink);font-size:15px}
+.delta{font-size:12px;font-variant-numeric:tabular-nums}
+.up{color:var(--up)} .down{color:var(--down)}
+.spark{display:block;margin-left:auto;color:var(--muted)}
+.topic.hot .spark{color:var(--accent)}
+.badge{display:inline-block;font-size:10.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;
+  padding:1px 6px;border-radius:5px;margin-left:6px;vertical-align:2px}
+.b-hot{background:var(--accent);color:#fff}
+.b-cool{background:var(--chip);color:var(--down)}
+.b-new{background:var(--chip);color:var(--up)}
+.b-ind{background:var(--chip);color:var(--down)}
+details{margin-top:6px}
+details summary{cursor:pointer;color:var(--link);font-size:13px;list-style:none}
+details summary::-webkit-details-marker{display:none}
+.post{padding:10px 0;border-top:1px solid var(--line)}
+.post:first-child{border-top:0}
+.who{font-weight:600;font-size:14px}
+.when{color:var(--muted);font-size:12px;margin-left:6px}
+.ptext{margin:3px 0 4px;font-size:14px;white-space:pre-wrap;word-wrap:break-word}
+.pfoot{font-size:12px;color:var(--muted);display:flex;gap:10px;flex-wrap:wrap}
+.chips{display:flex;gap:5px;flex-wrap:wrap;margin-top:4px}
+.chip{font-size:11.5px;background:var(--chip);border-radius:6px;padding:1px 7px;color:var(--muted)}
+.row{display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-top:1px solid var(--line)}
+.row:first-child{border-top:0}
+.row .l{min-width:0}
+.row .r{flex:none;color:var(--muted);font-variant-numeric:tabular-nums;font-size:13px;text-align:right}
+.small{font-size:12.5px;color:var(--muted)}
+.trunc{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;display:block}
+table.grid{width:100%;border-collapse:collapse;font-size:12.5px;font-variant-numeric:tabular-nums}
+table.grid th{font-weight:600;color:var(--muted);text-align:center;padding:4px 2px;vertical-align:bottom}
+table.grid th:first-child,table.grid td:first-child{text-align:left}
+table.grid td{padding:6px 2px;text-align:center;border-top:1px solid var(--line)}
+.heat{display:inline-block;min-width:22px;border-radius:5px;padding:1px 4px}
+.scroll-x{overflow-x:auto}
+footer{margin-top:28px;color:var(--muted);font-size:12px;text-align:center}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:10px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:9px 10px}
+.stat .n{font-size:19px;font-weight:700;font-variant-numeric:tabular-nums}
+.stat .k{font-size:11.5px;color:var(--muted)}
+@media (max-width:420px){.stats{grid-template-columns:repeat(2,1fr)}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="kicker">Cardiology KOL Watch</div>
+  <h1>Dec 14 – Dec 21, 2026</h1>
+  <div class="meta">Generated Mon Dec 21, 21:46 · digest: claude-sonnet-5-5 · <a href="#archive">Archive</a></div>
+  <div class="stats">
+    <div class="stat"><div class="n">22</div><div class="k">relevant posts</div></div>
+    <div class="stat"><div class="n">6</div><div class="k">active of 91 tracked</div></div>
+    <div class="stat"><div class="n">1</div><div class="k">trials discussed</div></div>
+    <div class="stat"><div class="n">+47%</div><div class="k">volume vs prior wk</div></div>
+  </div>
+</header>
+
+<nav class="toc">
+  <a href="#digest">Digest</a><a href="#topics">Topics</a><a href="#trials">Trials</a>
+  <a href="#papers">Papers</a><a href="#debates">Debates</a><a href="#top">Top posts</a>
+  <a href="#regions">Regions</a><a href="#kols">KOLs</a>
+</nav>
+
+
+
+<section id="digest">
+  <h2>This week</h2>
+  <div class="card">
+    <p class="headline">Harlan Krumholz&#39;s JACC Editor&#39;s Page on responsible AI use in manuscript preparation drew the most cardiology-specific engagement (458 on LinkedIn), while Eric Topol&#39;s non-cardiology posts made up most of the week&#39;s volume.</p>
+    
+    <div class="kp"><b>Krumholz sets out AI rules for authors</b><p>Krumholz (JACC Editor-in-Chief) says junior authors fear AI use will be read as a failure of independent thought. His Editor&#39;s Page is the first in a series on responsible AI in publishing. He says editorial decisions at JACC do not depend on whether authors use AI, and that authors stay accountable for every claim. A follow-up post advises using AI as a second reader to flag where sample sizes, outcomes and estimates disagree, then resolving those discrepancies against the source rather than asking AI to make the numbers agree. JACC&#39;s account amplified the message.</p>
+      <div class="refs"><a href="https://www.linkedin.com/posts/harlan-krumholz-1b541111_many-authors-especially-junior-investigators-activity-7538651926821830658-cP-f">Krumholz ↗</a><a href="https://www.linkedin.com/posts/harlan-krumholz-1b541111_the-caution-from-tuesdays-jacc-journals-activity-7539432535437647874-M-OG">Krumholz ↗</a><a href="https://bsky.app/profile/jaccjournals.bsky.social/post/3n4q273ntmw2m">JACC ↗</a></div>
+    </div>
+    
+    <div class="kp"><b>AI plaque analysis and PET risk percentiles</b><p>C. Michael Gibson discusses the DECIDE Registry with Sarah Rinehart. At 90 days, adding AI-powered coronary plaque analysis to CCTA changed management in over half of patients. The post is marked as sponsored by Heartflow (industry-affiliated). JACC separately highlighted REFINE PET (n=24,820), where age- and sex-adjusted MFR percentiles captured graded risk better than a universal threshold.</p>
+      <div class="refs"><a href="https://www.linkedin.com/posts/cmichaelgibson_the-decide-registry-at-90-days-showed-that-activity-7539443625055797248-_owZ">Gibson ↗</a><a href="https://bsky.app/profile/jaccjournals.bsky.social/post/3n4q2uiqeaj2a">JACC ↗</a></div>
+    </div>
+    
+    <div class="kp"><b>Heart failure returns, led by JACC and Gibson</b><p>Gibson and Javed Butler discuss the 2026 ACC Expert Consensus Decision Pathway for HFpEF, which names SGLT2 inhibitors and nonsteroidal MRAs as core pillars. They frame it as bringing the HFrEF-style comprehensive approach to HFpEF. JACC posts covered two papers. One pooled 11 trials (n=42,213) and found the lowest death/HF hospitalization risk at hemoglobin ~14 g/dL in women and ~15 g/dL in men, above WHO anemia thresholds. The other (Schlendorf et al.) found women with HF score 7.5 points lower on KCCQ, largely linked to modifiable factors in HFrEF and largely unexplained in HFpEF.</p>
+      <div class="refs"><a href="https://www.linkedin.com/posts/cmichaelgibson_a-new-era-in-hfpef-management-the-2026-acc-activity-7539081143460143104-scLY">Gibson ↗</a><a href="https://bsky.app/profile/jaccjournals.bsky.social/post/3n4t5m5asis2m">JACC ↗</a><a href="https://bsky.app/profile/jaccjournals.bsky.social/post/3n4vpggxl7v25">JACC ↗</a></div>
+    </div>
+    
+    <div class="kp"><b>Santos on intensive LDL-C lowering and FOURIER-OLE</b><p>Raul Santos spoke at the 41st SAEM Congress (Algerian Society of Endocrinology and Metabolism) on the efficacy and safety of intensive LDL-C lowering with evolocumab. He argued that statin plus ezetimibe and PCSK9 inhibitors &#34;make the difference&#34; and that intensive reduction is safe. He cited FOURIER-OLE, the only trial named this week. LDL and non-statin posts cooled from 3 to 1.</p>
+      <div class="refs"><a href="https://www.linkedin.com/posts/raul-santos-0501733_cardiovascular-prevention-ldl-activity-7539670796823130112-r544">Santos ↗</a></div>
+    </div>
+    
+    <div class="kp"><b>Topol: skepticism toward low-value health trends</b><p>Topol shared a BMJ list of holiday items to avoid: unlicensed peptides, beef tallow, parasite cleanses and full-body MRI. He praised a Lancet &#39;Atlas of Health&#39; study of England&#39;s 57 million population before and after COVID, and shared a figure of the underlying conditions with the highest risk. Evidence &amp; trial critique rose from 2 to 5 posts.</p>
+      <div class="refs"><a href="https://bsky.app/profile/erictopol.bsky.social/post/3n4prhk6ea22c">Topol ↗</a><a href="https://www.linkedin.com/posts/eric-topol-md-b83a7317_things-not-to-have-on-your-holiday-list-activity-7538412715019698176-EE1V">Topol ↗</a><a href="https://bsky.app/profile/erictopol.bsky.social/post/3n4t6d75zq22r">Topol ↗</a></div>
+    </div>
+    
+    <div class="kp"><b>Topol&#39;s COVID, measles and microglia posts drive &#39;Other&#39;</b><p>The &#39;Other&#39; bucket (11 posts, 41.9% share) is mostly Topol. He called the PJ.2.1 variant the worst in 2 years (900 engagement, the week&#39;s top post). He also shared COVID gene-variant work, a Neuron review of brain inflammation in Long COVID, and a measles eradication piece. His pick for life-science breakthrough of the year is monocytes taking over brain microglia. Only 6 of 91 tracked KOLs posted, so these counts reflect a narrow base.</p>
+      <div class="refs"><a href="https://bsky.app/profile/erictopol.bsky.social/post/3n4sbvtk42k2v">Topol ↗</a><a href="https://bsky.app/profile/erictopol.bsky.social/post/3n4psv5b4ps2b">Topol ↗</a><a href="https://www.linkedin.com/posts/eric-topol-md-b83a7317_my-choice-for-life-science-breakthrough-of-activity-7539750894876413952-9WK6">Topol ↗</a><a href="https://bsky.app/profile/erictopol.bsky.social/post/3n4sbzixcjk2j">Topol ↗</a></div>
+    </div>
+    
+  </div>
+  
+  <div class="card"><b>Around the world</b>
+    <ul class="plain"><li><b>North America:</b> 14 posts, mostly Topol (&#39;Other&#39; 8). Krumholz and Gibson posts covered AI in publishing, HFpEF and plaque imaging.</li><li><b>Global:</b> 7 posts, mostly from JACC accounts: AI/digital health, heart failure and imaging. AHA promoted ISC27 brain health symposia.</li><li><b>Latin America:</b> 1 post: Santos on intensive LDL-C lowering and FOURIER-OLE, delivered at an Algerian congress.</li></ul></div>
+  
+  
+  <div class="card"><b>Watch next</b><ul class="plain"><li>JACC Advances Focus Issue on AI, digital health, wearables and remote monitoring: submissions due Jan. 4, 2027.</li><li>Further installments of Krumholz&#39;s JACC series on responsible AI use in publishing.</li><li>AHA Brain Health Pre-Con Symposia at ISC27 (cognitive decline prevention, neuroimaging, digital interventions).</li></ul></div>
+  
+</section>
+
+<section id="topics">
+  <h2>Topic share · 8-week trend</h2>
+  <div class="card">
+  
+    <div class="topic hot">
+      <div class="tname">Other<span class="badge b-hot">rising</span></div>
+      <div class="tright"><svg class="spark" viewBox="0 0 96 26" width="96" height="26" aria-hidden="true"><path d="M0.0,2.0 L13.7,12.3 L27.4,11.9 L41.1,13.7 L54.9,18.8 L68.6,19.4 L82.3,16.4 L96.0,7.3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="96.0" cy="7.3" r="2.4" fill="currentColor"/></svg>
+        <span class="share">41.9%</span>
+        <span class="delta up">+22.7</span></div>
+      <div class="tsub">11 posts · 3 KOLs · AHA, Topol, JACC</div>
+      <details style="grid-column:1/3"><summary>Top posts ›</summary><div class="post">
+  <div><a class="who" href="https://bsky.app/profile/erictopol.bsky.social/post/3n4sbvtk42k2v">Eric Topol</a><span class="when">bluesky · 2026-12-16</span></div>
+  <div class="ptext">It&#39;s not an Omicron event, but the PJ.2.1 variant is the worst we&#39;ve seen in 2 years and show us this virus can keep finding new ways to get into us hosts</div>
+  <div class="pfoot"><span>♥ 435</span><span>↻ 222</span><span>💬 7</span><span class="down">critical</span></div>
+  <div class="chips"><span class="chip">Other</span></div>
+</div><div class="post">
+  <div><a class="who" href="https://www.linkedin.com/posts/eric-topol-md-b83a7317_my-choice-for-life-science-breakthrough-of-activity-7539750894876413952-9WK6">Eric Topol</a><span class="when">linkedin · 2026-12-18</span></div>
+  <div class="ptext">My choice for life science breakthrough of the year. The hostile takeover of our brain immune cells (microglia) by circulating blood monocytes. How our brain ages, defying dogma. https://lnkd.in/gZviYbzN https://lnkd.in/gsz9M-DN</div>
+  <div class="pfoot"><span>♥ 224</span><span>↻ 0</span><span>💬 29</span></div>
+  <div class="chips"><span class="chip">Other</span></div>
+</div><div class="post">
+  <div><a class="who" href="https://bsky.app/profile/erictopol.bsky.social/post/3n4psv5b4ps2b">Eric Topol</a><span class="when">bluesky · 2026-12-15</span></div>
+  <div class="ptext">Brain inflammation in #LongCovid,  a review 
+@cp-neuron.bsky.social 
+ cell.com/neuron/fullt...</div>
+  <div class="pfoot"><span>♥ 159</span><span>↻ 63</span><span>💬 4</span></div>
+  <div class="chips"><span class="chip">Other</span></div>
+</div></details>
+    </div>
+  
+    <div class="topic hot">
+      <div class="tname">Evidence &amp; trial critique<span class="badge b-hot">rising</span></div>
+      <div class="tright"><svg class="spark" viewBox="0 0 96 26" width="96" height="26" aria-hidden="true"><path d="M0.0,24.0 L13.7,12.1 L27.4,22.1 L41.1,20.1 L54.9,20.0 L68.6,8.2 L82.3,17.2 L96.0,2.0" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="96.0" cy="2.0" r="2.4" fill="currentColor"/></svg>
+        <span class="share">14.2%</span>
+        <span class="delta up">+9.8</span></div>
+      <div class="tsub">5 posts · 4 KOLs · Topol, Krumholz, JACC +1</div>
+      <details style="grid-column:1/3"><summary>Top posts ›</summary><div class="post">
+  <div><a class="who" href="https://www.linkedin.com/posts/harlan-krumholz-1b541111_many-authors-especially-junior-investigators-activity-7538651926821830658-cP-f">Harlan Krumholz</a><span class="when">linkedin · 2026-12-15</span></div>
+  <div class="ptext">Many authors, especially junior investigators, tell me they are afraid to use AI. They fear it will be read as a failure of independent thought, that admitting it will invite stigma, and they&#39;re unsure what the journal expects. My Editor&#39;s Page in JACC today, the first in a series on responsible AI use in...</div>
+  <div class="pfoot"><span>♥ 392</span><span>↻ 0</span><span>💬 22</span></div>
+  <div class="chips"><span class="chip">Evidence &amp; trial critique</span><span class="chip">AI &amp; digital health</span></div>
+</div><div class="post">
+  <div><a class="who" href="https://www.linkedin.com/posts/eric-topol-md-b83a7317_things-not-to-have-on-your-holiday-list-activity-7538412715019698176-EE1V">Eric Topol</a><span class="when">linkedin · 2026-12-15</span></div>
+  <div class="ptext">Things not to have on your holiday list, from BMJ —Peptides (unlicensed) —Beef tallow —Parasite cleanses —Full body MRI https://lnkd.in/ge6QvfsR</div>
+  <div class="pfoot"><span>♥ 122</span><span>↻ 0</span><span>💬 16</span></div>
+  <div class="chips"><span class="chip">Lifestyle &amp; nutrition</span><span class="chip">Evidence &amp; trial critique</span></div>
+</div><div class="post">
+  <div><a class="who" href="https://www.linkedin.com/posts/harlan-krumholz-1b541111_the-caution-from-tuesdays-jacc-journals-activity-7539432535437647874-M-OG">Harlan Krumholz</a><span class="when">linkedin · 2026-12-17</span></div>
+  <div class="ptext">The caution from Tuesday&#39;s JACC Journals Editor&#39;s Page that I most want authors to hear. AI is a good second reader for a manuscript. Give it the abstract, text, tables, figures, and supplement, and ask it to find where the sample sizes, outcomes, and estimates disagree. Then do not ask it to make the numbers...</div>
+  <div class="pfoot"><span>♥ 73</span><span>↻ 0</span><span>💬 3</span></div>
+  <div class="chips"><span class="chip">Evidence &amp; trial critique</span><span class="chip">AI &amp; digital health</span></div>
+</div></details>
+    </div>
+  
+    <div class="topic">
+      <div class="tname">AI &amp; digital health</div>
+      <div class="tright"><svg class="spark" viewBox="0 0 96 26" width="96" height="26" aria-hidden="true"><path d="M0.0,24.0 L13.7,12.1 L27.4,8.2 L41.1,23.5 L54.9,24.0 L68.6,2.0 L82.3,13.2 L96.0,12.0" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="96.0" cy="12.0" r="2.4" fill="currentColor"/></svg>
+        <span class="share">9.7%</span>
+        <span class="delta up">+1.0</span></div>
+      <div class="tsub">5 posts · 3 KOLs · Gibson, Krumholz, JACC</div>
+      <details style="grid-column:1/3"><summary>Top posts ›</summary><div class="post">
+  <div><a class="who" href="https://www.linkedin.com/posts/harlan-krumholz-1b541111_many-authors-especially-junior-investigators-activity-7538651926821830658-cP-f">Harlan Krumholz</a><span class="when">linkedin · 2026-12-15</span></div>
+  <div class="ptext">Many authors, especially junior investigators, tell me they are afraid to use AI. They fear it will be read as a failure of independent thought, that admitting it will invite stigma, and they&#39;re unsure what the journal expects. My Editor&#39;s Page in JACC today, the first in a series on responsible AI use in...</div>
+  <div class="pfoot"><span>♥ 392</span><span>↻ 0</span><span>💬 22</span></div>
+  <div class="chips"><span class="chip">Evidence &amp; trial critique</span><span class="chip">AI &amp; digital health</span></div>
+</div><div class="post">
+  <div><a class="who" href="https://www.linkedin.com/posts/harlan-krumholz-1b541111_the-caution-from-tuesdays-jacc-journals-activity-7539432535437647874-M-OG">Harlan Krumholz</a><span class="when">linkedin · 2026-12-17</span></div>
+  <div class="ptext">The caution from Tuesday&#39;s JACC Journals Editor&#39;s Page that I most want authors to hear. AI is a good second reader for a manuscript. Give it the abstract, text, tables, figures, and supplement, and ask it to find where the sample sizes, outcomes, and estimates disagree. Then do not ask it to make the numbers...</div>
+  <div class="pfoot"><span>♥ 73</span><span>↻ 0</span><span>💬 3</span></div>
+  <div class="chips"><span class="chip">Evidence &amp; trial critique</span><span class="chip">AI &amp; digital health</span></div>
+</div><div class="post">
+  <div><a class="who" href="https://www.linkedin.com/posts/cmichaelgibson_the-decide-registry-at-90-days-showed-that-activity-7539443625055797248-_owZ">C. Michael Gibson</a><span class="when">linkedin · 2026-12-17</span></div>
+  <div class="ptext">The DECIDE Registry at 90 days showed that adding AI-powered coronary plaque analysis to CCTA led clinicians to change management in over half of patients. Dr. Sarah Rinehart and I discuss what these findings mean for the future of CAD management and personalized preventive care. Watch video here:...</div>
+  <div class="pfoot"><span>♥ 56</span><span>↻ 0</span><span>💬 0</span></div>
+  <div class="chips"><span class="chip">CAC, CCTA &amp; plaque</span><span class="chip">AI &amp; digital health</span></div>
+</div></details>
+    </div>
+  
+    <div class="topic">
+      <div class="tname">Lifestyle &amp; nutrition</div>
+      <div class="tright"><svg class="spark" viewBox="0 0 96 26" width="96" height="26" aria-hidden="true"><path d="M0.0,2.0 L13.7,14.2 L27.4,24.0 L41.1,8.0 L54.9,8.6 L68.6,2.8 L82.3,17.0 L96.0,9.2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="96.0" cy="9.2" r="2.4" fill="currentColor"/></svg>
+        <span class="share">7.4%</span>
+        <span class="delta up">+4.0</span></div>
+      <div class="tsub">2 posts · 1 KOLs · Topol</div>
+      <details style="grid-column:1/3"><summary>Top posts ›</summary><div class="post">
+  <div><a class="who" href="https://bsky.app/profile/erictopol.bsky.social/post/3n4prhk6ea22c">Eric Topol</a><span class="when">bluesky · 2026-12-15</span></div>
+  <div class="ptext">Things not to have on your holiday list, from 
+@bmj.com 
+ 
+—Peptides (unlicensed)
+—Beef tallow
+—Parasite cleanses
+—Full body MRI
+bmj.com/content/395/...</div>
+  <div class="pfoot"><span>♥ 162</span><span>↻ 46</span><span>💬 8</span><span class="down">critical</span></div>
+  <div class="chips"><span class="chip">Other</span><span class="chip">Lifestyle &amp; nutrition</span></div>
+</div><div class="post">
+  <div><a class="who" href="https://www.linkedin.com/posts/eric-topol-md-b83a7317_things-not-to-have-on-your-holiday-list-activity-7538412715019698176-EE1V">Eric Topol</a><span class="when">linkedin · 2026-12-15</span></div>
+  <div class="ptext">Things not to have on your holiday list, from BMJ —Peptides (unlicensed) —Beef tallow —Parasite cleanses —Full body MRI https://lnkd.in/ge6QvfsR</div>
+  <div class="pfoot"><span>♥ 122</span><span>↻ 0</span><span>💬 16</span></div>
+  <div class="chips"><span class="chip">Lifestyle &amp; nutrition</span><span class="chip">Evidence &amp; trial critique</span></div>
+</div></details>
+    </div>
+  
+    <div class="topic">
+      <div class="tname">Risk prediction<span class="badge b-cool">cooling</span></div>
+      <div class="tright"><svg class="spark" viewBox="0 0 96 26" width="96" height="26" aria-hidden="true"><path d="M0.0,24.0 L13.7,23.1 L27.4,14.3 L41.1,24.0 L54.9,2.0 L68.6,20.3 L82.3,13.3 L96.0,18.0" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="96.0" cy="18.0" r="2.4" fill="currentColor"/></svg>
+        <span class="share">6.5%</span>
+        <span class="delta down">-5.0</span></div>
+      <div class="tsub">3 posts · 2 KOLs · Topol, JACC</div>
+      <details style="grid-column:1/3"><summary>Top posts ›</summary><div class="post">
+  <div><a class="who" href="https://bsky.app/profile/erictopol.bsky.social/post/3n4t6d75zq22r">Eric Topol</a><span class="when">bluesky · 2026-12-16</span></div>
+  <div class="ptext">Extraordinary &#34;Atlas of Health&#34; study on the whole 57 million population of England before Covid and subsequent impact on health @thelancet.com 
+ 
+Figure below of the underlying conditions with highest risk 
+thelancet.com/journals/lan...</div>
+  <div class="pfoot"><span>♥ 144</span><span>↻ 58</span><span>💬 4</span></div>
+  <div class="chips"><span class="chip">Risk prediction</span><span class="chip">Global CV health</span></div>
+</div><div class="post">
+  <div><a class="who" href="https://bsky.app/profile/jaccjournals.bsky.social/post/3n4q2uiqeaj2a">JACC</a><span class="when">bluesky · 2026-12-15</span></div>
+  <div class="ptext">Same MFR. Different patient. Different risk. In REFINE PET (n=24,820), age- and sex-adjusted MFR percentiles captured graded risk outperforming a universal threshold.  
+
+Now in #JACC: https://bit.ly/4Ac3hQU
+
+#CardioSky</div>
+  <div class="pfoot"><span>♥ 1</span><span>↻ 0</span><span>💬 0</span></div>
+  <div class="chips"><span class="chip">CAC, CCTA &amp; plaque</span><span class="chip">Risk prediction</span></div>
+</div><div class="post">
+  <div><a class="who" href="https://bsky.app/profile/jaccjournals.bsky.social/post/3n4t5m5asis2m">JACC</a><span class="when">bluesky · 2026-12-16</span></div>
+  <div class="ptext">Is normal hemoglobin reassuring in HF? Across 11 trials (n=42,213), risk of death and HF hospitalization was lowest at ~14 g/dL in women and ~15 g/dL in men: ABOVE WHO anemia thresholds.  Now in #JACC: https://bit.ly/4D0MGC6 
+
+#Anemia #HFOutcomes</div>
+  <div class="pfoot"><span>♥ 1</span><span>↻ 0</span><span>💬 0</span></div>
+  <div class="chips"><span class="chip">Heart failure</span><span class="chip">Risk prediction</span></div>
+</div></details>
+    </div>
+  
+    <div class="topic hot">
+      <div class="tname">Heart failure<span class="badge b-hot">rising</span></div>
+      <div class="tright"><svg class="spark" viewBox="0 0 96 26" width="96" height="26" aria-hidden="true"><path d="M0.0,24.0 L13.7,17.9 L27.4,8.1 L41.1,24.0 L54.9,4.2 L68.6,14.3 L82.3,24.0 L96.0,2.0" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="96.0" cy="2.0" r="2.4" fill="currentColor"/></svg>
+        <span class="share">6.1%</span>
+        <span class="delta up">+6.1</span></div>
+      <div class="tsub">3 posts · 2 KOLs · Gibson, JACC</div>
+      <details style="grid-column:1/3"><summary>Top posts ›</summary><div class="post">
+  <div><a class="who" href="https://www.linkedin.com/posts/cmichaelgibson_a-new-era-in-hfpef-management-the-2026-acc-activity-7539081143460143104-scLY">C. Michael Gibson</a><span class="when">linkedin · 2026-12-16</span></div>
+  <div class="ptext">A New Era in HFpEF Management. The 2026 ACC Expert Consensus Decision Pathway highlights SGLT2 inhibitors and nonsteroidal MRAs as core pillars of care. Dr. Javed Butler and I discuss how this evolving treatment paradigm can help bring the same comprehensive approach to HFpEF management that has transformed HFrEF...</div>
+  <div class="pfoot"><span>♥ 55</span><span>↻ 0</span><span>💬 0</span></div>
+  <div class="chips"><span class="chip">Heart failure</span><span class="chip">CKM, diabetes &amp; kidney</span></div>
+</div><div class="post">
+  <div><a class="who" href="https://bsky.app/profile/jaccjournals.bsky.social/post/3n4t5m5asis2m">JACC</a><span class="when">bluesky · 2026-12-16</span></div>
+  <div class="ptext">Is normal hemoglobin reassuring in HF? Across 11 trials (n=42,213), risk of death and HF hospitalization was lowest at ~14 g/dL in women and ~15 g/dL in men: ABOVE WHO anemia thresholds.  Now in #JACC: https://bit.ly/4D0MGC6 
+
+#Anemia #HFOutcomes</div>
+  <div class="pfoot"><span>♥ 1</span><span>↻ 0</span><span>💬 0</span></div>
+  <div class="chips"><span class="chip">Heart failure</span><span class="chip">Risk prediction</span></div>
+</div><div class="post">
+  <div><a class="who" href="https://bsky.app/profile/jaccjournals.bsky.social/post/3n4vpggxl7v25">JACC</a><span class="when">bluesky · 2026-12-18</span></div>
+  <div class="ptext">Why do women with heart failure report worse health status than men? In #JACC, Schlendorf et al. find women score 7.5 points lower on the KCCQ: largely linked to modifiable factors in HFrEF, largely unexplained in HFpEF. https://bit.ly/4jVeoYe
+
+#CardioSky</div>
+  <div class="pfoot"><span>♥ 0</span><span>↻ 0</span><span>💬 0</span></div>
+  <div class="chips"><span class="chip">Heart failure</span><span class="chip">Women&#39;s heart &amp; equity</span></div>
+</div></details>
+    </div>
+  
+    <div class="topic">
+      <div class="tname">CAC, CCTA &amp; plaque</div>
+      <div class="tright"><svg class="spark" viewBox="0 0 96 26" width="96" height="26" aria-hidden="true"><path d="M0.0,21.0 L13.7,17.0 L27.4,14.2 L41.1,11.4 L54.9,12.5 L68.6,2.0 L82.3,24.0 L96.0,11.6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="96.0" cy="11.6" r="2.4" fill="currentColor"/></svg>
+        <span class="share">5.3%</span>
+        <span class="delta up">+5.3</span></div>
+      <div class="tsub">2 posts · 2 KOLs · Gibson, JACC</div>
+      <details style="grid-column:1/3"><summary>Top posts ›</summary><div class="post">
+  <div><a class="who" href="https://www.linkedin.com/posts/cmichaelgibson_the-decide-registry-at-90-days-showed-that-activity-7539443625055797248-_owZ">C. Michael Gibson</a><span class="when">linkedin · 2026-12-17</span></div>
+  <div class="ptext">The DECIDE Registry at 90 days showed that adding AI-powered coronary plaque analysis to CCTA led clinicians to change management in over half of patients. Dr. Sarah Rinehart and I discuss what these findings mean for the future of CAD management and personalized preventive care. Watch video here:...</div>
+  <div class="pfoot"><span>♥ 56</span><span>↻ 0</span><span>💬 0</span></div>
+  <div class="chips"><span class="chip">CAC, CCTA &amp; plaque</span><span class="chip">AI &amp; digital health</span></div>
+</div><div class="post">
+  <div><a class="who" href="https://bsky.app/profile/jaccjournals.bsky.social/post/3n4q2uiqeaj2a">JACC</a><span class="when">bluesky · 2026-12-15</span></div>
+  <div class="ptext">Same MFR. Different patient. Different risk. In REFINE PET (n=24,820), age- and sex-adjusted MFR percentiles captured graded risk outperforming a universal threshold.  
+
+Now in #JACC: https://bit.ly/4Ac3hQU
+
+#CardioSky</div>
+  <div class="pfoot"><span>♥ 1</span><span>↻ 0</span><span>💬 0</span></div>
+  <div class="chips"><span class="chip">CAC, CCTA &amp; plaque</span><span class="chip">Risk prediction</span></div>
+</div></details>
+    </div>
+  
+    <div class="topic">
+      <div class="tname">LDL &amp; non-statins<span class="badge b-cool">cooling</span></div>
+      <div class="tright"><svg class="spark" viewBox="0 0 96 26" width="96" height="26" aria-hidden="true"><path d="M0.0,7.9 L13.7,14.9 L27.4,18.8 L41.1,2.0 L54.9,9.4 L68.6,10.6 L82.3,11.5 L96.0,20.1" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="96.0" cy="20.1" r="2.4" fill="currentColor"/></svg>
+        <span class="share">3.1%</span>
+        <span class="delta down">-6.9</span></div>
+      <div class="tsub">1 posts · 1 KOLs · Santos</div>
+      <details style="grid-column:1/3"><summary>Top posts ›</summary><div class="post">
+  <div><a class="who" href="https://www.linkedin.com/posts/raul-santos-0501733_cardiovascular-prevention-ldl-activity-7539670796823130112-r544">Raul Santos</a><span class="when">linkedin · 2026-12-18</span></div>
+  <div class="ptext">I&#39;m honoured to have participated in the 41st Congrès National SAEM, hosted by the Algerian Society of Endocrinology and Metabolism. I had the opportunity to discuss the efficacy and safety of intensive LDL-C lowering with evolocumab. The statin and ezetimibe combination and PCSK9 inhibitors make the difference,...</div>
+  <div class="pfoot"><span>♥ 18</span><span>↻ 0</span><span>💬 0</span></div>
+  <div class="chips"><span class="chip">FOURIER-OLE</span><span class="chip">LDL &amp; non-statins</span><span class="chip">Evidence &amp; trial critique</span></div>
+</div></details>
+    </div>
+  
+    <div class="topic">
+      <div class="tname">Global CV health</div>
+      <div class="tright"><svg class="spark" viewBox="0 0 96 26" width="96" height="26" aria-hidden="true"><path d="M0.0,18.0 L13.7,18.3 L27.4,7.7 L41.1,17.4 L54.9,6.9 L68.6,2.0 L82.3,24.0 L96.0,16.6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="96.0" cy="16.6" r="2.4" fill="currentColor"/></svg>
+        <span class="share">2.6%</span>
+        <span class="delta up">+2.6</span></div>
+      <div class="tsub">1 posts · 1 KOLs · Topol</div>
+      <details style="grid-column:1/3"><summary>Top posts ›</summary><div class="post">
+  <div><a class="who" href="https://bsky.app/profile/erictopol.bsky.social/post/3n4t6d75zq22r">Eric Topol</a><span class="when">bluesky · 2026-12-16</span></div>
+  <div class="ptext">Extraordinary &#34;Atlas of Health&#34; study on the whole 57 million population of England before Covid and subsequent impact on health @thelancet.com 
+ 
+Figure below of the underlying conditions with highest risk 
+thelancet.com/journals/lan...</div>
+  <div class="pfoot"><span>♥ 144</span><span>↻ 58</span><span>💬 4</span></div>
+  <div class="chips"><span class="chip">Risk prediction</span><span class="chip">Global CV health</span></div>
+</div></details>
+    </div>
+  
+    <div class="topic">
+      <div class="tname">CKM, diabetes &amp; kidney</div>
+      <div class="tright"><svg class="spark" viewBox="0 0 96 26" width="96" height="26" aria-hidden="true"><path d="M0.0,24.0 L13.7,19.8 L27.4,19.2 L41.1,2.0 L54.9,15.8 L68.6,15.5 L82.3,7.1 L96.0,18.4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="96.0" cy="18.4" r="2.4" fill="currentColor"/></svg>
+        <span class="share">2.0%</span>
+        <span class="delta down">-4.0</span></div>
+      <div class="tsub">1 posts · 1 KOLs · Gibson</div>
+      <details style="grid-column:1/3"><summary>Top posts ›</summary><div class="post">
+  <div><a class="who" href="https://www.linkedin.com/posts/cmichaelgibson_a-new-era-in-hfpef-management-the-2026-acc-activity-7539081143460143104-scLY">C. Michael Gibson</a><span class="when">linkedin · 2026-12-16</span></div>
+  <div class="ptext">A New Era in HFpEF Management. The 2026 ACC Expert Consensus Decision Pathway highlights SGLT2 inhibitors and nonsteroidal MRAs as core pillars of care. Dr. Javed Butler and I discuss how this evolving treatment paradigm can help bring the same comprehensive approach to HFpEF management that has transformed HFrEF...</div>
+  <div class="pfoot"><span>♥ 55</span><span>↻ 0</span><span>💬 0</span></div>
+  <div class="chips"><span class="chip">Heart failure</span><span class="chip">CKM, diabetes &amp; kidney</span></div>
+</div></details>
+    </div>
+  
+    <div class="topic">
+      <div class="tname">Interventional &amp; physiology</div>
+      <div class="tright"><svg class="spark" viewBox="0 0 96 26" width="96" height="26" aria-hidden="true"><path d="M0.0,2.0 L13.7,10.7 L27.4,15.5 L41.1,4.0 L54.9,24.0 L68.6,21.5 L82.3,16.2 L96.0,22.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="96.0" cy="22.5" r="2.4" fill="currentColor"/></svg>
+        <span class="share">0.8%</span>
+        <span class="delta down">-3.4</span></div>
+      <div class="tsub">1 posts · 1 KOLs · JACC</div>
+      <details style="grid-column:1/3"><summary>Top posts ›</summary><div class="post">
+  <div><a class="who" href="https://bsky.app/profile/jaccjournals.bsky.social/post/3n4uu76pnzf2h">JACC</a><span class="when">bluesky · 2026-12-17</span></div>
+  <div class="ptext">🆕 New in #JACC: An ACC Scientific Statement reviews pharmacologic management of acute #cvMI, from reperfusion through secondary prevention, highlighting evidence-based therapies, individualized treatment and gaps for future research.
+
+Read more: https://bit.ly/4BFSXlj 
+
+#CardioSky
+
+</div>
+  <div class="pfoot"><span>♥ 0</span><span>↻ 1</span><span>💬 0</span></div>
+  <div class="chips"><span class="chip">Other</span><span class="chip">Interventional &amp; physiology</span></div>
+</div></details>
+    </div>
+  
+    <div class="topic">
+      <div class="tname">Women&#39;s heart &amp; equity</div>
+      <div class="tright"><svg class="spark" viewBox="0 0 96 26" width="96" height="26" aria-hidden="true"><path d="M0.0,24.0 L13.7,14.7 L27.4,7.9 L41.1,9.3 L54.9,24.0 L68.6,13.0 L82.3,2.0 L96.0,23.0" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="96.0" cy="23.0" r="2.4" fill="currentColor"/></svg>
+        <span class="share">0.4%</span>
+        <span class="delta down">-8.6</span></div>
+      <div class="tsub">1 posts · 1 KOLs · JACC</div>
+      <details style="grid-column:1/3"><summary>Top posts ›</summary><div class="post">
+  <div><a class="who" href="https://bsky.app/profile/jaccjournals.bsky.social/post/3n4vpggxl7v25">JACC</a><span class="when">bluesky · 2026-12-18</span></div>
+  <div class="ptext">Why do women with heart failure report worse health status than men? In #JACC, Schlendorf et al. find women score 7.5 points lower on the KCCQ: largely linked to modifiable factors in HFrEF, largely unexplained in HFpEF. https://bit.ly/4jVeoYe
+
+#CardioSky</div>
+  <div class="pfoot"><span>♥ 0</span><span>↻ 0</span><span>💬 0</span></div>
+  <div class="chips"><span class="chip">Heart failure</span><span class="chip">Women&#39;s heart &amp; equity</span></div>
+</div></details>
+    </div>
+  
+  </div>
+  <div class="small" style="margin:6px 4px">Share = engagement-weighted fraction of the week's relevant posts. Δ in percentage points vs prior week.</div>
+</section>
+
+<section id="trials">
+  <h2>Trials in the conversation</h2>
+  <div class="card">
+  
+    <div class="row"><div class="l"><b>FOURIER-OLE</b><span class="badge b-new">new</span>
+      <span class="small trunc">Santos</span></div>
+      <div class="r">1 posts<br>1 KOLs</div></div>
+  
+  </div>
+</section>
+
+<section id="papers">
+  <h2>Most-shared papers & sources</h2>
+  <div class="card">
+  
+    <div class="row"><div class="l"><a class="trunc" href="https://bmj.com/content/395/bmj-2026-101636">bmj.com › bmj-2026-101636</a>
+      <span class="small">Shares BMJ list of holiday items to avoid: unlicensed peptides, beef tallow, parasite cleanses, full-body MRI.</span></div>
+      <div class="r">1 KOL</div></div>
+  
+    <div class="row"><div class="l"><a class="trunc" href="https://thelancet.com/journals/lancet/article/PIIS0140-6736(26)01478-9/fulltext">thelancet.com › fulltext</a>
+      <span class="small">Praises a Lancet Atlas of Health study of England&#39;s 57 million population before and after COVID.</span></div>
+      <div class="r">1 KOL</div></div>
+  
+    <div class="row"><div class="l"><a class="trunc" href="https://www.nature.com/articles/d41586-026-04033-8">nature.com › d41586-026-04033-8</a>
+      <span class="small">Topol shares a Nature piece calling for global measles eradication; notes elimination is more realistic given R0.</span></div>
+      <div class="r">1 KOL</div></div>
+  
+    <div class="row"><div class="l"><a class="trunc" href="https://www.nature.com/articles/s41564-026-02515-z">nature.com › s41564-026-02515-z</a>
+      <span class="small">Shares a Nature Microbiology study on gene variants that protect against or increase severe COVID risk.</span></div>
+      <div class="r">1 KOL</div></div>
+  
+  </div>
+</section>
+
+<section id="debates">
+  <h2>Debates & pushback</h2>
+  <div class="card"><ul class="plain"><li>Measles: a Nature piece calls for global eradication. Topol notes only smallpox has ever been eradicated and, given measles R0 of 12-18, says restoring elimination is the realistic aim.</li><li>AI in authorship: Krumholz acknowledges junior authors&#39; fear of stigma and says JACC decisions don&#39;t depend on AI use. He also warns authors not to let AI reconcile discrepant numbers, and to stay accountable for every claim.</li></ul></div>
+  <div class="card"><div class="post">
+  <div><a class="who" href="https://bsky.app/profile/erictopol.bsky.social/post/3n4sbvtk42k2v">Eric Topol</a><span class="when">bluesky · 2026-12-16</span></div>
+  <div class="ptext">It&#39;s not an Omicron event, but the PJ.2.1 variant is the worst we&#39;ve seen in 2 years and show us this virus can keep finding new ways to get into us hosts</div>
+  <div class="pfoot"><span>♥ 435</span><span>↻ 222</span><span>💬 7</span><span class="down">critical</span></div>
+  <div class="chips"><span class="chip">Other</span></div>
+</div><div class="post">
+  <div><a class="who" href="https://bsky.app/profile/erictopol.bsky.social/post/3n4prhk6ea22c">Eric Topol</a><span class="when">bluesky · 2026-12-15</span></div>
+  <div class="ptext">Things not to have on your holiday list, from 
+@bmj.com 
+ 
+—Peptides (unlicensed)
+—Beef tallow
+—Parasite cleanses
+—Full body MRI
+bmj.com/content/395/...</div>
+  <div class="pfoot"><span>♥ 162</span><span>↻ 46</span><span>💬 8</span><span class="down">critical</span></div>
+  <div class="chips"><span class="chip">Other</span><span class="chip">Lifestyle &amp; nutrition</span></div>
+</div></div>
+</section>
+
+<section id="top">
+  <h2>Highest-engagement posts</h2>
+  <div class="card"><div class="post">
+  <div><a class="who" href="https://bsky.app/profile/erictopol.bsky.social/post/3n4sbvtk42k2v">Eric Topol</a><span class="when">bluesky · 2026-12-16</span></div>
+  <div class="ptext">It&#39;s not an Omicron event, but the PJ.2.1 variant is the worst we&#39;ve seen in 2 years and show us this virus can keep finding new ways to get into us hosts</div>
+  <div class="pfoot"><span>♥ 435</span><span>↻ 222</span><span>💬 7</span><span class="down">critical</span></div>
+  <div class="chips"><span class="chip">Other</span></div>
+</div><div class="post">
+  <div><a class="who" href="https://www.linkedin.com/posts/harlan-krumholz-1b541111_many-authors-especially-junior-investigators-activity-7538651926821830658-cP-f">Harlan Krumholz</a><span class="when">linkedin · 2026-12-15</span></div>
+  <div class="ptext">Many authors, especially junior investigators, tell me they are afraid to use AI. They fear it will be read as a failure of independent thought, that admitting it will invite stigma, and they&#39;re unsure what the journal expects. My Editor&#39;s Page in JACC today, the first in a series on responsible AI use in...</div>
+  <div class="pfoot"><span>♥ 392</span><span>↻ 0</span><span>💬 22</span></div>
+  <div class="chips"><span class="chip">Evidence &amp; trial critique</span><span class="chip">AI &amp; digital health</span></div>
+</div><div class="post">
+  <div><a class="who" href="https://www.linkedin.com/posts/eric-topol-md-b83a7317_my-choice-for-life-science-breakthrough-of-activity-7539750894876413952-9WK6">Eric Topol</a><span class="when">linkedin · 2026-12-18</span></div>
+  <div class="ptext">My choice for life science breakthrough of the year. The hostile takeover of our brain immune cells (microglia) by circulating blood monocytes. How our brain ages, defying dogma. https://lnkd.in/gZviYbzN https://lnkd.in/gsz9M-DN</div>
+  <div class="pfoot"><span>♥ 224</span><span>↻ 0</span><span>💬 29</span></div>
+  <div class="chips"><span class="chip">Other</span></div>
+</div><div class="post">
+  <div><a class="who" href="https://bsky.app/profile/erictopol.bsky.social/post/3n4psv5b4ps2b">Eric Topol</a><span class="when">bluesky · 2026-12-15</span></div>
+  <div class="ptext">Brain inflammation in #LongCovid,  a review 
+@cp-neuron.bsky.social 
+ cell.com/neuron/fullt...</div>
+  <div class="pfoot"><span>♥ 159</span><span>↻ 63</span><span>💬 4</span></div>
+  <div class="chips"><span class="chip">Other</span></div>
+</div><div class="post">
+  <div><a class="who" href="https://bsky.app/profile/erictopol.bsky.social/post/3n4prhk6ea22c">Eric Topol</a><span class="when">bluesky · 2026-12-15</span></div>
+  <div class="ptext">Things not to have on your holiday list, from 
+@bmj.com 
+ 
+—Peptides (unlicensed)
+—Beef tallow
+—Parasite cleanses
+—Full body MRI
+bmj.com/content/395/...</div>
+  <div class="pfoot"><span>♥ 162</span><span>↻ 46</span><span>💬 8</span><span class="down">critical</span></div>
+  <div class="chips"><span class="chip">Other</span><span class="chip">Lifestyle &amp; nutrition</span></div>
+</div><div class="post">
+  <div><a class="who" href="https://bsky.app/profile/erictopol.bsky.social/post/3n4t6d75zq22r">Eric Topol</a><span class="when">bluesky · 2026-12-16</span></div>
+  <div class="ptext">Extraordinary &#34;Atlas of Health&#34; study on the whole 57 million population of England before Covid and subsequent impact on health @thelancet.com 
+ 
+Figure below of the underlying conditions with highest risk 
+thelancet.com/journals/lan...</div>
+  <div class="pfoot"><span>♥ 144</span><span>↻ 58</span><span>💬 4</span></div>
+  <div class="chips"><span class="chip">Risk prediction</span><span class="chip">Global CV health</span></div>
+</div><div class="post">
+  <div><a class="who" href="https://bsky.app/profile/erictopol.bsky.social/post/3n526ydq2wc2h">Eric Topol</a><span class="when">bluesky · 2026-12-19</span></div>
+  <div class="ptext">This @nature.com piece calls for global eradication of measles. To put this in perspective, there has only been one human disease ever eradicated—smallpox. Realistically, the best we can aspire to, given measles R0 of 12-18, is to get elimination restored. www.nature.com/articles/d41...</div>
+  <div class="pfoot"><span>♥ 147</span><span>↻ 56</span><span>💬 4</span></div>
+  <div class="chips"><span class="chip">Other</span></div>
+</div><div class="post">
+  <div><a class="who" href="https://bsky.app/profile/erictopol.bsky.social/post/3n4xjykflxs2a">Eric Topol</a><span class="when">bluesky · 2026-12-18</span></div>
+  <div class="ptext">My choice for life science breakthrough of the year.
+The hostile takeover of our brain immune cells (microglia) by circulating blood monocytes. How our brain ages, very differently than existing dogma.
+In conversation with Julia Belk and Nathan Zemke, the lead authors + my summary post. Links below</div>
+  <div class="pfoot"><span>♥ 136</span><span>↻ 52</span><span>💬 2</span></div>
+  <div class="chips"><span class="chip">Other</span></div>
+</div><div class="post">
+  <div><a class="who" href="https://bsky.app/profile/erictopol.bsky.social/post/3n4sbzixcjk2j">Eric Topol</a><span class="when">bluesky · 2026-12-16</span></div>
+  <div class="ptext">Continued discovery of gene variants that either protect us from, or make us more susceptible to, severe Covid 
+www.nature.com/articles/s41...</div>
+  <div class="pfoot"><span>♥ 112</span><span>↻ 31</span><span>💬 2</span></div>
+  <div class="chips"><span class="chip">Other</span></div>
+</div><div class="post">
+  <div><a class="who" href="https://www.linkedin.com/posts/eric-topol-md-b83a7317_things-not-to-have-on-your-holiday-list-activity-7538412715019698176-EE1V">Eric Topol</a><span class="when">linkedin · 2026-12-15</span></div>
+  <div class="ptext">Things not to have on your holiday list, from BMJ —Peptides (unlicensed) —Beef tallow —Parasite cleanses —Full body MRI https://lnkd.in/ge6QvfsR</div>
+  <div class="pfoot"><span>♥ 122</span><span>↻ 0</span><span>💬 16</span></div>
+  <div class="chips"><span class="chip">Lifestyle &amp; nutrition</span><span class="chip">Evidence &amp; trial critique</span></div>
+</div><div class="post">
+  <div><a class="who" href="https://www.linkedin.com/posts/harlan-krumholz-1b541111_the-caution-from-tuesdays-jacc-journals-activity-7539432535437647874-M-OG">Harlan Krumholz</a><span class="when">linkedin · 2026-12-17</span></div>
+  <div class="ptext">The caution from Tuesday&#39;s JACC Journals Editor&#39;s Page that I most want authors to hear. AI is a good second reader for a manuscript. Give it the abstract, text, tables, figures, and supplement, and ask it to find where the sample sizes, outcomes, and estimates disagree. Then do not ask it to make the numbers...</div>
+  <div class="pfoot"><span>♥ 73</span><span>↻ 0</span><span>💬 3</span></div>
+  <div class="chips"><span class="chip">Evidence &amp; trial critique</span><span class="chip">AI &amp; digital health</span></div>
+</div><div class="post">
+  <div><a class="who" href="https://www.linkedin.com/posts/cmichaelgibson_the-decide-registry-at-90-days-showed-that-activity-7539443625055797248-_owZ">C. Michael Gibson</a><span class="when">linkedin · 2026-12-17</span></div>
+  <div class="ptext">The DECIDE Registry at 90 days showed that adding AI-powered coronary plaque analysis to CCTA led clinicians to change management in over half of patients. Dr. Sarah Rinehart and I discuss what these findings mean for the future of CAD management and personalized preventive care. Watch video here:...</div>
+  <div class="pfoot"><span>♥ 56</span><span>↻ 0</span><span>💬 0</span></div>
+  <div class="chips"><span class="chip">CAC, CCTA &amp; plaque</span><span class="chip">AI &amp; digital health</span></div>
+</div></div>
+</section>
+
+<section id="regions">
+  <h2>By region</h2>
+  <div class="card scroll-x">
+    <table class="grid"><tr><th>Region</th><th>Other</th><th>Evidence &amp; trial critique</th><th>AI &amp; digital health</th><th>Lifestyle &amp; nutrition</th><th>Risk prediction</th><th>Heart failure</th><th>All</th></tr>
+    <tr><td>North America</td><td><span class="heat" style="background:color-mix(in srgb, var(--accent) 70%, transparent)">8</span></td><td><span class="heat" style="background:color-mix(in srgb, var(--accent) 28%, transparent)">2</span></td><td>·</td><td><span class="heat" style="background:color-mix(in srgb, var(--accent) 14%, transparent)">1</span></td><td><span class="heat" style="background:color-mix(in srgb, var(--accent) 14%, transparent)">1</span></td><td><span class="heat" style="background:color-mix(in srgb, var(--accent) 14%, transparent)">1</span></td><td><b>14</b></td></tr><tr><td>Global</td><td><span class="heat" style="background:color-mix(in srgb, var(--accent) 56%, transparent)">2</span></td><td>·</td><td><span class="heat" style="background:color-mix(in srgb, var(--accent) 56%, transparent)">2</span></td><td>·</td><td>·</td><td><span class="heat" style="background:color-mix(in srgb, var(--accent) 56%, transparent)">2</span></td><td><b>7</b></td></tr><tr><td>Latin America</td><td>·</td><td>·</td><td>·</td><td>·</td><td>·</td><td>·</td><td><b>1</b></td></tr>
+    </table>
+    <div class="small" style="margin-top:6px">Primary topic of each post. Cell shading = share of that region's posts.</div>
+  </div>
+</section>
+
+<section id="kols">
+  <h2>Most active KOLs</h2>
+  <div class="card">
+    <div class="row"><div class="l"><b>Eric Topol</b><br><span class="small">North America</span></div>
+    <div class="r">9 posts · 2925 eng.</div></div>
+    <div class="row"><div class="l"><b>JACC</b><br><span class="small">Global</span></div>
+    <div class="r">7 posts · 8 eng.</div></div>
+    <div class="row"><div class="l"><b>Harlan Krumholz</b><br><span class="small">North America</span></div>
+    <div class="r">2 posts · 540 eng.</div></div>
+    <div class="row"><div class="l"><b>C. Michael Gibson</b><br><span class="small">North America</span></div>
+    <div class="r">2 posts · 111 eng.</div></div>
+    <div class="row"><div class="l"><b>Raul Santos</b><br><span class="small">Latin America</span></div>
+    <div class="r">1 posts · 18 eng.</div></div>
+    <div class="row"><div class="l"><b>AHA (American Heart Association)</b><br><span class="small">North America</span></div>
+    <div class="r">1 posts · 1 eng.</div></div>
+  </div>
+  <div class="small" style="margin:6px 4px">Coverage: 20 KOLs on Bluesky, 58 on LinkedIn ·
+    14 linkedin posts, 18 bluesky posts.</div>
+</section>
+
+
+<section id="archive">
+  <h2>Archive</h2>
+  <div class="card"><div class="row"><a href="/archive/2026-12-21.html">Dec 14 – Dec 21, 2026</a><span class="r">22 posts</span></div><div class="row"><a href="/archive/2026-12-15.html">Dec 08 – Dec 15, 2026</a><span class="r">16 posts</span></div><div class="row"><a href="/archive/2026-12-08.html">Dec 01 – Dec 08, 2026</a><span class="r">33 posts</span></div><div class="row"><a href="/archive/2026-12-01.html">Nov 24 – Dec 01, 2026</a><span class="r">19 posts</span></div><div class="row"><a href="/archive/2026-11-24.html">Nov 17 – Nov 24, 2026</a><span class="r">22 posts</span></div><div class="row"><a href="/archive/2026-11-16.html">Nov 09 – Nov 16, 2026</a><span class="r">38 posts</span></div><div class="row"><a href="/archive/2026-11-09.html">Nov 02 – Nov 09, 2026</a><span class="r">82 posts</span></div></div>
+</section>
+
+
+<footer>Personal research dashboard · public posts only · tags and digest are AI-generated, check sources before relying on them.</footer>
+</div>
+</body>
+</html>

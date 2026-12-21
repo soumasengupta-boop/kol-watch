@@ -1,0 +1,1585 @@
+{
+ "stats": {
+  "start": "2026-12-14T21:45:50.890231+00:00",
+  "end": "2026-12-21T21:45:50.890231+00:00",
+  "label": "Dec 14 \u2013 Dec 21, 2026",
+  "week_labels": [
+   "Nov 02",
+   "Nov 09",
+   "Nov 16",
+   "Nov 23",
+   "Nov 30",
+   "Dec 07",
+   "Dec 14",
+   "Dec 21"
+  ],
+  "topics": [
+   {
+    "id": "other",
+    "label": "Other",
+    "group": "Other cardiology",
+    "posts": 11,
+    "posts_prev": 6,
+    "kols": [
+     "AHA (American Heart Association)",
+     "Eric Topol",
+     "JACC"
+    ],
+    "n_kols": 3,
+    "share": 41.9,
+    "share_prev": 19.1,
+    "delta": 22.7,
+    "history": [
+     55.1,
+     29.3,
+     30.4,
+     25.8,
+     13.0,
+     11.6,
+     19.1,
+     41.9
+    ],
+    "top_posts": [
+     {
+      "id": "bsky:at://did:plc:6vwezbhj7wwowu4sbur5npjk/app.bsky.feed.post/3n4sbvtk42k2v",
+      "kol": "Eric Topol",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/erictopol.bsky.social/post/3n4sbvtk42k2v",
+      "created_at": "2026-12-16",
+      "is_repost": false,
+      "text": "It's not an Omicron event, but the PJ.2.1 variant is the worst we've seen in 2 years and show us this virus can keep finding new ways to get into us hosts",
+      "summary": "Says the PJ.2.1 COVID variant is the worst seen in two years, not an Omicron-scale event.",
+      "topics": [
+       "other"
+      ],
+      "trials": [],
+      "stance": "critical",
+      "likes": 435,
+      "reposts": 222,
+      "replies": 7,
+      "engagement": 900,
+      "region": "North America",
+      "industry": false
+     },
+     {
+      "id": "li:7539750894876413952",
+      "kol": "Eric Topol",
+      "platform": "linkedin",
+      "url": "https://www.linkedin.com/posts/eric-topol-md-b83a7317_my-choice-for-life-science-breakthrough-of-activity-7539750894876413952-9WK6",
+      "created_at": "2026-12-18",
+      "is_repost": false,
+      "text": "My choice for life science breakthrough of the year. The hostile takeover of our brain immune cells (microglia) by circulating blood monocytes. How our brain ages, defying dogma. https://lnkd.in/gZviYbzN https://lnkd.in/gsz9M-DN",
+      "summary": "Names blood monocyte takeover of brain microglia as life science breakthrough of the year, with aging implications.",
+      "topics": [
+       "other"
+      ],
+      "trials": [],
+      "stance": "supportive",
+      "likes": 224,
+      "reposts": 0,
+      "replies": 29,
+      "engagement": 311,
+      "region": "North America",
+      "industry": false
+     },
+     {
+      "id": "bsky:at://did:plc:6vwezbhj7wwowu4sbur5npjk/app.bsky.feed.post/3n4psv5b4ps2b",
+      "kol": "Eric Topol",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/erictopol.bsky.social/post/3n4psv5b4ps2b",
+      "created_at": "2026-12-15",
+      "is_repost": false,
+      "text": "Brain inflammation in #LongCovid,  a review \n@cp-neuron.bsky.social \n cell.com/neuron/fullt...",
+      "summary": "Shares a Neuron review on brain inflammation in long COVID.",
+      "topics": [
+       "other"
+      ],
+      "trials": [],
+      "stance": "neutral",
+      "likes": 159,
+      "reposts": 63,
+      "replies": 4,
+      "engagement": 297,
+      "region": "North America",
+      "industry": false
+     }
+    ],
+    "trending": true,
+    "cooling": false
+   },
+   {
+    "id": "trial_methods",
+    "label": "Evidence & trial critique",
+    "group": "Methods",
+    "posts": 5,
+    "posts_prev": 2,
+    "kols": [
+     "Eric Topol",
+     "Harlan Krumholz",
+     "JACC",
+     "Raul Santos"
+    ],
+    "n_kols": 4,
+    "share": 14.2,
+    "share_prev": 4.4,
+    "delta": 9.8,
+    "history": [
+     0.0,
+     7.7,
+     1.2,
+     2.5,
+     2.6,
+     10.2,
+     4.4,
+     14.2
+    ],
+    "top_posts": [
+     {
+      "id": "li:7538651926821830658",
+      "kol": "Harlan Krumholz",
+      "platform": "linkedin",
+      "url": "https://www.linkedin.com/posts/harlan-krumholz-1b541111_many-authors-especially-junior-investigators-activity-7538651926821830658-cP-f",
+      "created_at": "2026-12-15",
+      "is_repost": false,
+      "text": "Many authors, especially junior investigators, tell me they are afraid to use AI. They fear it will be read as a failure of independent thought, that admitting it will invite stigma, and they're unsure what the journal expects. My Editor's Page in JACC today, the first in a series on responsible AI use in publishing, is written for them. At JACC, editorial decisions do not depend on whether you us",
+      "summary": "Krumholz's JACC editorial urging authors to use AI responsibly, with verification and accountability safeguards.",
+      "topics": [
+       "trial_methods",
+       "ai_digital"
+      ],
+      "trials": [],
+      "stance": "supportive",
+      "likes": 392,
+      "reposts": 0,
+      "replies": 22,
+      "engagement": 458,
+      "region": "North America",
+      "industry": false
+     },
+     {
+      "id": "li:7538412715019698176",
+      "kol": "Eric Topol",
+      "platform": "linkedin",
+      "url": "https://www.linkedin.com/posts/eric-topol-md-b83a7317_things-not-to-have-on-your-holiday-list-activity-7538412715019698176-EE1V",
+      "created_at": "2026-12-15",
+      "is_repost": false,
+      "text": "Things not to have on your holiday list, from BMJ \u2014Peptides (unlicensed) \u2014Beef tallow \u2014Parasite cleanses \u2014Full body MRI https://lnkd.in/ge6QvfsR",
+      "summary": "Shares a BMJ list of holiday items to avoid: unlicensed peptides, beef tallow, parasite cleanses, full-body MRI.",
+      "topics": [
+       "lifestyle",
+       "trial_methods"
+      ],
+      "trials": [],
+      "stance": "supportive",
+      "likes": 122,
+      "reposts": 0,
+      "replies": 16,
+      "engagement": 170,
+      "region": "North America",
+      "industry": false
+     },
+     {
+      "id": "li:7539432535437647874",
+      "kol": "Harlan Krumholz",
+      "platform": "linkedin",
+      "url": "https://www.linkedin.com/posts/harlan-krumholz-1b541111_the-caution-from-tuesdays-jacc-journals-activity-7539432535437647874-M-OG",
+      "created_at": "2026-12-17",
+      "is_repost": false,
+      "text": "The caution from Tuesday's JACC Journals Editor's Page that I most want authors to hear. AI is a good second reader for a manuscript. Give it the abstract, text, tables, figures, and supplement, and ask it to find where the sample sizes, outcomes, and estimates disagree. Then do not ask it to make the numbers agree. A table can be wrong, and the most frequently repeated value can be wrong. Resolve",
+      "summary": "Krumholz urges using AI to check manuscripts for discrepancies, but resolving them against verified analysis outputs.",
+      "topics": [
+       "trial_methods",
+       "ai_digital"
+      ],
+      "trials": [],
+      "stance": "supportive",
+      "likes": 73,
+      "reposts": 0,
+      "replies": 3,
+      "engagement": 82,
+      "region": "North America",
+      "industry": false
+     }
+    ],
+    "trending": true,
+    "cooling": false
+   },
+   {
+    "id": "ai_digital",
+    "label": "AI & digital health",
+    "group": "Methods",
+    "posts": 5,
+    "posts_prev": 1,
+    "kols": [
+     "C. Michael Gibson",
+     "Harlan Krumholz",
+     "JACC"
+    ],
+    "n_kols": 3,
+    "share": 9.7,
+    "share_prev": 8.7,
+    "delta": 1.0,
+    "history": [
+     0.0,
+     9.6,
+     12.8,
+     0.4,
+     0.0,
+     17.8,
+     8.7,
+     9.7
+    ],
+    "top_posts": [
+     {
+      "id": "li:7538651926821830658",
+      "kol": "Harlan Krumholz",
+      "platform": "linkedin",
+      "url": "https://www.linkedin.com/posts/harlan-krumholz-1b541111_many-authors-especially-junior-investigators-activity-7538651926821830658-cP-f",
+      "created_at": "2026-12-15",
+      "is_repost": false,
+      "text": "Many authors, especially junior investigators, tell me they are afraid to use AI. They fear it will be read as a failure of independent thought, that admitting it will invite stigma, and they're unsure what the journal expects. My Editor's Page in JACC today, the first in a series on responsible AI use in publishing, is written for them. At JACC, editorial decisions do not depend on whether you us",
+      "summary": "Krumholz's JACC editorial urging authors to use AI responsibly, with verification and accountability safeguards.",
+      "topics": [
+       "trial_methods",
+       "ai_digital"
+      ],
+      "trials": [],
+      "stance": "supportive",
+      "likes": 392,
+      "reposts": 0,
+      "replies": 22,
+      "engagement": 458,
+      "region": "North America",
+      "industry": false
+     },
+     {
+      "id": "li:7539432535437647874",
+      "kol": "Harlan Krumholz",
+      "platform": "linkedin",
+      "url": "https://www.linkedin.com/posts/harlan-krumholz-1b541111_the-caution-from-tuesdays-jacc-journals-activity-7539432535437647874-M-OG",
+      "created_at": "2026-12-17",
+      "is_repost": false,
+      "text": "The caution from Tuesday's JACC Journals Editor's Page that I most want authors to hear. AI is a good second reader for a manuscript. Give it the abstract, text, tables, figures, and supplement, and ask it to find where the sample sizes, outcomes, and estimates disagree. Then do not ask it to make the numbers agree. A table can be wrong, and the most frequently repeated value can be wrong. Resolve",
+      "summary": "Krumholz urges using AI to check manuscripts for discrepancies, but resolving them against verified analysis outputs.",
+      "topics": [
+       "trial_methods",
+       "ai_digital"
+      ],
+      "trials": [],
+      "stance": "supportive",
+      "likes": 73,
+      "reposts": 0,
+      "replies": 3,
+      "engagement": 82,
+      "region": "North America",
+      "industry": false
+     },
+     {
+      "id": "li:7539443625055797248",
+      "kol": "C. Michael Gibson",
+      "platform": "linkedin",
+      "url": "https://www.linkedin.com/posts/cmichaelgibson_the-decide-registry-at-90-days-showed-that-activity-7539443625055797248-_owZ",
+      "created_at": "2026-12-17",
+      "is_repost": false,
+      "text": "The DECIDE Registry at 90 days showed that adding AI-powered coronary plaque analysis to CCTA led clinicians to change management in over half of patients. Dr. Sarah Rinehart and I discuss what these findings mean for the future of CAD management and personalized preventive care. Watch video here: https://clinicaltrialresults.org/wp-content/uploads/2026/12/Rinehart-12.14.26.mp4 S/b Heartflow",
+      "summary": "DECIDE Registry: AI plaque analysis added to CCTA changed management in over half of patients at 90 days.",
+      "topics": [
+       "cac_ccta",
+       "ai_digital"
+      ],
+      "trials": [],
+      "stance": "supportive",
+      "likes": 56,
+      "reposts": 0,
+      "replies": 0,
+      "engagement": 56,
+      "region": "North America",
+      "industry": false
+     }
+    ],
+    "trending": false,
+    "cooling": false
+   },
+   {
+    "id": "lifestyle",
+    "label": "Lifestyle & nutrition",
+    "group": "Prevention strategy",
+    "posts": 2,
+    "posts_prev": 1,
+    "kols": [
+     "Eric Topol"
+    ],
+    "n_kols": 1,
+    "share": 7.4,
+    "share_prev": 3.5,
+    "delta": 4.0,
+    "history": [
+     11.0,
+     4.9,
+     0.0,
+     8.0,
+     7.7,
+     10.6,
+     3.5,
+     7.4
+    ],
+    "top_posts": [
+     {
+      "id": "bsky:at://did:plc:6vwezbhj7wwowu4sbur5npjk/app.bsky.feed.post/3n4prhk6ea22c",
+      "kol": "Eric Topol",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/erictopol.bsky.social/post/3n4prhk6ea22c",
+      "created_at": "2026-12-15",
+      "is_repost": false,
+      "text": "Things not to have on your holiday list, from \n@bmj.com \n \n\u2014Peptides (unlicensed)\n\u2014Beef tallow\n\u2014Parasite cleanses\n\u2014Full body MRI\nbmj.com/content/395/...",
+      "summary": "Shares BMJ list of holiday items to avoid: unlicensed peptides, beef tallow, parasite cleanses, full-body MRI.",
+      "topics": [
+       "other",
+       "lifestyle"
+      ],
+      "trials": [],
+      "stance": "critical",
+      "likes": 162,
+      "reposts": 46,
+      "replies": 8,
+      "engagement": 278,
+      "region": "North America",
+      "industry": false
+     },
+     {
+      "id": "li:7538412715019698176",
+      "kol": "Eric Topol",
+      "platform": "linkedin",
+      "url": "https://www.linkedin.com/posts/eric-topol-md-b83a7317_things-not-to-have-on-your-holiday-list-activity-7538412715019698176-EE1V",
+      "created_at": "2026-12-15",
+      "is_repost": false,
+      "text": "Things not to have on your holiday list, from BMJ \u2014Peptides (unlicensed) \u2014Beef tallow \u2014Parasite cleanses \u2014Full body MRI https://lnkd.in/ge6QvfsR",
+      "summary": "Shares a BMJ list of holiday items to avoid: unlicensed peptides, beef tallow, parasite cleanses, full-body MRI.",
+      "topics": [
+       "lifestyle",
+       "trial_methods"
+      ],
+      "trials": [],
+      "stance": "supportive",
+      "likes": 122,
+      "reposts": 0,
+      "replies": 16,
+      "engagement": 170,
+      "region": "North America",
+      "industry": false
+     }
+    ],
+    "trending": false,
+    "cooling": false
+   },
+   {
+    "id": "risk_scores",
+    "label": "Risk prediction",
+    "group": "Prevention strategy",
+    "posts": 3,
+    "posts_prev": 5,
+    "kols": [
+     "Eric Topol",
+     "JACC"
+    ],
+    "n_kols": 2,
+    "share": 6.5,
+    "share_prev": 11.5,
+    "delta": -5.0,
+    "history": [
+     0.0,
+     1.0,
+     10.5,
+     0.0,
+     23.7,
+     4.0,
+     11.5,
+     6.5
+    ],
+    "top_posts": [
+     {
+      "id": "bsky:at://did:plc:6vwezbhj7wwowu4sbur5npjk/app.bsky.feed.post/3n4t6d75zq22r",
+      "kol": "Eric Topol",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/erictopol.bsky.social/post/3n4t6d75zq22r",
+      "created_at": "2026-12-16",
+      "is_repost": false,
+      "text": "Extraordinary \"Atlas of Health\" study on the whole 57 million population of England before Covid and subsequent impact on health @thelancet.com \n \nFigure below of the underlying conditions with highest risk \nthelancet.com/journals/lan...",
+      "summary": "Praises a Lancet Atlas of Health study of England's 57 million population before and after COVID.",
+      "topics": [
+       "risk_scores",
+       "global_health"
+      ],
+      "trials": [],
+      "stance": "supportive",
+      "likes": 144,
+      "reposts": 58,
+      "replies": 4,
+      "engagement": 272,
+      "region": "North America",
+      "industry": false
+     },
+     {
+      "id": "bsky:at://did:plc:4ishw7rkrolkkkvqvkdcdgvl/app.bsky.feed.post/3n4q2uiqeaj2a",
+      "kol": "JACC",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/jaccjournals.bsky.social/post/3n4q2uiqeaj2a",
+      "created_at": "2026-12-15",
+      "is_repost": false,
+      "text": "Same MFR. Different patient. Different risk. In REFINE PET (n=24,820), age- and sex-adjusted MFR percentiles captured graded risk outperforming a universal threshold.  \n\nNow in #JACC: https://bit.ly/4Ac3hQU\n\n#CardioSky",
+      "summary": "REFINE PET study: age- and sex-adjusted myocardial flow reserve percentiles better capture graded risk than a universal threshold.",
+      "topics": [
+       "cac_ccta",
+       "risk_scores"
+      ],
+      "trials": [],
+      "stance": "supportive",
+      "likes": 1,
+      "reposts": 0,
+      "replies": 0,
+      "engagement": 1,
+      "region": "Global",
+      "industry": false
+     },
+     {
+      "id": "bsky:at://did:plc:4ishw7rkrolkkkvqvkdcdgvl/app.bsky.feed.post/3n4t5m5asis2m",
+      "kol": "JACC",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/jaccjournals.bsky.social/post/3n4t5m5asis2m",
+      "created_at": "2026-12-16",
+      "is_repost": false,
+      "text": "Is normal hemoglobin reassuring in HF? Across 11 trials (n=42,213), risk of death and HF hospitalization was lowest at ~14 g/dL in women and ~15 g/dL in men: ABOVE WHO anemia thresholds.  Now in #JACC: https://bit.ly/4D0MGC6 \n\n#Anemia #HFOutcomes",
+      "summary": "Pooled analysis of 11 trials finds lowest death/HF-hospitalization risk at hemoglobin above WHO anemia thresholds.",
+      "topics": [
+       "heart_failure",
+       "risk_scores"
+      ],
+      "trials": [],
+      "stance": "neutral",
+      "likes": 1,
+      "reposts": 0,
+      "replies": 0,
+      "engagement": 1,
+      "region": "Global",
+      "industry": false
+     }
+    ],
+    "trending": false,
+    "cooling": true
+   },
+   {
+    "id": "heart_failure",
+    "label": "Heart failure",
+    "group": "Other cardiology",
+    "posts": 3,
+    "posts_prev": 0,
+    "kols": [
+     "C. Michael Gibson",
+     "JACC"
+    ],
+    "n_kols": 2,
+    "share": 6.1,
+    "share_prev": 0.0,
+    "delta": 6.1,
+    "history": [
+     0.0,
+     1.7,
+     4.4,
+     0.0,
+     5.5,
+     2.7,
+     0.0,
+     6.1
+    ],
+    "top_posts": [
+     {
+      "id": "li:7539081143460143104",
+      "kol": "C. Michael Gibson",
+      "platform": "linkedin",
+      "url": "https://www.linkedin.com/posts/cmichaelgibson_a-new-era-in-hfpef-management-the-2026-acc-activity-7539081143460143104-scLY",
+      "created_at": "2026-12-16",
+      "is_repost": false,
+      "text": "A New Era in HFpEF Management. The 2026 ACC Expert Consensus Decision Pathway highlights SGLT2 inhibitors and nonsteroidal MRAs as core pillars of care. Dr. Javed Butler and I discuss how this evolving treatment paradigm can help bring the same comprehensive approach to HFpEF management that has transformed HFrEF care. Watch video here: https://clinicaltrialresults.org/wp-content/uploads/2026/12/B",
+      "summary": "Video discussing the 2026 ACC consensus pathway for HFpEF, emphasizing SGLT2 inhibitors and nonsteroidal MRAs. Sponsored by Bayer.",
+      "topics": [
+       "heart_failure",
+       "ckm_diabetes"
+      ],
+      "trials": [],
+      "stance": "supportive",
+      "likes": 55,
+      "reposts": 0,
+      "replies": 0,
+      "engagement": 55,
+      "region": "North America",
+      "industry": false
+     },
+     {
+      "id": "bsky:at://did:plc:4ishw7rkrolkkkvqvkdcdgvl/app.bsky.feed.post/3n4t5m5asis2m",
+      "kol": "JACC",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/jaccjournals.bsky.social/post/3n4t5m5asis2m",
+      "created_at": "2026-12-16",
+      "is_repost": false,
+      "text": "Is normal hemoglobin reassuring in HF? Across 11 trials (n=42,213), risk of death and HF hospitalization was lowest at ~14 g/dL in women and ~15 g/dL in men: ABOVE WHO anemia thresholds.  Now in #JACC: https://bit.ly/4D0MGC6 \n\n#Anemia #HFOutcomes",
+      "summary": "Pooled analysis of 11 trials finds lowest death/HF-hospitalization risk at hemoglobin above WHO anemia thresholds.",
+      "topics": [
+       "heart_failure",
+       "risk_scores"
+      ],
+      "trials": [],
+      "stance": "neutral",
+      "likes": 1,
+      "reposts": 0,
+      "replies": 0,
+      "engagement": 1,
+      "region": "Global",
+      "industry": false
+     },
+     {
+      "id": "bsky:at://did:plc:4ishw7rkrolkkkvqvkdcdgvl/app.bsky.feed.post/3n4vpggxl7v25",
+      "kol": "JACC",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/jaccjournals.bsky.social/post/3n4vpggxl7v25",
+      "created_at": "2026-12-18",
+      "is_repost": false,
+      "text": "Why do women with heart failure report worse health status than men? In #JACC, Schlendorf et al. find women score 7.5 points lower on the KCCQ: largely linked to modifiable factors in HFrEF, largely unexplained in HFpEF. https://bit.ly/4jVeoYe\n\n#CardioSky",
+      "summary": "JACC study: women with heart failure score 7.5 points lower on KCCQ, mostly modifiable in HFrEF.",
+      "topics": [
+       "heart_failure",
+       "womens_equity"
+      ],
+      "trials": [],
+      "stance": "neutral",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 0,
+      "engagement": 0,
+      "region": "Global",
+      "industry": false
+     }
+    ],
+    "trending": true,
+    "cooling": false
+   },
+   {
+    "id": "cac_ccta",
+    "label": "CAC, CCTA & plaque",
+    "group": "Imaging",
+    "posts": 2,
+    "posts_prev": 0,
+    "kols": [
+     "C. Michael Gibson",
+     "JACC"
+    ],
+    "n_kols": 2,
+    "share": 5.3,
+    "share_prev": 0.0,
+    "delta": 5.3,
+    "history": [
+     1.3,
+     3.0,
+     4.2,
+     5.4,
+     4.9,
+     9.4,
+     0.0,
+     5.3
+    ],
+    "top_posts": [
+     {
+      "id": "li:7539443625055797248",
+      "kol": "C. Michael Gibson",
+      "platform": "linkedin",
+      "url": "https://www.linkedin.com/posts/cmichaelgibson_the-decide-registry-at-90-days-showed-that-activity-7539443625055797248-_owZ",
+      "created_at": "2026-12-17",
+      "is_repost": false,
+      "text": "The DECIDE Registry at 90 days showed that adding AI-powered coronary plaque analysis to CCTA led clinicians to change management in over half of patients. Dr. Sarah Rinehart and I discuss what these findings mean for the future of CAD management and personalized preventive care. Watch video here: https://clinicaltrialresults.org/wp-content/uploads/2026/12/Rinehart-12.14.26.mp4 S/b Heartflow",
+      "summary": "DECIDE Registry: AI plaque analysis added to CCTA changed management in over half of patients at 90 days.",
+      "topics": [
+       "cac_ccta",
+       "ai_digital"
+      ],
+      "trials": [],
+      "stance": "supportive",
+      "likes": 56,
+      "reposts": 0,
+      "replies": 0,
+      "engagement": 56,
+      "region": "North America",
+      "industry": false
+     },
+     {
+      "id": "bsky:at://did:plc:4ishw7rkrolkkkvqvkdcdgvl/app.bsky.feed.post/3n4q2uiqeaj2a",
+      "kol": "JACC",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/jaccjournals.bsky.social/post/3n4q2uiqeaj2a",
+      "created_at": "2026-12-15",
+      "is_repost": false,
+      "text": "Same MFR. Different patient. Different risk. In REFINE PET (n=24,820), age- and sex-adjusted MFR percentiles captured graded risk outperforming a universal threshold.  \n\nNow in #JACC: https://bit.ly/4Ac3hQU\n\n#CardioSky",
+      "summary": "REFINE PET study: age- and sex-adjusted myocardial flow reserve percentiles better capture graded risk than a universal threshold.",
+      "topics": [
+       "cac_ccta",
+       "risk_scores"
+      ],
+      "trials": [],
+      "stance": "supportive",
+      "likes": 1,
+      "reposts": 0,
+      "replies": 0,
+      "engagement": 1,
+      "region": "Global",
+      "industry": false
+     }
+    ],
+    "trending": false,
+    "cooling": false
+   },
+   {
+    "id": "ldl_nonstatin",
+    "label": "LDL & non-statins",
+    "group": "Lipids",
+    "posts": 1,
+    "posts_prev": 3,
+    "kols": [
+     "Raul Santos"
+    ],
+    "n_kols": 1,
+    "share": 3.1,
+    "share_prev": 10.0,
+    "delta": -6.9,
+    "history": [
+     12.9,
+     7.3,
+     4.2,
+     17.6,
+     11.7,
+     10.7,
+     10.0,
+     3.1
+    ],
+    "top_posts": [
+     {
+      "id": "li:7539670796823130112",
+      "kol": "Raul Santos",
+      "platform": "linkedin",
+      "url": "https://www.linkedin.com/posts/raul-santos-0501733_cardiovascular-prevention-ldl-activity-7539670796823130112-r544",
+      "created_at": "2026-12-18",
+      "is_repost": false,
+      "text": "I'm honoured to have participated in the 41st Congr\u00e8s National SAEM, hosted by the Algerian Society of Endocrinology and Metabolism. I had the opportunity to discuss the efficacy and safety of intensive LDL-C lowering with evolocumab. The statin and ezetimibe combination and PCSK9 inhibitors make the difference, and intensive LDL-C reduction is safe; indeed, those with the lowest LDL-C in FOURIER-",
+      "summary": "Argues intensive LDL-C lowering with evolocumab is safe, with lowest LDL-C linked to longer survival in FOURIER-OLE.",
+      "topics": [
+       "ldl_nonstatin",
+       "trial_methods"
+      ],
+      "trials": [
+       "FOURIER-OLE"
+      ],
+      "stance": "supportive",
+      "likes": 18,
+      "reposts": 0,
+      "replies": 0,
+      "engagement": 18,
+      "region": "Latin America",
+      "industry": false
+     }
+    ],
+    "trending": false,
+    "cooling": true
+   },
+   {
+    "id": "global_health",
+    "label": "Global CV health",
+    "group": "Populations",
+    "posts": 1,
+    "posts_prev": 0,
+    "kols": [
+     "Eric Topol"
+    ],
+    "n_kols": 1,
+    "share": 2.6,
+    "share_prev": 0.0,
+    "delta": 2.6,
+    "history": [
+     2.1,
+     2.0,
+     5.7,
+     2.3,
+     6.0,
+     7.7,
+     0.0,
+     2.6
+    ],
+    "top_posts": [
+     {
+      "id": "bsky:at://did:plc:6vwezbhj7wwowu4sbur5npjk/app.bsky.feed.post/3n4t6d75zq22r",
+      "kol": "Eric Topol",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/erictopol.bsky.social/post/3n4t6d75zq22r",
+      "created_at": "2026-12-16",
+      "is_repost": false,
+      "text": "Extraordinary \"Atlas of Health\" study on the whole 57 million population of England before Covid and subsequent impact on health @thelancet.com \n \nFigure below of the underlying conditions with highest risk \nthelancet.com/journals/lan...",
+      "summary": "Praises a Lancet Atlas of Health study of England's 57 million population before and after COVID.",
+      "topics": [
+       "risk_scores",
+       "global_health"
+      ],
+      "trials": [],
+      "stance": "supportive",
+      "likes": 144,
+      "reposts": 58,
+      "replies": 4,
+      "engagement": 272,
+      "region": "North America",
+      "industry": false
+     }
+    ],
+    "trending": false,
+    "cooling": false
+   },
+   {
+    "id": "ckm_diabetes",
+    "label": "CKM, diabetes & kidney",
+    "group": "Cardiometabolic",
+    "posts": 1,
+    "posts_prev": 1,
+    "kols": [
+     "C. Michael Gibson"
+    ],
+    "n_kols": 1,
+    "share": 2.0,
+    "share_prev": 6.0,
+    "delta": -4.0,
+    "history": [
+     0.0,
+     1.5,
+     1.7,
+     7.8,
+     2.9,
+     3.0,
+     6.0,
+     2.0
+    ],
+    "top_posts": [
+     {
+      "id": "li:7539081143460143104",
+      "kol": "C. Michael Gibson",
+      "platform": "linkedin",
+      "url": "https://www.linkedin.com/posts/cmichaelgibson_a-new-era-in-hfpef-management-the-2026-acc-activity-7539081143460143104-scLY",
+      "created_at": "2026-12-16",
+      "is_repost": false,
+      "text": "A New Era in HFpEF Management. The 2026 ACC Expert Consensus Decision Pathway highlights SGLT2 inhibitors and nonsteroidal MRAs as core pillars of care. Dr. Javed Butler and I discuss how this evolving treatment paradigm can help bring the same comprehensive approach to HFpEF management that has transformed HFrEF care. Watch video here: https://clinicaltrialresults.org/wp-content/uploads/2026/12/B",
+      "summary": "Video discussing the 2026 ACC consensus pathway for HFpEF, emphasizing SGLT2 inhibitors and nonsteroidal MRAs. Sponsored by Bayer.",
+      "topics": [
+       "heart_failure",
+       "ckm_diabetes"
+      ],
+      "trials": [],
+      "stance": "supportive",
+      "likes": 55,
+      "reposts": 0,
+      "replies": 0,
+      "engagement": 55,
+      "region": "North America",
+      "industry": false
+     }
+    ],
+    "trending": false,
+    "cooling": false
+   },
+   {
+    "id": "interventional",
+    "label": "Interventional & physiology",
+    "group": "Imaging",
+    "posts": 1,
+    "posts_prev": 1,
+    "kols": [
+     "JACC"
+    ],
+    "n_kols": 1,
+    "share": 0.8,
+    "share_prev": 4.3,
+    "delta": -3.4,
+    "history": [
+     12.1,
+     7.3,
+     4.7,
+     11.0,
+     0.0,
+     1.4,
+     4.3,
+     0.8
+    ],
+    "top_posts": [
+     {
+      "id": "bsky:at://did:plc:4ishw7rkrolkkkvqvkdcdgvl/app.bsky.feed.post/3n4uu76pnzf2h",
+      "kol": "JACC",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/jaccjournals.bsky.social/post/3n4uu76pnzf2h",
+      "created_at": "2026-12-17",
+      "is_repost": false,
+      "text": "\ud83c\udd95 New in #JACC: An ACC Scientific Statement reviews pharmacologic management of acute #cvMI, from reperfusion through secondary prevention, highlighting evidence-based therapies, individualized treatment and gaps for future research.\n\nRead more: https://bit.ly/4BFSXlj \n\n#CardioSky\n\n",
+      "summary": "JACC ACC Scientific Statement on pharmacologic management of acute MI, from reperfusion to secondary prevention.",
+      "topics": [
+       "other",
+       "interventional"
+      ],
+      "trials": [],
+      "stance": "neutral",
+      "likes": 0,
+      "reposts": 1,
+      "replies": 0,
+      "engagement": 2,
+      "region": "Global",
+      "industry": false
+     }
+    ],
+    "trending": false,
+    "cooling": false
+   },
+   {
+    "id": "womens_equity",
+    "label": "Women's heart & equity",
+    "group": "Populations",
+    "posts": 1,
+    "posts_prev": 2,
+    "kols": [
+     "JACC"
+    ],
+    "n_kols": 1,
+    "share": 0.4,
+    "share_prev": 9.0,
+    "delta": -8.6,
+    "history": [
+     0.0,
+     3.8,
+     6.6,
+     6.0,
+     0.0,
+     4.5,
+     9.0,
+     0.4
+    ],
+    "top_posts": [
+     {
+      "id": "bsky:at://did:plc:4ishw7rkrolkkkvqvkdcdgvl/app.bsky.feed.post/3n4vpggxl7v25",
+      "kol": "JACC",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/jaccjournals.bsky.social/post/3n4vpggxl7v25",
+      "created_at": "2026-12-18",
+      "is_repost": false,
+      "text": "Why do women with heart failure report worse health status than men? In #JACC, Schlendorf et al. find women score 7.5 points lower on the KCCQ: largely linked to modifiable factors in HFrEF, largely unexplained in HFpEF. https://bit.ly/4jVeoYe\n\n#CardioSky",
+      "summary": "JACC study: women with heart failure score 7.5 points lower on KCCQ, mostly modifiable in HFrEF.",
+      "topics": [
+       "heart_failure",
+       "womens_equity"
+      ],
+      "trials": [],
+      "stance": "neutral",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 0,
+      "engagement": 0,
+      "region": "Global",
+      "industry": false
+     }
+    ],
+    "trending": false,
+    "cooling": false
+   },
+   {
+    "id": "lpa",
+    "label": "Lp(a)",
+    "group": "Lipids",
+    "posts": 0,
+    "posts_prev": 3,
+    "kols": [],
+    "n_kols": 0,
+    "share": 0.0,
+    "share_prev": 13.4,
+    "delta": -13.4,
+    "history": [
+     0.0,
+     9.1,
+     4.3,
+     8.1,
+     10.0,
+     5.3,
+     13.4,
+     0.0
+    ],
+    "top_posts": [],
+    "trending": false,
+    "cooling": true
+   },
+   {
+    "id": "incretins_obesity",
+    "label": "GLP-1 / obesity",
+    "group": "Cardiometabolic",
+    "posts": 0,
+    "posts_prev": 1,
+    "kols": [],
+    "n_kols": 0,
+    "share": 0.0,
+    "share_prev": 10.2,
+    "delta": -10.2,
+    "history": [
+     5.5,
+     1.5,
+     1.3,
+     3.3,
+     10.0,
+     0.0,
+     10.2,
+     0.0
+    ],
+    "top_posts": [],
+    "trending": false,
+    "cooling": false
+   }
+  ],
+  "region_topic_labels": [
+   "Other",
+   "Evidence & trial critique",
+   "AI & digital health",
+   "Lifestyle & nutrition",
+   "Risk prediction",
+   "Heart failure"
+  ],
+  "regions": [
+   {
+    "region": "North America",
+    "posts": 14,
+    "top": [
+     {
+      "label": "Other",
+      "n": 8
+     },
+     {
+      "label": "Evidence & trial critique",
+      "n": 2
+     },
+     {
+      "label": "Lifestyle & nutrition",
+      "n": 1
+     }
+    ],
+    "cells": [
+     8,
+     2,
+     0,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "region": "Global",
+    "posts": 7,
+    "top": [
+     {
+      "label": "AI & digital health",
+      "n": 2
+     },
+     {
+      "label": "Heart failure",
+      "n": 2
+     },
+     {
+      "label": "Other",
+      "n": 2
+     }
+    ],
+    "cells": [
+     2,
+     0,
+     2,
+     0,
+     0,
+     2
+    ]
+   },
+   {
+    "region": "Latin America",
+    "posts": 1,
+    "top": [
+     {
+      "label": "LDL & non-statins",
+      "n": 1
+     }
+    ],
+    "cells": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "trials": [
+   {
+    "name": "FOURIER-OLE",
+    "posts": 1,
+    "prev": 0,
+    "kols": [
+     "Raul Santos"
+    ],
+    "n_kols": 1,
+    "new": true
+   }
+  ],
+  "papers": [
+   {
+    "url": "https://bmj.com/content/395/bmj-2026-101636",
+    "domain": "bmj.com",
+    "n_kols": 1,
+    "kols": [
+     "Eric Topol"
+    ],
+    "engagement": 278,
+    "context": "Shares BMJ list of holiday items to avoid: unlicensed peptides, beef tallow, parasite cleanses, full-body MRI."
+   },
+   {
+    "url": "https://thelancet.com/journals/lancet/article/PIIS0140-6736(26)01478-9/fulltext",
+    "domain": "thelancet.com",
+    "n_kols": 1,
+    "kols": [
+     "Eric Topol"
+    ],
+    "engagement": 272,
+    "context": "Praises a Lancet Atlas of Health study of England's 57 million population before and after COVID."
+   },
+   {
+    "url": "https://www.nature.com/articles/d41586-026-04033-8",
+    "domain": "nature.com",
+    "n_kols": 1,
+    "kols": [
+     "Eric Topol"
+    ],
+    "engagement": 271,
+    "context": "Topol shares a Nature piece calling for global measles eradication; notes elimination is more realistic given R0."
+   },
+   {
+    "url": "https://www.nature.com/articles/s41564-026-02515-z",
+    "domain": "nature.com",
+    "n_kols": 1,
+    "kols": [
+     "Eric Topol"
+    ],
+    "engagement": 180,
+    "context": "Shares a Nature Microbiology study on gene variants that protect against or increase severe COVID risk."
+   }
+  ],
+  "debates": [
+   {
+    "id": "bsky:at://did:plc:6vwezbhj7wwowu4sbur5npjk/app.bsky.feed.post/3n4sbvtk42k2v",
+    "kol": "Eric Topol",
+    "platform": "bluesky",
+    "url": "https://bsky.app/profile/erictopol.bsky.social/post/3n4sbvtk42k2v",
+    "created_at": "2026-12-16",
+    "is_repost": false,
+    "text": "It's not an Omicron event, but the PJ.2.1 variant is the worst we've seen in 2 years and show us this virus can keep finding new ways to get into us hosts",
+    "summary": "Says the PJ.2.1 COVID variant is the worst seen in two years, not an Omicron-scale event.",
+    "topics": [
+     "other"
+    ],
+    "trials": [],
+    "stance": "critical",
+    "likes": 435,
+    "reposts": 222,
+    "replies": 7,
+    "engagement": 900,
+    "region": "North America",
+    "industry": false
+   },
+   {
+    "id": "bsky:at://did:plc:6vwezbhj7wwowu4sbur5npjk/app.bsky.feed.post/3n4prhk6ea22c",
+    "kol": "Eric Topol",
+    "platform": "bluesky",
+    "url": "https://bsky.app/profile/erictopol.bsky.social/post/3n4prhk6ea22c",
+    "created_at": "2026-12-15",
+    "is_repost": false,
+    "text": "Things not to have on your holiday list, from \n@bmj.com \n \n\u2014Peptides (unlicensed)\n\u2014Beef tallow\n\u2014Parasite cleanses\n\u2014Full body MRI\nbmj.com/content/395/...",
+    "summary": "Shares BMJ list of holiday items to avoid: unlicensed peptides, beef tallow, parasite cleanses, full-body MRI.",
+    "topics": [
+     "other",
+     "lifestyle"
+    ],
+    "trials": [],
+    "stance": "critical",
+    "likes": 162,
+    "reposts": 46,
+    "replies": 8,
+    "engagement": 278,
+    "region": "North America",
+    "industry": false
+   }
+  ],
+  "top_posts": [
+   {
+    "id": "bsky:at://did:plc:6vwezbhj7wwowu4sbur5npjk/app.bsky.feed.post/3n4sbvtk42k2v",
+    "kol": "Eric Topol",
+    "platform": "bluesky",
+    "url": "https://bsky.app/profile/erictopol.bsky.social/post/3n4sbvtk42k2v",
+    "created_at": "2026-12-16",
+    "is_repost": false,
+    "text": "It's not an Omicron event, but the PJ.2.1 variant is the worst we've seen in 2 years and show us this virus can keep finding new ways to get into us hosts",
+    "summary": "Says the PJ.2.1 COVID variant is the worst seen in two years, not an Omicron-scale event.",
+    "topics": [
+     "other"
+    ],
+    "trials": [],
+    "stance": "critical",
+    "likes": 435,
+    "reposts": 222,
+    "replies": 7,
+    "engagement": 900,
+    "region": "North America",
+    "industry": false
+   },
+   {
+    "id": "li:7538651926821830658",
+    "kol": "Harlan Krumholz",
+    "platform": "linkedin",
+    "url": "https://www.linkedin.com/posts/harlan-krumholz-1b541111_many-authors-especially-junior-investigators-activity-7538651926821830658-cP-f",
+    "created_at": "2026-12-15",
+    "is_repost": false,
+    "text": "Many authors, especially junior investigators, tell me they are afraid to use AI. They fear it will be read as a failure of independent thought, that admitting it will invite stigma, and they're unsure what the journal expects. My Editor's Page in JACC today, the first in a series on responsible AI use in publishing, is written for them. At JACC, editorial decisions do not depend on whether you us",
+    "summary": "Krumholz's JACC editorial urging authors to use AI responsibly, with verification and accountability safeguards.",
+    "topics": [
+     "trial_methods",
+     "ai_digital"
+    ],
+    "trials": [],
+    "stance": "supportive",
+    "likes": 392,
+    "reposts": 0,
+    "replies": 22,
+    "engagement": 458,
+    "region": "North America",
+    "industry": false
+   },
+   {
+    "id": "li:7539750894876413952",
+    "kol": "Eric Topol",
+    "platform": "linkedin",
+    "url": "https://www.linkedin.com/posts/eric-topol-md-b83a7317_my-choice-for-life-science-breakthrough-of-activity-7539750894876413952-9WK6",
+    "created_at": "2026-12-18",
+    "is_repost": false,
+    "text": "My choice for life science breakthrough of the year. The hostile takeover of our brain immune cells (microglia) by circulating blood monocytes. How our brain ages, defying dogma. https://lnkd.in/gZviYbzN https://lnkd.in/gsz9M-DN",
+    "summary": "Names blood monocyte takeover of brain microglia as life science breakthrough of the year, with aging implications.",
+    "topics": [
+     "other"
+    ],
+    "trials": [],
+    "stance": "supportive",
+    "likes": 224,
+    "reposts": 0,
+    "replies": 29,
+    "engagement": 311,
+    "region": "North America",
+    "industry": false
+   },
+   {
+    "id": "bsky:at://did:plc:6vwezbhj7wwowu4sbur5npjk/app.bsky.feed.post/3n4psv5b4ps2b",
+    "kol": "Eric Topol",
+    "platform": "bluesky",
+    "url": "https://bsky.app/profile/erictopol.bsky.social/post/3n4psv5b4ps2b",
+    "created_at": "2026-12-15",
+    "is_repost": false,
+    "text": "Brain inflammation in #LongCovid,  a review \n@cp-neuron.bsky.social \n cell.com/neuron/fullt...",
+    "summary": "Shares a Neuron review on brain inflammation in long COVID.",
+    "topics": [
+     "other"
+    ],
+    "trials": [],
+    "stance": "neutral",
+    "likes": 159,
+    "reposts": 63,
+    "replies": 4,
+    "engagement": 297,
+    "region": "North America",
+    "industry": false
+   },
+   {
+    "id": "bsky:at://did:plc:6vwezbhj7wwowu4sbur5npjk/app.bsky.feed.post/3n4prhk6ea22c",
+    "kol": "Eric Topol",
+    "platform": "bluesky",
+    "url": "https://bsky.app/profile/erictopol.bsky.social/post/3n4prhk6ea22c",
+    "created_at": "2026-12-15",
+    "is_repost": false,
+    "text": "Things not to have on your holiday list, from \n@bmj.com \n \n\u2014Peptides (unlicensed)\n\u2014Beef tallow\n\u2014Parasite cleanses\n\u2014Full body MRI\nbmj.com/content/395/...",
+    "summary": "Shares BMJ list of holiday items to avoid: unlicensed peptides, beef tallow, parasite cleanses, full-body MRI.",
+    "topics": [
+     "other",
+     "lifestyle"
+    ],
+    "trials": [],
+    "stance": "critical",
+    "likes": 162,
+    "reposts": 46,
+    "replies": 8,
+    "engagement": 278,
+    "region": "North America",
+    "industry": false
+   },
+   {
+    "id": "bsky:at://did:plc:6vwezbhj7wwowu4sbur5npjk/app.bsky.feed.post/3n4t6d75zq22r",
+    "kol": "Eric Topol",
+    "platform": "bluesky",
+    "url": "https://bsky.app/profile/erictopol.bsky.social/post/3n4t6d75zq22r",
+    "created_at": "2026-12-16",
+    "is_repost": false,
+    "text": "Extraordinary \"Atlas of Health\" study on the whole 57 million population of England before Covid and subsequent impact on health @thelancet.com \n \nFigure below of the underlying conditions with highest risk \nthelancet.com/journals/lan...",
+    "summary": "Praises a Lancet Atlas of Health study of England's 57 million population before and after COVID.",
+    "topics": [
+     "risk_scores",
+     "global_health"
+    ],
+    "trials": [],
+    "stance": "supportive",
+    "likes": 144,
+    "reposts": 58,
+    "replies": 4,
+    "engagement": 272,
+    "region": "North America",
+    "industry": false
+   },
+   {
+    "id": "bsky:at://did:plc:6vwezbhj7wwowu4sbur5npjk/app.bsky.feed.post/3n526ydq2wc2h",
+    "kol": "Eric Topol",
+    "platform": "bluesky",
+    "url": "https://bsky.app/profile/erictopol.bsky.social/post/3n526ydq2wc2h",
+    "created_at": "2026-12-19",
+    "is_repost": false,
+    "text": "This @nature.com piece calls for global eradication of measles. To put this in perspective, there has only been one human disease ever eradicated\u2014smallpox. Realistically, the best we can aspire to, given measles R0 of 12-18, is to get elimination restored. www.nature.com/articles/d41...",
+    "summary": "Topol shares a Nature piece calling for global measles eradication; notes elimination is more realistic given R0.",
+    "topics": [
+     "other"
+    ],
+    "trials": [],
+    "stance": "supportive",
+    "likes": 147,
+    "reposts": 56,
+    "replies": 4,
+    "engagement": 271,
+    "region": "North America",
+    "industry": false
+   },
+   {
+    "id": "bsky:at://did:plc:6vwezbhj7wwowu4sbur5npjk/app.bsky.feed.post/3n4xjykflxs2a",
+    "kol": "Eric Topol",
+    "platform": "bluesky",
+    "url": "https://bsky.app/profile/erictopol.bsky.social/post/3n4xjykflxs2a",
+    "created_at": "2026-12-18",
+    "is_repost": false,
+    "text": "My choice for life science breakthrough of the year.\nThe hostile takeover of our brain immune cells (microglia) by circulating blood monocytes. How our brain ages, very differently than existing dogma.\nIn conversation with Julia Belk and Nathan Zemke, the lead authors + my summary post. Links below",
+    "summary": "Names blood monocyte takeover of brain microglia as life science breakthrough of the year; links to Substack post.",
+    "topics": [
+     "other"
+    ],
+    "trials": [],
+    "stance": "supportive",
+    "likes": 136,
+    "reposts": 52,
+    "replies": 2,
+    "engagement": 246,
+    "region": "North America",
+    "industry": false
+   },
+   {
+    "id": "bsky:at://did:plc:6vwezbhj7wwowu4sbur5npjk/app.bsky.feed.post/3n4sbzixcjk2j",
+    "kol": "Eric Topol",
+    "platform": "bluesky",
+    "url": "https://bsky.app/profile/erictopol.bsky.social/post/3n4sbzixcjk2j",
+    "created_at": "2026-12-16",
+    "is_repost": false,
+    "text": "Continued discovery of gene variants that either protect us from, or make us more susceptible to, severe Covid \nwww.nature.com/articles/s41...",
+    "summary": "Shares a Nature Microbiology study on gene variants that protect against or increase severe COVID risk.",
+    "topics": [
+     "other"
+    ],
+    "trials": [],
+    "stance": "neutral",
+    "likes": 112,
+    "reposts": 31,
+    "replies": 2,
+    "engagement": 180,
+    "region": "North America",
+    "industry": false
+   },
+   {
+    "id": "li:7538412715019698176",
+    "kol": "Eric Topol",
+    "platform": "linkedin",
+    "url": "https://www.linkedin.com/posts/eric-topol-md-b83a7317_things-not-to-have-on-your-holiday-list-activity-7538412715019698176-EE1V",
+    "created_at": "2026-12-15",
+    "is_repost": false,
+    "text": "Things not to have on your holiday list, from BMJ \u2014Peptides (unlicensed) \u2014Beef tallow \u2014Parasite cleanses \u2014Full body MRI https://lnkd.in/ge6QvfsR",
+    "summary": "Shares a BMJ list of holiday items to avoid: unlicensed peptides, beef tallow, parasite cleanses, full-body MRI.",
+    "topics": [
+     "lifestyle",
+     "trial_methods"
+    ],
+    "trials": [],
+    "stance": "supportive",
+    "likes": 122,
+    "reposts": 0,
+    "replies": 16,
+    "engagement": 170,
+    "region": "North America",
+    "industry": false
+   },
+   {
+    "id": "li:7539432535437647874",
+    "kol": "Harlan Krumholz",
+    "platform": "linkedin",
+    "url": "https://www.linkedin.com/posts/harlan-krumholz-1b541111_the-caution-from-tuesdays-jacc-journals-activity-7539432535437647874-M-OG",
+    "created_at": "2026-12-17",
+    "is_repost": false,
+    "text": "The caution from Tuesday's JACC Journals Editor's Page that I most want authors to hear. AI is a good second reader for a manuscript. Give it the abstract, text, tables, figures, and supplement, and ask it to find where the sample sizes, outcomes, and estimates disagree. Then do not ask it to make the numbers agree. A table can be wrong, and the most frequently repeated value can be wrong. Resolve",
+    "summary": "Krumholz urges using AI to check manuscripts for discrepancies, but resolving them against verified analysis outputs.",
+    "topics": [
+     "trial_methods",
+     "ai_digital"
+    ],
+    "trials": [],
+    "stance": "supportive",
+    "likes": 73,
+    "reposts": 0,
+    "replies": 3,
+    "engagement": 82,
+    "region": "North America",
+    "industry": false
+   },
+   {
+    "id": "li:7539443625055797248",
+    "kol": "C. Michael Gibson",
+    "platform": "linkedin",
+    "url": "https://www.linkedin.com/posts/cmichaelgibson_the-decide-registry-at-90-days-showed-that-activity-7539443625055797248-_owZ",
+    "created_at": "2026-12-17",
+    "is_repost": false,
+    "text": "The DECIDE Registry at 90 days showed that adding AI-powered coronary plaque analysis to CCTA led clinicians to change management in over half of patients. Dr. Sarah Rinehart and I discuss what these findings mean for the future of CAD management and personalized preventive care. Watch video here: https://clinicaltrialresults.org/wp-content/uploads/2026/12/Rinehart-12.14.26.mp4 S/b Heartflow",
+    "summary": "DECIDE Registry: AI plaque analysis added to CCTA changed management in over half of patients at 90 days.",
+    "topics": [
+     "cac_ccta",
+     "ai_digital"
+    ],
+    "trials": [],
+    "stance": "supportive",
+    "likes": 56,
+    "reposts": 0,
+    "replies": 0,
+    "engagement": 56,
+    "region": "North America",
+    "industry": false
+   }
+  ],
+  "active_kols": [
+   {
+    "name": "Eric Topol",
+    "posts": 9,
+    "engagement": 2925,
+    "region": "North America",
+    "industry": false
+   },
+   {
+    "name": "JACC",
+    "posts": 7,
+    "engagement": 8,
+    "region": "Global",
+    "industry": false
+   },
+   {
+    "name": "Harlan Krumholz",
+    "posts": 2,
+    "engagement": 540,
+    "region": "North America",
+    "industry": false
+   },
+   {
+    "name": "C. Michael Gibson",
+    "posts": 2,
+    "engagement": 111,
+    "region": "North America",
+    "industry": false
+   },
+   {
+    "name": "Raul Santos",
+    "posts": 1,
+    "engagement": 18,
+    "region": "Latin America",
+    "industry": false
+   },
+   {
+    "name": "AHA (American Heart Association)",
+    "posts": 1,
+    "engagement": 1,
+    "region": "North America",
+    "industry": false
+   }
+  ],
+  "coverage": {
+   "kols_total": 91,
+   "kols_bluesky": 20,
+   "kols_linkedin": 58,
+   "kols_active": 6,
+   "posts_total": 32,
+   "posts_relevant": 22,
+   "posts_prev": 15,
+   "by_platform": {
+    "linkedin": 14,
+    "bluesky": 18
+   }
+  },
+  "post_links": {
+   "bsky:at://did:plc:6vwezbhj7wwowu4sbur5npjk/app.bsky.feed.post/3n4sbvtk42k2v": {
+    "kol": "Eric Topol",
+    "url": "https://bsky.app/profile/erictopol.bsky.social/post/3n4sbvtk42k2v"
+   },
+   "li:7538651926821830658": {
+    "kol": "Harlan Krumholz",
+    "url": "https://www.linkedin.com/posts/harlan-krumholz-1b541111_many-authors-especially-junior-investigators-activity-7538651926821830658-cP-f"
+   },
+   "li:7539750894876413952": {
+    "kol": "Eric Topol",
+    "url": "https://www.linkedin.com/posts/eric-topol-md-b83a7317_my-choice-for-life-science-breakthrough-of-activity-7539750894876413952-9WK6"
+   },
+   "bsky:at://did:plc:6vwezbhj7wwowu4sbur5npjk/app.bsky.feed.post/3n4psv5b4ps2b": {
+    "kol": "Eric Topol",
+    "url": "https://bsky.app/profile/erictopol.bsky.social/post/3n4psv5b4ps2b"
+   },
+   "bsky:at://did:plc:6vwezbhj7wwowu4sbur5npjk/app.bsky.feed.post/3n4prhk6ea22c": {
+    "kol": "Eric Topol",
+    "url": "https://bsky.app/profile/erictopol.bsky.social/post/3n4prhk6ea22c"
+   },
+   "bsky:at://did:plc:6vwezbhj7wwowu4sbur5npjk/app.bsky.feed.post/3n4t6d75zq22r": {
+    "kol": "Eric Topol",
+    "url": "https://bsky.app/profile/erictopol.bsky.social/post/3n4t6d75zq22r"
+   },
+   "bsky:at://did:plc:6vwezbhj7wwowu4sbur5npjk/app.bsky.feed.post/3n4sbzixcjk2j": {
+    "kol": "Eric Topol",
+    "url": "https://bsky.app/profile/erictopol.bsky.social/post/3n4sbzixcjk2j"
+   },
+   "li:7538412715019698176": {
+    "kol": "Eric Topol",
+    "url": "https://www.linkedin.com/posts/eric-topol-md-b83a7317_things-not-to-have-on-your-holiday-list-activity-7538412715019698176-EE1V"
+   },
+   "li:7539432535437647874": {
+    "kol": "Harlan Krumholz",
+    "url": "https://www.linkedin.com/posts/harlan-krumholz-1b541111_the-caution-from-tuesdays-jacc-journals-activity-7539432535437647874-M-OG"
+   },
+   "li:7539443625055797248": {
+    "kol": "C. Michael Gibson",
+    "url": "https://www.linkedin.com/posts/cmichaelgibson_the-decide-registry-at-90-days-showed-that-activity-7539443625055797248-_owZ"
+   },
+   "li:7539081143460143104": {
+    "kol": "C. Michael Gibson",
+    "url": "https://www.linkedin.com/posts/cmichaelgibson_a-new-era-in-hfpef-management-the-2026-acc-activity-7539081143460143104-scLY"
+   },
+   "li:7539670796823130112": {
+    "kol": "Raul Santos",
+    "url": "https://www.linkedin.com/posts/raul-santos-0501733_cardiovascular-prevention-ldl-activity-7539670796823130112-r544"
+   },
+   "bsky:at://did:plc:4ishw7rkrolkkkvqvkdcdgvl/app.bsky.feed.post/3n4q2uiqeaj2a": {
+    "kol": "JACC",
+    "url": "https://bsky.app/profile/jaccjournals.bsky.social/post/3n4q2uiqeaj2a"
+   },
+   "bsky:at://did:plc:4ishw7rkrolkkkvqvkdcdgvl/app.bsky.feed.post/3n4t5m5asis2m": {
+    "kol": "JACC",
+    "url": "https://bsky.app/profile/jaccjournals.bsky.social/post/3n4t5m5asis2m"
+   },
+   "bsky:at://did:plc:4ishw7rkrolkkkvqvkdcdgvl/app.bsky.feed.post/3n4q273ntmw2m": {
+    "kol": "JACC",
+    "url": "https://bsky.app/profile/jaccjournals.bsky.social/post/3n4q273ntmw2m"
+   },
+   "bsky:at://did:plc:4ishw7rkrolkkkvqvkdcdgvl/app.bsky.feed.post/3n4vpggxl7v25": {
+    "kol": "JACC",
+    "url": "https://bsky.app/profile/jaccjournals.bsky.social/post/3n4vpggxl7v25"
+   }
+  }
+ },
+ "digest": {
+  "headline": "Harlan Krumholz's JACC Editor's Page on responsible AI use in manuscript preparation drew the most cardiology-specific engagement (458 on LinkedIn), while Eric Topol's non-cardiology posts made up most of the week's volume.",
+  "key_points": [
+   {
+    "title": "Krumholz sets out AI rules for authors",
+    "body": "Krumholz (JACC Editor-in-Chief) says junior authors fear AI use will be read as a failure of independent thought. His Editor's Page is the first in a series on responsible AI in publishing. He says editorial decisions at JACC do not depend on whether authors use AI, and that authors stay accountable for every claim. A follow-up post advises using AI as a second reader to flag where sample sizes, outcomes and estimates disagree, then resolving those discrepancies against the source rather than asking AI to make the numbers agree. JACC's account amplified the message.",
+    "post_ids": [
+     "li:7538651926821830658",
+     "li:7539432535437647874",
+     "bsky:at://did:plc:4ishw7rkrolkkkvqvkdcdgvl/app.bsky.feed.post/3n4q273ntmw2m"
+    ]
+   },
+   {
+    "title": "AI plaque analysis and PET risk percentiles",
+    "body": "C. Michael Gibson discusses the DECIDE Registry with Sarah Rinehart. At 90 days, adding AI-powered coronary plaque analysis to CCTA changed management in over half of patients. The post is marked as sponsored by Heartflow (industry-affiliated). JACC separately highlighted REFINE PET (n=24,820), where age- and sex-adjusted MFR percentiles captured graded risk better than a universal threshold.",
+    "post_ids": [
+     "li:7539443625055797248",
+     "bsky:at://did:plc:4ishw7rkrolkkkvqvkdcdgvl/app.bsky.feed.post/3n4q2uiqeaj2a"
+    ]
+   },
+   {
+    "title": "Heart failure returns, led by JACC and Gibson",
+    "body": "Gibson and Javed Butler discuss the 2026 ACC Expert Consensus Decision Pathway for HFpEF, which names SGLT2 inhibitors and nonsteroidal MRAs as core pillars. They frame it as bringing the HFrEF-style comprehensive approach to HFpEF. JACC posts covered two papers. One pooled 11 trials (n=42,213) and found the lowest death/HF hospitalization risk at hemoglobin ~14 g/dL in women and ~15 g/dL in men, above WHO anemia thresholds. The other (Schlendorf et al.) found women with HF score 7.5 points lower on KCCQ, largely linked to modifiable factors in HFrEF and largely unexplained in HFpEF.",
+    "post_ids": [
+     "li:7539081143460143104",
+     "bsky:at://did:plc:4ishw7rkrolkkkvqvkdcdgvl/app.bsky.feed.post/3n4t5m5asis2m",
+     "bsky:at://did:plc:4ishw7rkrolkkkvqvkdcdgvl/app.bsky.feed.post/3n4vpggxl7v25"
+    ]
+   },
+   {
+    "title": "Santos on intensive LDL-C lowering and FOURIER-OLE",
+    "body": "Raul Santos spoke at the 41st SAEM Congress (Algerian Society of Endocrinology and Metabolism) on the efficacy and safety of intensive LDL-C lowering with evolocumab. He argued that statin plus ezetimibe and PCSK9 inhibitors \"make the difference\" and that intensive reduction is safe. He cited FOURIER-OLE, the only trial named this week. LDL and non-statin posts cooled from 3 to 1.",
+    "post_ids": [
+     "li:7539670796823130112"
+    ]
+   },
+   {
+    "title": "Topol: skepticism toward low-value health trends",
+    "body": "Topol shared a BMJ list of holiday items to avoid: unlicensed peptides, beef tallow, parasite cleanses and full-body MRI. He praised a Lancet 'Atlas of Health' study of England's 57 million population before and after COVID, and shared a figure of the underlying conditions with the highest risk. Evidence & trial critique rose from 2 to 5 posts.",
+    "post_ids": [
+     "bsky:at://did:plc:6vwezbhj7wwowu4sbur5npjk/app.bsky.feed.post/3n4prhk6ea22c",
+     "li:7538412715019698176",
+     "bsky:at://did:plc:6vwezbhj7wwowu4sbur5npjk/app.bsky.feed.post/3n4t6d75zq22r"
+    ]
+   },
+   {
+    "title": "Topol's COVID, measles and microglia posts drive 'Other'",
+    "body": "The 'Other' bucket (11 posts, 41.9% share) is mostly Topol. He called the PJ.2.1 variant the worst in 2 years (900 engagement, the week's top post). He also shared COVID gene-variant work, a Neuron review of brain inflammation in Long COVID, and a measles eradication piece. His pick for life-science breakthrough of the year is monocytes taking over brain microglia. Only 6 of 91 tracked KOLs posted, so these counts reflect a narrow base.",
+    "post_ids": [
+     "bsky:at://did:plc:6vwezbhj7wwowu4sbur5npjk/app.bsky.feed.post/3n4sbvtk42k2v",
+     "bsky:at://did:plc:6vwezbhj7wwowu4sbur5npjk/app.bsky.feed.post/3n4psv5b4ps2b",
+     "li:7539750894876413952",
+     "bsky:at://did:plc:6vwezbhj7wwowu4sbur5npjk/app.bsky.feed.post/3n4sbzixcjk2j"
+    ]
+   }
+  ],
+  "debates": [
+   "Measles: a Nature piece calls for global eradication. Topol notes only smallpox has ever been eradicated and, given measles R0 of 12-18, says restoring elimination is the realistic aim.",
+   "AI in authorship: Krumholz acknowledges junior authors' fear of stigma and says JACC decisions don't depend on AI use. He also warns authors not to let AI reconcile discrepant numbers, and to stay accountable for every claim."
+  ],
+  "regional": [
+   {
+    "region": "North America",
+    "note": "14 posts, mostly Topol ('Other' 8). Krumholz and Gibson posts covered AI in publishing, HFpEF and plaque imaging."
+   },
+   {
+    "region": "Global",
+    "note": "7 posts, mostly from JACC accounts: AI/digital health, heart failure and imaging. AHA promoted ISC27 brain health symposia."
+   },
+   {
+    "region": "Latin America",
+    "note": "1 post: Santos on intensive LDL-C lowering and FOURIER-OLE, delivered at an Algerian congress."
+   }
+  ],
+  "watch_next": [
+   "JACC Advances Focus Issue on AI, digital health, wearables and remote monitoring: submissions due Jan. 4, 2027.",
+   "Further installments of Krumholz's JACC series on responsible AI use in publishing.",
+   "AHA Brain Health Pre-Con Symposia at ISC27 (cognitive decline prevention, neuroimaging, digital interventions)."
+  ],
+  "generated_by": "claude-sonnet-5-5"
+ }
+}
